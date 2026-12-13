@@ -1,0 +1,3079 @@
+{
+  "family": {
+    "id": "copii",
+    "name": "Dansuri și jocuri cu mișcare pentru copii",
+    "description": "Dansuri și jocuri cu mișcare pentru copii mici, cu pași simpli și cântece care spun ce să faci. Cele mai multe se dansează în cerc sau în grup, pe muzică lentă sau moderată."
+  },
+  "dances": [
+    {
+      "id": "hokey-pokey-copii",
+      "name": "Hokey pokey",
+      "origin": "Regiunea anglofonă (Marea Britanie, unde se numește Hokey Cokey, și SUA)",
+      "era": "secolul XX, popularizat în jurul anilor 1940-1950",
+      "meter": "4/4",
+      "beatsPerBar": 4,
+      "bpm": {
+        "min": 100,
+        "max": 120,
+        "default": 110
+      },
+      "difficulty": 1,
+      "formation": "cerc",
+      "summary": "Joc cântat în cerc în care fiecare parte a corpului intră, iese și se scutură pe rând, apoi tot corpul se învârte. Mișcările sunt dictate de versuri.",
+      "character": "Vesel și amuzant, cu multe schimbări de direcție care țin copiii atenți.",
+      "posture": "Cerc larg, fața spre centru, brațele relaxate pe lângă corp sau ridicate ca să arate partea numită; genunchii moi.",
+      "music": "Melodie simplă în 4/4, cu versuri care spun ce parte a corpului se mișcă; se numără 1-2-3-4 pentru fiecare „înăuntru, afară, scuturi”.",
+      "tips": [
+        "Ascultă versul înainte să miști partea corpului numită.",
+        "Fă pașii mici, ca să nu lovești vecinul din cerc.",
+        "Scutură piciorul relaxat, din glezne, nu din șold.",
+        "La învârtire, ține privirea la un punct din cerc ca să nu amețești."
+      ],
+      "mistakes": [
+        "Se începe cu piciorul greșit față de versuri.",
+        "Cercul se strânge prea mult și copiii se ciocnesc.",
+        "Învârtirea se face prea repede și se pierde ritmul."
+      ],
+      "figures": [
+        {
+          "name": "Piciorul drept înăuntru și afară",
+          "description": "Piciorul drept intră în cerc, iese, intră din nou și se scutură; la fel se continuă apoi cu piciorul stâng, mâna, capul și tot corpul.",
+          "beats": 8,
+          "start": {
+            "L": {
+              "x": -0.5,
+              "y": 0,
+              "rot": 0
+            },
+            "R": {
+              "x": 0.5,
+              "y": 0,
+              "rot": 0
+            }
+          },
+          "steps": [
+            {
+              "t": 0,
+              "count": "1",
+              "foot": "R",
+              "type": "atingere",
+              "x": 0.5,
+              "y": 0.8,
+              "rot": 0,
+              "text": "Piciorul drept în față, înăuntrul cercului"
+            },
+            {
+              "t": 1,
+              "count": "2",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Îl aduci înapoi lângă stângul"
+            },
+            {
+              "t": 2,
+              "count": "3",
+              "foot": "R",
+              "type": "atingere",
+              "x": 0.9,
+              "y": 0.3,
+              "rot": 30,
+              "text": "Piciorul drept în lateral, afară din cerc"
+            },
+            {
+              "t": 3,
+              "count": "4",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Revii cu piciorul drept lângă stângul"
+            },
+            {
+              "t": 4,
+              "count": "5",
+              "foot": "R",
+              "type": "atingere",
+              "x": 0.5,
+              "y": 0.8,
+              "rot": 0,
+              "text": "Din nou înăuntru, laba relaxată"
+            },
+            {
+              "t": 5,
+              "count": "6",
+              "foot": "R",
+              "type": "lovitura",
+              "x": 0.5,
+              "y": 0.6,
+              "rot": 0,
+              "text": "Scuturi piciorul, din gleznă"
+            },
+            {
+              "t": 6,
+              "count": "7",
+              "foot": "R",
+              "type": "lovitura",
+              "x": 0.5,
+              "y": 0.8,
+              "rot": 0,
+              "text": "Încă o scuturare, genunchiul moale"
+            },
+            {
+              "t": 7,
+              "count": "8",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Pui piciorul jos, gata pentru versul următor"
+            }
+          ]
+        },
+        {
+          "name": "Refrenul: scuturarea și învârtirea",
+          "description": "La refren scuturi tot corpul cu picioarele depărtate, apoi te învârți pe loc în patru pași mici și bați din palme.",
+          "beats": 8,
+          "start": {
+            "L": {
+              "x": -0.5,
+              "y": 0,
+              "rot": 0
+            },
+            "R": {
+              "x": 0.5,
+              "y": 0,
+              "rot": 0
+            }
+          },
+          "steps": [
+            {
+              "t": 0,
+              "count": "1",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.7,
+              "y": 0,
+              "rot": 0,
+              "text": "Pas lateral larg, mâinile sus, le scuturi"
+            },
+            {
+              "t": 1,
+              "count": "2",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.7,
+              "y": 0,
+              "rot": 0,
+              "text": "Rămâi larg, scuturi și șoldurile"
+            },
+            {
+              "t": 2,
+              "count": "3",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Aduni picioarele, mâinile pe șolduri"
+            },
+            {
+              "t": 3,
+              "count": "4",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Pregătești învârtirea, genunchi moi"
+            },
+            {
+              "t": 4,
+              "count": "5",
+              "foot": "L",
+              "type": "pivot",
+              "x": -0.5,
+              "y": 0,
+              "rot": 90,
+              "text": "„Te învârți”: un sfert de tură spre dreapta"
+            },
+            {
+              "t": 5,
+              "count": "6",
+              "foot": "R",
+              "type": "pivot",
+              "x": 0.5,
+              "y": 0,
+              "rot": 180,
+              "text": "Continui învârtirea, pași mici"
+            },
+            {
+              "t": 6,
+              "count": "7",
+              "foot": "L",
+              "type": "pivot",
+              "x": -0.5,
+              "y": 0,
+              "rot": 270,
+              "text": "Încă un sfert de tură"
+            },
+            {
+              "t": 7,
+              "count": "8",
+              "foot": "R",
+              "type": "pivot",
+              "x": 0.5,
+              "y": 0,
+              "rot": 360,
+              "text": "Fața spre centru, bați din palme"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dansul-gainii-copii",
+      "name": "Dansul găinii",
+      "origin": "Elveția și Germania (melodia se spune că a apărut în anii 1950, mișcările s-au popularizat mai târziu)",
+      "era": "a doua jumătate a secolului XX",
+      "meter": "4/4",
+      "beatsPerBar": 4,
+      "bpm": {
+        "min": 110,
+        "max": 125,
+        "default": 120
+      },
+      "difficulty": 1,
+      "formation": "grup",
+      "summary": "Dans de petrecere în care brațele imită ciocul, aripile și coada unei găini, urmate de bătăi din palme și o învârtire. Picioarele fac doar pași mici, partea caracteristică este în brațe.",
+      "character": "Zglobiu și caraghios; copiii sunt invitați să nu se ia în serios.",
+      "posture": "Corp relaxat, genunchii ușor îndoiți; mâinile fac ciocul (degete lipite de degetul mare), aripile (coate în lateral) și coada (mâini la spate).",
+      "music": "Melodie de petrecere în 4/4, cu secțiuni repetate: patru mișcări de cioc, patru de aripi, patru de coadă, patru bătăi din palme; se numără 1-2-3-4.",
+      "tips": [
+        "Învață mai întâi mișcările brațelor, fără pași.",
+        "Îndoaie genunchii la „coadă”, ca să simți ritmul în corp.",
+        "Numără cu voce tare 1-2-3-4 pentru fiecare secțiune.",
+        "Pe bătăile din palme, calcă ferm pe loc."
+      ],
+      "mistakes": [
+        "Brațele merg mai repede decât melodia.",
+        "Se uită ordinea secțiunilor și se repetă una de două ori.",
+        "Se ridică umerii în loc să se miște coatele."
+      ],
+      "figures": [
+        {
+          "name": "Ciocul, aripile și coada",
+          "description": "Patru timpi de cioc, patru de aripi, patru de coadă și patru bătăi din palme, făcute pe loc cu pași mici alternați și genunchii îndoiți.",
+          "beats": 16,
+          "start": {
+            "L": {
+              "x": -0.5,
+              "y": 0,
+              "rot": 0
+            },
+            "R": {
+              "x": 0.5,
+              "y": 0,
+              "rot": 0
+            }
+          },
+          "steps": [
+            {
+              "t": 0,
+              "count": "1",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Ciocul: pas mic pe loc, degetele se deschid"
+            },
+            {
+              "t": 1,
+              "count": "2",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Ciocul se închide"
+            },
+            {
+              "t": 2,
+              "count": "3",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Ciocul se deschide"
+            },
+            {
+              "t": 3,
+              "count": "4",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Ciocul se închide"
+            },
+            {
+              "t": 4,
+              "count": "1",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Aripile: coatele în lateral, aripile bat"
+            },
+            {
+              "t": 5,
+              "count": "2",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Aripile bat din nou"
+            },
+            {
+              "t": 6,
+              "count": "3",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Încă o bătaie de aripi"
+            },
+            {
+              "t": 7,
+              "count": "4",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Ultima bătaie de aripi"
+            },
+            {
+              "t": 8,
+              "count": "1",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Coada: îndoaie genunchii, mâinile la spate"
+            },
+            {
+              "t": 9,
+              "count": "2",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Scuturi coada, șoldurile se leagănă"
+            },
+            {
+              "t": 10,
+              "count": "3",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Coada se scutură mai departe"
+            },
+            {
+              "t": 11,
+              "count": "4",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Ultima scuturare"
+            },
+            {
+              "t": 12,
+              "count": "1",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Bătaia din palme, pas pe loc"
+            },
+            {
+              "t": 13,
+              "count": "2",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "A doua bătaie"
+            },
+            {
+              "t": 14,
+              "count": "3",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "A treia bătaie"
+            },
+            {
+              "t": 15,
+              "count": "4",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "A patra bătaie"
+            }
+          ]
+        },
+        {
+          "name": "Palmele și învârtirea",
+          "description": "Patru bătăi din palme, apoi o învârtire completă în patru pași mici, așa cum se face la refren.",
+          "beats": 8,
+          "start": {
+            "L": {
+              "x": -0.5,
+              "y": 0,
+              "rot": 0
+            },
+            "R": {
+              "x": 0.5,
+              "y": 0,
+              "rot": 0
+            }
+          },
+          "steps": [
+            {
+              "t": 0,
+              "count": "1",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Bați din palme, pas pe loc"
+            },
+            {
+              "t": 1,
+              "count": "2",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "A doua bătaie, pas pe loc"
+            },
+            {
+              "t": 2,
+              "count": "3",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "A treia bătaie"
+            },
+            {
+              "t": 3,
+              "count": "4",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "A patra bătaie"
+            },
+            {
+              "t": 4,
+              "count": "1",
+              "foot": "L",
+              "type": "pivot",
+              "x": -0.5,
+              "y": 0,
+              "rot": 90,
+              "text": "Începe învârtirea, brațele sus"
+            },
+            {
+              "t": 5,
+              "count": "2",
+              "foot": "R",
+              "type": "pivot",
+              "x": 0.5,
+              "y": 0,
+              "rot": 180,
+              "text": "Continui spre dreapta, pași mici"
+            },
+            {
+              "t": 6,
+              "count": "3",
+              "foot": "L",
+              "type": "pivot",
+              "x": -0.5,
+              "y": 0,
+              "rot": 270,
+              "text": "Încă un sfert"
+            },
+            {
+              "t": 7,
+              "count": "4",
+              "foot": "R",
+              "type": "pivot",
+              "x": 0.5,
+              "y": 0,
+              "rot": 360,
+              "text": "Te oprești cu fața înainte"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hora-copiilor",
+      "name": "Hora copiilor",
+      "origin": "România",
+      "era": "tradițional, adaptat pentru copii",
+      "meter": "2/4",
+      "beatsPerBar": 2,
+      "bpm": {
+        "min": 100,
+        "max": 116,
+        "default": 108
+      },
+      "difficulty": 1,
+      "formation": "cerc",
+      "summary": "Variantă simplă a horei românești pentru cei mici: copiii se țin de mâini în cerc și fac pași laterali spre dreapta, apoi merg spre centru și înapoi. Este de obicei prima horă pe care o învață copiii.",
+      "character": "Prietenos și pașnic; contează mai mult să fii împreună în cerc decât precizia pașilor.",
+      "posture": "Cerc, mâinile prinse și ușor ridicate, brațele moi; privirea spre centru sau spre cei din cerc.",
+      "music": "Muzică populară în 2/4, de obicei cu acordeon sau vioară; se numără 1-2, cu pasul pe fiecare timp.",
+      "tips": [
+        "Ține mâinile vecinilor ferm, dar fără să tragi.",
+        "Fă pași scurți, ca cercul să rămână rotund.",
+        "Numără 1-2 în gând pe fiecare pas.",
+        "La mersul în centru ridică ușor mâinile."
+      ],
+      "mistakes": [
+        "Cercul se strânge într-un grup, pentru că unii merg prea repede.",
+        "Pasul se face pe vârfuri, nu pe talpă, și se pierde ritmul.",
+        "Mâinile cad și cercul se rupe."
+      ],
+      "figures": [
+        {
+          "name": "Pasul de horă spre dreapta și înapoi",
+          "description": "Patru pași laterali spre dreapta, apoi patru spre stânga, ca cercul să rămână pe loc.",
+          "beats": 8,
+          "start": {
+            "L": {
+              "x": -0.5,
+              "y": 0,
+              "rot": 0
+            },
+            "R": {
+              "x": 0.5,
+              "y": 0,
+              "rot": 0
+            }
+          },
+          "steps": [
+            {
+              "t": 0,
+              "count": "1",
+              "foot": "R",
+              "type": "pas",
+              "x": 1.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Dreptul în lateral, spre dreapta, fața spre centru"
+            },
+            {
+              "t": 1,
+              "count": "2",
+              "foot": "L",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Stângul se apropie de drept"
+            },
+            {
+              "t": 2,
+              "count": "3",
+              "foot": "R",
+              "type": "pas",
+              "x": 2.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Încă un pas lateral spre dreapta"
+            },
+            {
+              "t": 3,
+              "count": "4",
+              "foot": "L",
+              "type": "pas",
+              "x": 1.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Stângul urmează"
+            },
+            {
+              "t": 4,
+              "count": "5",
+              "foot": "L",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Stângul pornește spre stânga"
+            },
+            {
+              "t": 5,
+              "count": "6",
+              "foot": "R",
+              "type": "pas",
+              "x": 1.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Dreptul se apropie"
+            },
+            {
+              "t": 6,
+              "count": "7",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Încă un pas spre stânga"
+            },
+            {
+              "t": 7,
+              "count": "8",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Dreptul urmează, ai revenit pe loc"
+            }
+          ]
+        },
+        {
+          "name": "Spre centru și înapoi",
+          "description": "Cercul se strânge: trei pași înainte, o bătaie din palme, apoi trei pași înapoi.",
+          "beats": 8,
+          "start": {
+            "L": {
+              "x": -0.5,
+              "y": 0,
+              "rot": 0
+            },
+            "R": {
+              "x": 0.5,
+              "y": 0,
+              "rot": 0
+            }
+          },
+          "steps": [
+            {
+              "t": 0,
+              "count": "1",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0.8,
+              "rot": 0,
+              "text": "Dreptul înainte, spre centru"
+            },
+            {
+              "t": 1,
+              "count": "2",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 1.6,
+              "rot": 0,
+              "text": "Stângul înainte, ridici mâinile"
+            },
+            {
+              "t": 2,
+              "count": "3",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 2.4,
+              "rot": 0,
+              "text": "Dreptul înainte, aproape de centru"
+            },
+            {
+              "t": 3,
+              "count": "4",
+              "foot": "L",
+              "type": "atingere",
+              "x": -0.5,
+              "y": 2.4,
+              "rot": 0,
+              "text": "Aduci stângul și bați din palme"
+            },
+            {
+              "t": 4,
+              "count": "5",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 1.6,
+              "rot": 0,
+              "text": "Înapoi cu stângul"
+            },
+            {
+              "t": 5,
+              "count": "6",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0.8,
+              "rot": 0,
+              "text": "Înapoi cu dreptul"
+            },
+            {
+              "t": 6,
+              "count": "7",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Stângul înapoi, cercul s-a lărgit"
+            },
+            {
+              "t": 7,
+              "count": "8",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Dreptul lângă stângul, pauză"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ring-around-the-rosie-roata",
+      "name": "Roata (Ring around the rosie)",
+      "origin": "Anglia (joc cântat tradițional, cu variante în mai multe țări)",
+      "era": "tradițional",
+      "meter": "4/4",
+      "beatsPerBar": 4,
+      "bpm": {
+        "min": 80,
+        "max": 100,
+        "default": 92
+      },
+      "difficulty": 1,
+      "formation": "cerc",
+      "summary": "Joc cântat în care copiii se țin de mâini, merg în cerc în timpul cântecului, apoi se ghemuiesc la final. Este unul dintre cele mai simple jocuri de grup.",
+      "character": "Vesel și liniștit, cu o mică surpriză la sfârșit, când toți se lasă jos.",
+      "posture": "Cerc, mâinile prinse în dreptul taliei, brațele relaxate; mersul se face în sens orar.",
+      "music": "Cântec scurt în 4/4, foarte lent; se merge pe fiecare timp, iar la ultimul vers toată lumea se ghemuiește.",
+      "tips": [
+        "Mergi pe loc într-un ritm constant, nu alerga.",
+        "Ține mâinile vecinilor și nu trage cercul într-o parte.",
+        "La final, îndoaie genunchii deodată cu ceilalți.",
+        "Pe un teren neted, ca să nu aluneci."
+      ],
+      "mistakes": [
+        "Cercul se rupe pentru că cineva grăbește pasul.",
+        "Unii se ghemuiesc înainte de ultimul vers.",
+        "Se uită direcția de mers."
+      ],
+      "figures": [
+        {
+          "name": "Mersul în cerc",
+          "description": "Opt pași în sens orar, cu mâinile prinse, cât se cântă primele versuri.",
+          "beats": 8,
+          "start": {
+            "L": {
+              "x": -0.5,
+              "y": 0,
+              "rot": 0
+            },
+            "R": {
+              "x": 0.5,
+              "y": 0,
+              "rot": 0
+            }
+          },
+          "steps": [
+            {
+              "t": 0,
+              "count": "1",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.53,
+              "y": 0.57,
+              "rot": 45,
+              "text": "Dreptul înainte, în direcția cercului"
+            },
+            {
+              "t": 1,
+              "count": "2",
+              "foot": "L",
+              "type": "pas",
+              "x": 1.1,
+              "y": 1.4,
+              "rot": 90,
+              "text": "Stângul urmează, pas mic"
+            },
+            {
+              "t": 2,
+              "count": "3",
+              "foot": "R",
+              "type": "pas",
+              "x": 1.67,
+              "y": 0.57,
+              "rot": 135,
+              "text": "Dreptul, fără grabă"
+            },
+            {
+              "t": 3,
+              "count": "4",
+              "foot": "L",
+              "type": "pas",
+              "x": 2.5,
+              "y": 0,
+              "rot": 180,
+              "text": "Stângul, cercul se rotește"
+            },
+            {
+              "t": 4,
+              "count": "5",
+              "foot": "R",
+              "type": "pas",
+              "x": 1.67,
+              "y": -0.57,
+              "rot": 225,
+              "text": "Dreptul, mâinile rămân prinse"
+            },
+            {
+              "t": 5,
+              "count": "6",
+              "foot": "L",
+              "type": "pas",
+              "x": 1.1,
+              "y": -1.4,
+              "rot": 270,
+              "text": "Stângul, pași egali"
+            },
+            {
+              "t": 6,
+              "count": "7",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.53,
+              "y": -0.57,
+              "rot": 315,
+              "text": "Dreptul, aproape de ultimul vers"
+            },
+            {
+              "t": 7,
+              "count": "8",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.3,
+              "y": 0,
+              "rot": 360,
+              "text": "Stângul, ai făcut un cerc întreg"
+            }
+          ]
+        },
+        {
+          "name": "Ghemuirea de la final",
+          "description": "Cercul se lărgește pe înapoi, se strânge din nou, apoi toți se ghemuiesc și se ridică într-o săritură ușoară.",
+          "beats": 8,
+          "start": {
+            "L": {
+              "x": -0.5,
+              "y": 0,
+              "rot": 0
+            },
+            "R": {
+              "x": 0.5,
+              "y": 0,
+              "rot": 0
+            }
+          },
+          "steps": [
+            {
+              "t": 0,
+              "count": "1",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": -0.7,
+              "rot": 0,
+              "text": "Un pas înapoi, lărgești cercul"
+            },
+            {
+              "t": 1,
+              "count": "2",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": -0.7,
+              "rot": 0,
+              "text": "Stângul înapoi, mâinile prinse"
+            },
+            {
+              "t": 2,
+              "count": "3",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Dreptul revine spre centru"
+            },
+            {
+              "t": 3,
+              "count": "4",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Stângul lângă drept"
+            },
+            {
+              "t": 4,
+              "count": "5",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Începi să te lași în jos, mâinile prinse"
+            },
+            {
+              "t": 5,
+              "count": "6",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Genunchii îndoiți, ghemuit"
+            },
+            {
+              "t": 6,
+              "count": "7",
+              "foot": "L",
+              "type": "saritura",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Te ridici cu o săritură ușoară"
+            },
+            {
+              "t": 6,
+              "count": "7",
+              "foot": "R",
+              "type": "saritura",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Ambele tălpi aterizează odată"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sir-roger-de-coverley-copii",
+      "name": "Sir Roger de Coverley (varianta pentru copii)",
+      "origin": "Anglia",
+      "era": "prima publicare cunoscută în secolul al XVII-lea",
+      "meter": "6/8",
+      "beatsPerBar": 2,
+      "bpm": {
+        "min": 108,
+        "max": 120,
+        "default": 116
+      },
+      "difficulty": 1,
+      "formation": "linie",
+      "summary": "Contradans englezesc în două linii, față în față, în care perechile se salută, merg una spre alta și alunecă pe lângă linii. Varianta pentru copii folosește doar mers și pași săltați, fără figuri complicate.",
+      "character": "Vesel, plin de mișcare; arată un dans de petrecere, cu salut și schimbare de locuri.",
+      "posture": "Două linii față în față, brațele relaxate; la figuri, mâinile se dau scurt cu partenerul.",
+      "music": "Melodie săltată în 6/8: două pulsații pe măsură, fiecare formată din trei optimi (3+3). Se numără 1-2, iar jumătățile sunt „și”.",
+      "tips": [
+        "Ține linia dreaptă cu cei de lângă tine.",
+        "Privește partenerul din fața ta, ca să mergi spre el în același timp.",
+        "Păstrează un pas săltat, nu alergat.",
+        "Așteaptă-ți rândul când perechea de la capăt coboară."
+      ],
+      "mistakes": [
+        "Perechile pornesc în momente diferite și se ciocnesc.",
+        "Pașii devin prea mari și linia nu mai încape în sală.",
+        "Se uită să se revină la locul din linie."
+      ],
+      "figures": [
+        {
+          "name": "Înainte și înapoi între linii",
+          "description": "Liniile merg una spre alta cu patru pași, se salută, apoi se retrag în patru pași.",
+          "beats": 8,
+          "start": {
+            "L": {
+              "x": -0.5,
+              "y": 0,
+              "rot": 0
+            },
+            "R": {
+              "x": 0.5,
+              "y": 0,
+              "rot": 0
+            }
+          },
+          "steps": [
+            {
+              "t": 0,
+              "count": "1",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0.8,
+              "rot": 0,
+              "text": "Dreptul înainte, spre linia din față"
+            },
+            {
+              "t": 1,
+              "count": "2",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 1.6,
+              "rot": 0,
+              "text": "Stângul înainte"
+            },
+            {
+              "t": 2,
+              "count": "1",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 2.4,
+              "rot": 0,
+              "text": "Dreptul, aproape de partener"
+            },
+            {
+              "t": 3,
+              "count": "2",
+              "foot": "L",
+              "type": "atingere",
+              "x": -0.5,
+              "y": 2.4,
+              "rot": 0,
+              "text": "Salut scurt cu mâna"
+            },
+            {
+              "t": 4,
+              "count": "1",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 1.6,
+              "rot": 0,
+              "text": "Înapoi cu stângul"
+            },
+            {
+              "t": 5,
+              "count": "2",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0.8,
+              "rot": 0,
+              "text": "Înapoi cu dreptul"
+            },
+            {
+              "t": 6,
+              "count": "1",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Stângul înapoi, la locul din linie"
+            },
+            {
+              "t": 7,
+              "count": "2",
+              "foot": "R",
+              "type": "atingere",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Dreptul se așază lângă stângul"
+            }
+          ]
+        },
+        {
+          "name": "Galopul pe lângă linii",
+          "description": "Perechea de la capăt alunecă în pași săltați de-a lungul liniilor (două galopuri într-o parte, două înapoi), în timp ce ceilalți bat din palme.",
+          "beats": 4,
+          "start": {
+            "L": {
+              "x": -0.5,
+              "y": 0,
+              "rot": 0
+            },
+            "R": {
+              "x": 0.5,
+              "y": 0,
+              "rot": 0
+            }
+          },
+          "steps": [
+            {
+              "t": 0,
+              "count": "1",
+              "foot": "R",
+              "type": "alunecare",
+              "x": 1.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Dreptul alunecă în lateral, lung"
+            },
+            {
+              "t": 0.67,
+              "count": "și",
+              "foot": "L",
+              "type": "saritura",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Stângul sare lângă drept, scurt"
+            },
+            {
+              "t": 1,
+              "count": "2",
+              "foot": "R",
+              "type": "alunecare",
+              "x": 2.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Din nou dreptul în lateral"
+            },
+            {
+              "t": 1.67,
+              "count": "și",
+              "foot": "L",
+              "type": "saritura",
+              "x": 1.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Stângul urmează, săltat"
+            },
+            {
+              "t": 2,
+              "count": "1",
+              "foot": "L",
+              "type": "alunecare",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Schimbi direcția: stângul alunecă înapoi"
+            },
+            {
+              "t": 2.67,
+              "count": "și",
+              "foot": "R",
+              "type": "saritura",
+              "x": 1.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Dreptul sare lângă stâng"
+            },
+            {
+              "t": 3,
+              "count": "2",
+              "foot": "L",
+              "type": "alunecare",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Încă un galop spre capătul liniei"
+            },
+            {
+              "t": 3.67,
+              "count": "și",
+              "foot": "R",
+              "type": "saritura",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Dreptul urmează; ai revenit la start"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "statuile-joc-muzical",
+      "name": "Statuile (joc muzical)",
+      "origin": "Marea Britanie și America de Nord (joc popular)",
+      "era": "secolul XX",
+      "meter": "4/4",
+      "beatsPerBar": 4,
+      "bpm": {
+        "min": 100,
+        "max": 128,
+        "default": 116
+      },
+      "difficulty": 1,
+      "formation": "grup",
+      "summary": "Copiii dansează liber cât timp muzica cântă și îngheață ca o statuie în clipa în care muzica se oprește. Nu există pași fixi, ci mers, sărituri și opriri.",
+      "character": "Energic și jucăuș, cu tensiunea distractivă a opririi bruște.",
+      "posture": "Corp relaxat, genunchii moi, brațele libere; la oprire se ține poziția, cu spatele drept și cu privirea înainte.",
+      "music": "Orice muzică cu 4/4 clar, pornită și oprită brusc de un adult; se numără 1-2-3-4 pe mersul liber.",
+      "tips": [
+        "Dansează în spațiul tău, fără să te lovești de ceilalți.",
+        "Ascultă muzica, nu vecinul, ca să te oprești la timp.",
+        "Alege o poziție ușor de ținut, nu pe un picior.",
+        "Respiră normal când stai înghețat."
+      ],
+      "mistakes": [
+        "Se continuă mișcarea câteva clipe după oprirea muzicii.",
+        "Se aleg poziții instabile și copilul pierde echilibrul.",
+        "Se aleargă fără să se țină seama de ceilalți."
+      ],
+      "figures": [
+        {
+          "name": "Dansul liber pe loc",
+          "description": "Mers și balans pe loc, cu pași alternați și genunchii îndoiți.",
+          "beats": 8,
+          "start": {
+            "L": {
+              "x": -0.5,
+              "y": 0,
+              "rot": 0
+            },
+            "R": {
+              "x": 0.5,
+              "y": 0,
+              "rot": 0
+            }
+          },
+          "steps": [
+            {
+              "t": 0,
+              "count": "1",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0.4,
+              "rot": 0,
+              "text": "Dreptul puțin înainte, genunchii moi"
+            },
+            {
+              "t": 1,
+              "count": "2",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0.8,
+              "rot": 0,
+              "text": "Stângul înainte, brațele se mișcă"
+            },
+            {
+              "t": 2,
+              "count": "3",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Dreptul înapoi, la locul lui"
+            },
+            {
+              "t": 3,
+              "count": "4",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Stângul înapoi"
+            },
+            {
+              "t": 4,
+              "count": "1",
+              "foot": "R",
+              "type": "saritura",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Săritură ușoară pe loc"
+            },
+            {
+              "t": 4,
+              "count": "1",
+              "foot": "L",
+              "type": "saritura",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Ambele tălpi odată"
+            },
+            {
+              "t": 6,
+              "count": "3",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.9,
+              "y": 0.3,
+              "rot": 30,
+              "text": "Dreptul în lateral, un balans"
+            },
+            {
+              "t": 7,
+              "count": "4",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Stângul revine"
+            }
+          ]
+        },
+        {
+          "name": "Înghețarea",
+          "description": "Patru pași de mers, apoi oprirea bruscă și ținerea poziției de statuie; figura înaintează.",
+          "beats": 8,
+          "start": {
+            "L": {
+              "x": -0.5,
+              "y": 0,
+              "rot": 0
+            },
+            "R": {
+              "x": 0.5,
+              "y": 0,
+              "rot": 0
+            }
+          },
+          "steps": [
+            {
+              "t": 0,
+              "count": "1",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0.8,
+              "rot": 0,
+              "text": "Dreptul înainte, mers vesel"
+            },
+            {
+              "t": 1,
+              "count": "2",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 1.6,
+              "rot": 0,
+              "text": "Stângul înainte"
+            },
+            {
+              "t": 2,
+              "count": "3",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 2.4,
+              "rot": 0,
+              "text": "Dreptul înainte"
+            },
+            {
+              "t": 3,
+              "count": "4",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 2.4,
+              "rot": 0,
+              "text": "Stângul lângă drept"
+            },
+            {
+              "t": 4,
+              "count": "stop",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 2.4,
+              "rot": 0,
+              "text": "Muzica s-a oprit: îngheți pe loc"
+            },
+            {
+              "t": 5,
+              "count": "ține",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 2.4,
+              "rot": 0,
+              "text": "Ții poziția, greutatea pe ambele tălpi"
+            },
+            {
+              "t": 6,
+              "count": "ține",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 2.4,
+              "rot": 0,
+              "text": "Încă nimic mișcat"
+            },
+            {
+              "t": 7,
+              "count": "ține",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 2.4,
+              "rot": 0,
+              "text": "Aștepți începutul muzicii"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dansul-papusilor",
+      "name": "Dansul păpușilor",
+      "origin": "joc popular pentru copii (fără o origine unică)",
+      "era": "secolul XX",
+      "meter": "4/4",
+      "beatsPerBar": 4,
+      "bpm": {
+        "min": 88,
+        "max": 108,
+        "default": 96
+      },
+      "difficulty": 1,
+      "formation": "solo",
+      "summary": "Joc de imitare în care copilul se mișcă înțepenit ca o păpușă de lemn, apoi moale ca una de cârpă. Se exersează controlul corpului prin schimbarea bruscă a mișcării.",
+      "character": "Comic și imaginativ; contrastul dintre rigid și moale este esența jocului.",
+      "posture": "La păpușa de lemn picioarele sunt drepte, genunchii aproape neîndoiți și brațele țepene; la păpușa de cârpă genunchii și brațele sunt moi.",
+      "music": "Muzică ușoară, de joc, în 4/4, cu ritm clar; se numără 1-2-3-4, cu pas pe fiecare timp.",
+      "tips": [
+        "Alege mai întâi cum e păpușa: de lemn sau de cârpă.",
+        "Pentru lemn, ridică piciorul dintr-o bucată.",
+        "Pentru cârpă, lasă genunchii să se îndoaie.",
+        "Schimbă tipul păpușii la un semnal."
+      ],
+      "mistakes": [
+        "Păpușa de lemn și cea de cârpă arată la fel.",
+        "Se uită respirația și corpul se încordează.",
+        "Pașii devin prea mari."
+      ],
+      "figures": [
+        {
+          "name": "Păpușa de lemn",
+          "description": "Pași rigizi, cu piciorul ridicat drept și lăsat pe călcâi, brațele țepene.",
+          "beats": 8,
+          "start": {
+            "L": {
+              "x": -0.5,
+              "y": 0,
+              "rot": 0
+            },
+            "R": {
+              "x": 0.5,
+              "y": 0,
+              "rot": 0
+            }
+          },
+          "steps": [
+            {
+              "t": 0,
+              "count": "1",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0.6,
+              "rot": 0,
+              "text": "Dreptul înainte, țeapăn, pe călcâi"
+            },
+            {
+              "t": 1,
+              "count": "2",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 1.2,
+              "rot": 0,
+              "text": "Stângul înainte, țeapăn, pe călcâi"
+            },
+            {
+              "t": 2,
+              "count": "3",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 1.8,
+              "rot": 0,
+              "text": "Din nou dreptul, genunchii aproape drepți"
+            },
+            {
+              "t": 3,
+              "count": "4",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 1.8,
+              "rot": 0,
+              "text": "Stângul lângă drept"
+            },
+            {
+              "t": 4,
+              "count": "5",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 1.2,
+              "rot": 0,
+              "text": "Înapoi cu dreptul, tot rigid"
+            },
+            {
+              "t": 5,
+              "count": "6",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0.6,
+              "rot": 0,
+              "text": "Înapoi cu stângul"
+            },
+            {
+              "t": 6,
+              "count": "7",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Dreptul la locul lui"
+            },
+            {
+              "t": 7,
+              "count": "8",
+              "foot": "L",
+              "type": "atingere",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Stângul lângă drept, oprire"
+            }
+          ]
+        },
+        {
+          "name": "Păpușa de cârpă",
+          "description": "Pași moi, cu genunchii îndoiți, leagăn din șolduri și o cădere ușoară pe loc.",
+          "beats": 8,
+          "start": {
+            "L": {
+              "x": -0.5,
+              "y": 0,
+              "rot": 0
+            },
+            "R": {
+              "x": 0.5,
+              "y": 0,
+              "rot": 0
+            }
+          },
+          "steps": [
+            {
+              "t": 0,
+              "count": "1",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.7,
+              "y": 0.3,
+              "rot": -20,
+              "text": "Stângul moale în lateral, genunchiul îndoit"
+            },
+            {
+              "t": 1,
+              "count": "2",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.7,
+              "y": 0.3,
+              "rot": 20,
+              "text": "Dreptul moale în lateral"
+            },
+            {
+              "t": 2,
+              "count": "3",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Revii, șoldurile se leagănă"
+            },
+            {
+              "t": 3,
+              "count": "4",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Dreptul, genunchii îndoiți"
+            },
+            {
+              "t": 4,
+              "count": "5",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Genunchii se îndoaie mai mult"
+            },
+            {
+              "t": 5,
+              "count": "6",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Te lași moale, ca și cum ai cădea"
+            },
+            {
+              "t": 6,
+              "count": "7",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Te ridici încet"
+            },
+            {
+              "t": 7,
+              "count": "8",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Stai drept, pregătit pentru păpușa de lemn"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "capul-umerii-genunchii",
+      "name": "Capul, umerii, genunchii, picioarele",
+      "origin": "joc cântat cunoscut în multe țări",
+      "era": "secolul XX",
+      "meter": "4/4",
+      "beatsPerBar": 4,
+      "bpm": {
+        "min": 90,
+        "max": 130,
+        "default": 104
+      },
+      "difficulty": 1,
+      "formation": "grup",
+      "summary": "Cântec de mișcare în care copiii ating pe rând capul, umerii, genunchii și picioarele, tot mai repede la fiecare repetare. Aproape toată mișcarea e în brațe; picioarele mențin ritmul cu mici îndoiri.",
+      "character": "Vesel și competitiv în felul lui; viteza crește și face jocul amuzant.",
+      "posture": "Picioarele depărtate cât lățimea umerilor, genunchii moi; mâinile ating fiecare parte a corpului numită.",
+      "music": "Melodie simplă în 4/4, cu un ton pe fiecare parte a corpului; se numără 1-2-3-4, iar a doua strofă este mai rapidă.",
+      "tips": [
+        "Învață mai întâi ordinea părților corpului.",
+        "Ține ritmul cu genunchii îndoiți ușor.",
+        "Cântă cu voce tare, ca să nu te pierzi.",
+        "Începe lent și accelerează treptat."
+      ],
+      "mistakes": [
+        "Se ating părțile corpului în altă ordine.",
+        "Se pierde ritmul când viteza crește.",
+        "Genunchii se blochează și mișcarea devine țeapănă."
+      ],
+      "figures": [
+        {
+          "name": "Strofa lentă",
+          "description": "Patru îndoiri de genunchi pe timpii melodiei, cu atingerea fiecărei părți a corpului.",
+          "beats": 8,
+          "start": {
+            "L": {
+              "x": -0.5,
+              "y": 0,
+              "rot": 0
+            },
+            "R": {
+              "x": 0.5,
+              "y": 0,
+              "rot": 0
+            }
+          },
+          "steps": [
+            {
+              "t": 0,
+              "count": "1",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Capul: îndoiești ușor genunchii"
+            },
+            {
+              "t": 1,
+              "count": "2",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Umerii: pas pe loc, genunchii moi"
+            },
+            {
+              "t": 2,
+              "count": "3",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Genunchii: te apleci, mâinile pe genunchi"
+            },
+            {
+              "t": 3,
+              "count": "4",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Picioarele: atingi vârfurile, apoi te ridici"
+            },
+            {
+              "t": 4,
+              "count": "1",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Capul, a doua oară"
+            },
+            {
+              "t": 5,
+              "count": "2",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Umerii: pas pe loc, greutate pe pingea"
+            },
+            {
+              "t": 6,
+              "count": "3",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Genunchii"
+            },
+            {
+              "t": 7,
+              "count": "4",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Picioarele"
+            }
+          ]
+        },
+        {
+          "name": "Strofa rapidă cu sărituri",
+          "description": "Strofa se repetă mai repede: câte o săritură mică pe fiecare bătaie, cu mâinile pe cap, umeri, genunchi și picioare.",
+          "beats": 4,
+          "start": {
+            "L": {
+              "x": -0.5,
+              "y": 0,
+              "rot": 0
+            },
+            "R": {
+              "x": 0.5,
+              "y": 0,
+              "rot": 0
+            }
+          },
+          "steps": [
+            {
+              "t": 0,
+              "count": "1",
+              "foot": "L",
+              "type": "saritura",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Săritură mică, mâinile pe cap"
+            },
+            {
+              "t": 0,
+              "count": "1",
+              "foot": "R",
+              "type": "saritura",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Ambele picioare aterizează odată"
+            },
+            {
+              "t": 1,
+              "count": "2",
+              "foot": "L",
+              "type": "saritura",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Săritură, mâinile pe umeri"
+            },
+            {
+              "t": 1,
+              "count": "2",
+              "foot": "R",
+              "type": "saritura",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Aterizezi moale"
+            },
+            {
+              "t": 2,
+              "count": "3",
+              "foot": "L",
+              "type": "saritura",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Săritură, mâinile pe genunchi"
+            },
+            {
+              "t": 2,
+              "count": "3",
+              "foot": "R",
+              "type": "saritura",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Genunchii se îndoaie la aterizare"
+            },
+            {
+              "t": 3,
+              "count": "4",
+              "foot": "L",
+              "type": "saritura",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Săritură, mâinile pe picioare"
+            },
+            {
+              "t": 3,
+              "count": "4",
+              "foot": "R",
+              "type": "saritura",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Revii în picioare, gata de repetiție"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dansul-pinguinilor",
+      "name": "Dansul pinguinilor",
+      "origin": "joc pentru copii (fără o origine unică)",
+      "era": "secolul XX",
+      "meter": "4/4",
+      "beatsPerBar": 4,
+      "bpm": {
+        "min": 96,
+        "max": 116,
+        "default": 104
+      },
+      "difficulty": 1,
+      "formation": "grup",
+      "summary": "Joc în care copiii merg legănat ca pinguinii, cu brațele lipite de corp și palmele ca niște aripioare. Se adaugă o învârtire în grup, ca într-o adunătură de pinguini.",
+      "character": "Pufos și caraghios, cu pași mici și legănare de corp.",
+      "posture": "Brațele drepte, lipite de corp, palmele în afară ca aripioarele; picioarele apropiate, pași mici.",
+      "music": "Muzică ușoară în 4/4, cu un ritm legănat; se numără 1-2-3-4, cu câte un pas pe timp.",
+      "tips": [
+        "Fă pași foarte mici, cu picioarele aproape.",
+        "Leagănă corpul de la un șold la altul.",
+        "Ține brațele aproape de corp, cu palmele în afară.",
+        "Rămâi aproape de ceilalți, ca într-o turmă."
+      ],
+      "mistakes": [
+        "Pașii devin prea mari și dispare legănarea.",
+        "Brațele se mișcă prea mult.",
+        "Copiii se lovesc în grup."
+      ],
+      "figures": [
+        {
+          "name": "Mersul legănat",
+          "description": "Pași mici înainte, cu vârful piciorului ușor întors în afară și un balans al corpului; figura înaintează.",
+          "beats": 8,
+          "start": {
+            "L": {
+              "x": -0.5,
+              "y": 0,
+              "rot": 0
+            },
+            "R": {
+              "x": 0.5,
+              "y": 0,
+              "rot": 0
+            }
+          },
+          "steps": [
+            {
+              "t": 0,
+              "count": "1",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.4,
+              "y": 0.4,
+              "rot": 15,
+              "text": "Dreptul mic, vârful în afară"
+            },
+            {
+              "t": 1,
+              "count": "2",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.4,
+              "y": 0.8,
+              "rot": -15,
+              "text": "Stângul mic, vârful în afară"
+            },
+            {
+              "t": 2,
+              "count": "3",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.4,
+              "y": 1.2,
+              "rot": 15,
+              "text": "Dreptul, legănat din corp"
+            },
+            {
+              "t": 3,
+              "count": "4",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.4,
+              "y": 1.6,
+              "rot": -15,
+              "text": "Stângul, același leagăn"
+            },
+            {
+              "t": 4,
+              "count": "5",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.4,
+              "y": 2,
+              "rot": 15,
+              "text": "Dreptul, mergi mai departe"
+            },
+            {
+              "t": 5,
+              "count": "6",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.4,
+              "y": 2.4,
+              "rot": -15,
+              "text": "Stângul, pas mic pe pingea"
+            },
+            {
+              "t": 6,
+              "count": "7",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.4,
+              "y": 2.8,
+              "rot": 15,
+              "text": "Dreptul, pas mic pe pingea"
+            },
+            {
+              "t": 7,
+              "count": "8",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.4,
+              "y": 2.8,
+              "rot": 0,
+              "text": "Stângul lângă drept, oprire"
+            }
+          ]
+        },
+        {
+          "name": "Adunarea pinguinilor",
+          "description": "Copiii se strâng într-un cerc mic și se învârt pe loc, cu pași foarte mici.",
+          "beats": 8,
+          "start": {
+            "L": {
+              "x": -0.5,
+              "y": 0,
+              "rot": 0
+            },
+            "R": {
+              "x": 0.5,
+              "y": 0,
+              "rot": 0
+            }
+          },
+          "steps": [
+            {
+              "t": 0,
+              "count": "1",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.4,
+              "y": 0,
+              "rot": 45,
+              "text": "Dreptul mic, începi să te întorci"
+            },
+            {
+              "t": 1,
+              "count": "2",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.4,
+              "y": 0,
+              "rot": 90,
+              "text": "Stângul, întoarcere spre dreapta"
+            },
+            {
+              "t": 2,
+              "count": "3",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.4,
+              "y": 0,
+              "rot": 135,
+              "text": "Dreptul, aproape de ceilalți"
+            },
+            {
+              "t": 3,
+              "count": "4",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.4,
+              "y": 0,
+              "rot": 180,
+              "text": "Stângul, ești cu spatele"
+            },
+            {
+              "t": 4,
+              "count": "5",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.4,
+              "y": 0,
+              "rot": 225,
+              "text": "Dreptul, continui învârtirea"
+            },
+            {
+              "t": 5,
+              "count": "6",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.4,
+              "y": 0,
+              "rot": 270,
+              "text": "Stângul, pas mic pe pingea"
+            },
+            {
+              "t": 6,
+              "count": "7",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.4,
+              "y": 0,
+              "rot": 315,
+              "text": "Dreptul, pas mic pe pingea"
+            },
+            {
+              "t": 7,
+              "count": "8",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.4,
+              "y": 0,
+              "rot": 360,
+              "text": "Stângul, fața din nou înainte"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dansul-cu-esarfe-copii",
+      "name": "Dansul cu eșarfe",
+      "origin": "creație pedagogică pentru copii (fără o origine unică)",
+      "era": "secolul XX",
+      "meter": "4/4",
+      "beatsPerBar": 4,
+      "bpm": {
+        "min": 72,
+        "max": 96,
+        "default": 84
+      },
+      "difficulty": 1,
+      "formation": "solo",
+      "summary": "Copiii mișcă eșarfe ușoare pe muzică lentă: valuri, cercuri și ridicări. Picioarele fac pași simpli, iar partea expresivă a dansului este în brațe.",
+      "character": "Calm și fluid; eșarfa dă mișcării lejeritate, ca un fluture sau un nor.",
+      "posture": "Trunchiul drept, brațele lungi și relaxate, eșarfa ținută la un capăt cu degetele; privirea urmărește eșarfa.",
+      "music": "Muzică lentă, liniștită, în 4/4, cu instrumente moi; se numără 1-2-3-4, iar eșarfa urmează timpii.",
+      "tips": [
+        "Lasă eșarfa să plutească, nu o trage.",
+        "Mișcă brațul din umăr, nu din încheietură.",
+        "Fă pași mici, ca eșarfa să nu se încurce în picioare.",
+        "Încearcă desene mari: cercuri, opturi, valuri."
+      ],
+      "mistakes": [
+        "Eșarfa este ținută prea strâns și mișcarea devine țeapănă.",
+        "Se fac pași mari și copiii se împiedică.",
+        "Se lovesc de ceilalți când rotesc eșarfele."
+      ],
+      "figures": [
+        {
+          "name": "Valurile",
+          "description": "Pas lateral spre dreapta și spre stânga, cu eșarfa care face un val larg deasupra capului.",
+          "beats": 8,
+          "start": {
+            "L": {
+              "x": -0.5,
+              "y": 0,
+              "rot": 0
+            },
+            "R": {
+              "x": 0.5,
+              "y": 0,
+              "rot": 0
+            }
+          },
+          "steps": [
+            {
+              "t": 0,
+              "count": "1",
+              "foot": "R",
+              "type": "pas",
+              "x": 1,
+              "y": 0,
+              "rot": 0,
+              "text": "Dreptul în lateral, eșarfa sus spre dreapta"
+            },
+            {
+              "t": 1,
+              "count": "2",
+              "foot": "L",
+              "type": "atingere",
+              "x": 0.4,
+              "y": 0,
+              "rot": 0,
+              "text": "Stângul atinge lângă drept, eșarfa coboară"
+            },
+            {
+              "t": 2,
+              "count": "3",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Stângul revine în centru, brațele plutesc"
+            },
+            {
+              "t": 3,
+              "count": "4",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Dreptul lângă stâng"
+            },
+            {
+              "t": 4,
+              "count": "5",
+              "foot": "L",
+              "type": "pas",
+              "x": -1,
+              "y": 0,
+              "rot": 0,
+              "text": "Stângul în lateral, eșarfa sus spre stânga"
+            },
+            {
+              "t": 5,
+              "count": "6",
+              "foot": "R",
+              "type": "atingere",
+              "x": -0.4,
+              "y": 0,
+              "rot": 0,
+              "text": "Dreptul atinge lângă stâng, eșarfa coboară"
+            },
+            {
+              "t": 6,
+              "count": "7",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Dreptul revine în centru"
+            },
+            {
+              "t": 7,
+              "count": "8",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Stângul lângă drept"
+            }
+          ]
+        },
+        {
+          "name": "Cercul cu eșarfa",
+          "description": "Patru pași în cerc mic, cu eșarfa care desenează un cerc deasupra capului.",
+          "beats": 8,
+          "start": {
+            "L": {
+              "x": -0.5,
+              "y": 0,
+              "rot": 0
+            },
+            "R": {
+              "x": 0.5,
+              "y": 0,
+              "rot": 0
+            }
+          },
+          "steps": [
+            {
+              "t": 0,
+              "count": "1",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0.4,
+              "rot": 0,
+              "text": "Dreptul înainte, eșarfa începe cercul"
+            },
+            {
+              "t": 1,
+              "count": "2",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0.8,
+              "rot": 0,
+              "text": "Stângul înainte, cercul continuă"
+            },
+            {
+              "t": 2,
+              "count": "3",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0.8,
+              "rot": 45,
+              "text": "Dreptul, te răsucești ușor"
+            },
+            {
+              "t": 3,
+              "count": "4",
+              "foot": "L",
+              "type": "pivot",
+              "x": -0.5,
+              "y": 0.8,
+              "rot": 90,
+              "text": "Stângul, un sfert de tură"
+            },
+            {
+              "t": 4,
+              "count": "5",
+              "foot": "R",
+              "type": "pivot",
+              "x": 0.5,
+              "y": 0.8,
+              "rot": 180,
+              "text": "Dreptul, întoarcere spre spate"
+            },
+            {
+              "t": 5,
+              "count": "6",
+              "foot": "L",
+              "type": "pivot",
+              "x": -0.5,
+              "y": 0.8,
+              "rot": 270,
+              "text": "Stângul, eșarfa sus"
+            },
+            {
+              "t": 6,
+              "count": "7",
+              "foot": "R",
+              "type": "pivot",
+              "x": 0.5,
+              "y": 0.8,
+              "rot": 360,
+              "text": "Dreptul, fața din nou înainte"
+            },
+            {
+              "t": 7,
+              "count": "8",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Stângul revine, brațele coboară"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hora-ursuletului",
+      "name": "Jocul ursulețului",
+      "origin": "joc pentru copii (fără o origine precizată)",
+      "era": "secolul XX",
+      "meter": "2/4",
+      "beatsPerBar": 2,
+      "bpm": {
+        "min": 84,
+        "max": 104,
+        "default": 96
+      },
+      "difficulty": 1,
+      "formation": "cerc",
+      "summary": "Joc cu mișcare în cerc în care copiii imită mersul greoi al ursului, cu legănare, apoi se ridică pe două labe. Pașii sunt simpli și sunt mai mult o mișcare de imitare decât un dans cu pași fixi.",
+      "character": "Greoi și blând, cu o notă de umor; mișcările sunt mari și lente.",
+      "posture": "Cerc cu mâinile prinse sau libere; greutatea se mută lent de pe un picior pe altul, genunchii îndoiți ca un urs.",
+      "music": "Melodie lentă în 2/4, cu pulsații ușor apăsate, de obicei cântată de adulți; se numără 1-2, cu pași mari pe fiecare timp.",
+      "tips": [
+        "Calcă apăsat, ca un urs, dar fără să tropăi puternic.",
+        "Legănă-te greoi de pe laba stângă pe cea dreaptă, cu brațele atârnând ca niște lăbi.",
+        "Rămâi în cerc, fără să te îndepărtezi de ceilalți.",
+        "Imită sunetul ursului."
+      ],
+      "mistakes": [
+        "Pașii devin prea mici și mișcarea nu seamănă cu un urs.",
+        "Copiii aleargă în loc să meargă lent.",
+        "Cercul se rupe când se ridică pe două labe."
+      ],
+      "figures": [
+        {
+          "name": "Mersul greoi de urs",
+          "description": "Patru pași laterali spre dreapta, cu greutatea mutată și șoldul legănat, apoi înapoi.",
+          "beats": 8,
+          "start": {
+            "L": {
+              "x": -0.5,
+              "y": 0,
+              "rot": 0
+            },
+            "R": {
+              "x": 0.5,
+              "y": 0,
+              "rot": 0
+            }
+          },
+          "steps": [
+            {
+              "t": 0,
+              "count": "1",
+              "foot": "R",
+              "type": "pas",
+              "x": 1,
+              "y": 0,
+              "rot": 0,
+              "text": "Dreptul lateral, greutate mare, genunchi moi"
+            },
+            {
+              "t": 1,
+              "count": "2",
+              "foot": "L",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Stângul se apropie greoi"
+            },
+            {
+              "t": 2,
+              "count": "3",
+              "foot": "R",
+              "type": "pas",
+              "x": 1.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Încă un pas greoi spre dreapta"
+            },
+            {
+              "t": 3,
+              "count": "4",
+              "foot": "L",
+              "type": "pas",
+              "x": 1,
+              "y": 0,
+              "rot": 0,
+              "text": "Stângul urmează"
+            },
+            {
+              "t": 4,
+              "count": "5",
+              "foot": "L",
+              "type": "pas",
+              "x": 0,
+              "y": 0,
+              "rot": 0,
+              "text": "Pornești înapoi cu stângul"
+            },
+            {
+              "t": 5,
+              "count": "6",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.9,
+              "y": 0,
+              "rot": 0,
+              "text": "Dreptul urmează"
+            },
+            {
+              "t": 6,
+              "count": "7",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Încă un pas lateral"
+            },
+            {
+              "t": 7,
+              "count": "8",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Dreptul revine, ești pe loc"
+            }
+          ]
+        },
+        {
+          "name": "Ursulețul se ridică",
+          "description": "Din ghemuit, ursul se ridică încet pe două labe, se leagănă și se așază din nou.",
+          "beats": 8,
+          "start": {
+            "L": {
+              "x": -0.5,
+              "y": 0,
+              "rot": 0
+            },
+            "R": {
+              "x": 0.5,
+              "y": 0,
+              "rot": 0
+            }
+          },
+          "steps": [
+            {
+              "t": 0,
+              "count": "1",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.6,
+              "y": 0,
+              "rot": 0,
+              "text": "Genunchii îndoiți, ursul stă jos"
+            },
+            {
+              "t": 1,
+              "count": "2",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.6,
+              "y": 0,
+              "rot": 0,
+              "text": "Picioarele ușor mai depărtate"
+            },
+            {
+              "t": 2,
+              "count": "3",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Te ridici încet, mâinile în sus"
+            },
+            {
+              "t": 3,
+              "count": "4",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "În picioare, ursul stă drept"
+            },
+            {
+              "t": 4,
+              "count": "5",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0.4,
+              "rot": -15,
+              "text": "Leagăn spre stânga, greoi"
+            },
+            {
+              "t": 5,
+              "count": "6",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0.4,
+              "rot": 15,
+              "text": "Leagăn spre dreapta"
+            },
+            {
+              "t": 6,
+              "count": "7",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Revii în centru"
+            },
+            {
+              "t": 7,
+              "count": "8",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Ursul se așază din nou"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "joc-de-primavara-cu-miscare",
+      "name": "Joc de primăvară cu mișcare",
+      "origin": "joc de grădiniță (fără o origine precizată)",
+      "era": "secolul XX",
+      "meter": "2/4",
+      "beatsPerBar": 2,
+      "bpm": {
+        "min": 100,
+        "max": 116,
+        "default": 108
+      },
+      "difficulty": 1,
+      "formation": "grup",
+      "summary": "Joc de grădiniță în care copiii fac mișcări care arată venirea primăverii: păsări care zboară, flori care cresc și ploaie care cade. Nu are pași fixi tradiționali, ci mers și mișcare liberă.",
+      "character": "Luminos și vesel, cu un sentiment de renaștere în mișcare.",
+      "posture": "Mers lejer, trunchiul drept, brațele libere; la „florile cresc” copiii se ridică de la ghemuit pe vârfuri.",
+      "music": "Cântec popular de primăvară în 2/4, cu strofe repetate; se numără 1-2, un pas pe timp.",
+      "tips": [
+        "Fă mișcări care spun povestea: zbor, creștere, ploaie.",
+        "Pășește ușor, ca pe iarba proaspătă.",
+        "Ridică-te încet pe vârfuri, ca o floare.",
+        "Privește-ți colegii, ca să mergeți împreună."
+      ],
+      "mistakes": [
+        "Mișcările nu urmează cuvintele cântecului.",
+        "Copiii aleargă și grupul se ciocnește.",
+        "Se face aceeași mișcare pentru toate strofele."
+      ],
+      "figures": [
+        {
+          "name": "Mersul de primăvară",
+          "description": "Patru pași ușori înainte, cu brațele ca niște aripi de păsări care zboară, apoi patru înapoi.",
+          "beats": 8,
+          "start": {
+            "L": {
+              "x": -0.5,
+              "y": 0,
+              "rot": 0
+            },
+            "R": {
+              "x": 0.5,
+              "y": 0,
+              "rot": 0
+            }
+          },
+          "steps": [
+            {
+              "t": 0,
+              "count": "1",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0.7,
+              "rot": 0,
+              "text": "Dreptul înainte, ușor, ca o pasăre"
+            },
+            {
+              "t": 1,
+              "count": "2",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 1.4,
+              "rot": 0,
+              "text": "Stângul înainte, brațele ca aripile"
+            },
+            {
+              "t": 2,
+              "count": "3",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 2.1,
+              "rot": 0,
+              "text": "Dreptul înainte"
+            },
+            {
+              "t": 3,
+              "count": "4",
+              "foot": "L",
+              "type": "atingere",
+              "x": -0.5,
+              "y": 2.1,
+              "rot": 0,
+              "text": "Aduci stângul, aripile se închid"
+            },
+            {
+              "t": 4,
+              "count": "1",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 1.4,
+              "rot": 0,
+              "text": "Înapoi cu stângul"
+            },
+            {
+              "t": 5,
+              "count": "2",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0.7,
+              "rot": 0,
+              "text": "Înapoi cu dreptul"
+            },
+            {
+              "t": 6,
+              "count": "3",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Stângul înapoi"
+            },
+            {
+              "t": 7,
+              "count": "4",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Dreptul lângă stângul"
+            }
+          ]
+        },
+        {
+          "name": "Florile cresc",
+          "description": "Din poziția ghemuită, copiii cresc încet pe vârfuri, apoi se leagănă ca florile în vânt.",
+          "beats": 8,
+          "start": {
+            "L": {
+              "x": -0.5,
+              "y": 0,
+              "rot": 0
+            },
+            "R": {
+              "x": 0.5,
+              "y": 0,
+              "rot": 0
+            }
+          },
+          "steps": [
+            {
+              "t": 0,
+              "count": "1",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Ghemuit, genunchii îndoiți, floarea e sămânță"
+            },
+            {
+              "t": 1,
+              "count": "2",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Încep să se ridice"
+            },
+            {
+              "t": 2,
+              "count": "3",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Genunchii se îndreaptă, brațele sus"
+            },
+            {
+              "t": 3,
+              "count": "4",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Pe vârfuri, floarea a înflorit"
+            },
+            {
+              "t": 4,
+              "count": "1",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.7,
+              "y": 0,
+              "rot": -10,
+              "text": "Legănat spre stânga, ca vântul"
+            },
+            {
+              "t": 5,
+              "count": "2",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.7,
+              "y": 0,
+              "rot": 10,
+              "text": "Legănat spre dreapta"
+            },
+            {
+              "t": 6,
+              "count": "3",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Revii la mijloc"
+            },
+            {
+              "t": 7,
+              "count": "4",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Te lași pe călcâie, floarea se închide"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dansul-soldatilor-de-jucarie",
+      "name": "Dansul soldățeilor de jucărie",
+      "origin": "joc pentru copii (fără o origine unică)",
+      "era": "secolul XX",
+      "meter": "4/4",
+      "beatsPerBar": 4,
+      "bpm": {
+        "min": 104,
+        "max": 124,
+        "default": 112
+      },
+      "difficulty": 1,
+      "formation": "grup",
+      "summary": "Joc de marș în care copiii merg țepeni ca niște soldățeii de jucărie, cu genunchii ridicați și brațele legănate, apoi se opresc și salută. Este un joc de coordonare și de ascultare de semnal.",
+      "character": "Hotărât și amuzant, cu o seriozitate jucată.",
+      "posture": "Spatele drept, bărbia sus, brațele legănate în opoziție cu picioarele; genunchiul se ridică până la jumătate de înălțime.",
+      "music": "Muzică de marș în 4/4, cu tobe; se numără 1-2-3-4, cu pasul pe fiecare timp.",
+      "tips": [
+        "Ridică genunchiul drept și lasă piciorul jos hotărât.",
+        "Leagănă brațul opus piciorului.",
+        "Ține coloana, nu privi în jos.",
+        "La „stai”, oprește-te imediat."
+      ],
+      "mistakes": [
+        "Brațul și piciorul din aceeași parte merg odată.",
+        "Se pierde ritmul de marș.",
+        "Copiii nu se opresc la semnal."
+      ],
+      "figures": [
+        {
+          "name": "Marșul cu genunchii sus",
+          "description": "Patru pași de marș cu genunchii ridicați, apoi o oprire și un salut scurt; figura înaintează.",
+          "beats": 8,
+          "start": {
+            "L": {
+              "x": -0.5,
+              "y": 0,
+              "rot": 0
+            },
+            "R": {
+              "x": 0.5,
+              "y": 0,
+              "rot": 0
+            }
+          },
+          "steps": [
+            {
+              "t": 0,
+              "count": "1",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0.8,
+              "rot": 0,
+              "text": "Dreptul sus, jos pe talpă, brațul stâng înainte"
+            },
+            {
+              "t": 1,
+              "count": "2",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 1.6,
+              "rot": 0,
+              "text": "Stângul sus, jos pe talpă"
+            },
+            {
+              "t": 2,
+              "count": "3",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 2.4,
+              "rot": 0,
+              "text": "Dreptul, marș ferm"
+            },
+            {
+              "t": 3,
+              "count": "4",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 3,
+              "rot": 0,
+              "text": "Stângul, marș ferm"
+            },
+            {
+              "t": 4,
+              "count": "1",
+              "foot": "R",
+              "type": "atingere",
+              "x": 0.5,
+              "y": 3,
+              "rot": 0,
+              "text": "Dreptul lângă stâng, oprire"
+            },
+            {
+              "t": 5,
+              "count": "2",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 3,
+              "rot": 0,
+              "text": "Stai drept, brațele pe lângă corp"
+            },
+            {
+              "t": 6,
+              "count": "3",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 3,
+              "rot": 0,
+              "text": "Salut cu mâna dreaptă la frunte"
+            },
+            {
+              "t": 7,
+              "count": "4",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 3,
+              "rot": 0,
+              "text": "Coborâți mâna, gata de marș"
+            }
+          ]
+        },
+        {
+          "name": "Întoarcerea la comandă",
+          "description": "Marș pe loc, apoi întoarcere completă în patru pași scurți și revenire în poziție.",
+          "beats": 8,
+          "start": {
+            "L": {
+              "x": -0.5,
+              "y": 0,
+              "rot": 0
+            },
+            "R": {
+              "x": 0.5,
+              "y": 0,
+              "rot": 0
+            }
+          },
+          "steps": [
+            {
+              "t": 0,
+              "count": "1",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Marș pe loc, genunchiul sus"
+            },
+            {
+              "t": 1,
+              "count": "2",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Marș pe loc"
+            },
+            {
+              "t": 2,
+              "count": "3",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Marș pe loc"
+            },
+            {
+              "t": 3,
+              "count": "4",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Marș pe loc, aștepți comanda"
+            },
+            {
+              "t": 4,
+              "count": "1",
+              "foot": "R",
+              "type": "pivot",
+              "x": 0.5,
+              "y": 0,
+              "rot": 90,
+              "text": "La comandă: un sfert de tură"
+            },
+            {
+              "t": 5,
+              "count": "2",
+              "foot": "L",
+              "type": "pivot",
+              "x": -0.5,
+              "y": 0,
+              "rot": 180,
+              "text": "Încă un sfert, ești cu spatele"
+            },
+            {
+              "t": 6,
+              "count": "3",
+              "foot": "R",
+              "type": "pivot",
+              "x": 0.5,
+              "y": 0,
+              "rot": 270,
+              "text": "Continui întoarcerea"
+            },
+            {
+              "t": 7,
+              "count": "4",
+              "foot": "L",
+              "type": "pivot",
+              "x": -0.5,
+              "y": 0,
+              "rot": 360,
+              "text": "Din nou cu fața înainte, atenție"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

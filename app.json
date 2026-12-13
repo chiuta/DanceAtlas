@@ -11,10 +11,11 @@
     "localStorage"
   ],
   "storageKeys": [
-    "danceatlas.invatate"
+    "danceatlas.invatate",
+    "lang"
   ],
-  "sizeBytes": 2095713,
-  "sha256": "482cdca3f3fed43958aebf68bc8d1e7e9838c68740ed7889805e793196a2c3a0",
+  "sizeBytes": 2252267,
+  "sha256": "c1402e4b15c12ff137868b75e95badabe37c9840285d6e67128c4dc465dd363f",
   "csp": {
     "present": true,
     "directives": {
@@ -35,7 +36,16 @@
   "features": {
     "export": true,
     "import": true,
-    "i18n": [],
+    "i18n": [
+      "ro",
+      "en",
+      "fr",
+      "it",
+      "es",
+      "pt",
+      "hu",
+      "de"
+    ],
     "pwa": {
       "manifest": true,
       "serviceWorker": true
@@ -50,7 +60,11 @@
       "share",
       "ux",
       "label",
-      "bundle"
+      "bundle",
+      "qr",
+      "p2p",
+      "sync",
+      "history"
     ]
   },
   "kit": {
@@ -65,7 +79,11 @@
       "share",
       "ux",
       "label",
-      "bundle"
+      "bundle",
+      "qr",
+      "p2p",
+      "sync",
+      "history"
     ]
   },
   "selfSerializing": false

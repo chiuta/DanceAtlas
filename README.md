@@ -1,21 +1,31 @@
 # DanceAtlas
 
-Aplicație web într-un singur fișier HTML, în limba română, care învață pași de dans: 564 de dansuri în 44 de familii, de la dansuri de salon și latino până la folclor românesc pe regiuni, Balcani, Africa, Asia, America Latină, Brazilia, street dance, dansuri istorice, tehnici de balet și dansuri cu obiecte.
+[Română](README.ro.md) · [English](README.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
-Pentru fiecare dans: tălpi animate pe podea, metronom, tempo reglabil, numărătoare pe bătăi, instrucțiuni pas cu pas, ținută, sfaturi și greșeli frecvente.
+A dance atlas with animated footprints, metronome and adjustable tempo, in a single HTML file.
 
-## Rulare
+**Version** · 1.0.0 · **Last updated** · 2026-12-13
 
-Deschide `index.html` în browser. Nu are nevoie de server sau de alte fișiere. Pe https devine instalabilă și funcționează offline (`manifest.webmanifest`, `sw.js`).
+**Interface languages** · Română, English, Français, Italiano, Español, Português, Deutsch, Magyar (dance descriptions are in Romanian)
 
-Face parte din colecția [chiuta.ro](https://chiuta.ro) și folosește [fff-kit](https://github.com/chiuta/chiuta.github.io/tree/main/fff-kit): dialogul „Transparență” (click pe versiune), copie de siguranță `.fff.json`, panou de accesibilitate, zoom, distribuire. Fără cereri externe, fără cont, fără urmărire.
+564 dances in 44 families: ballroom, Latin, swing, street, Romanian folk by region, Balkans, Africa, Asia, Latin America, historical dances, ballet and prop dances. For each dance: animated footprints on the floor, metronome, adjustable tempo, beat counting, steps, posture, tips and common mistakes.
 
-**Versiune** · 1.0.0 · **Ultima actualizare** · 2026-12-13
+## Usage
 
-## Date
+Open `index.html` in a browser: no server, account or network needed. Over https it can be installed and works offline. Clicking the version opens the “Transparency” dialog (external requests: 0, what is stored locally, declared SHA-256).
 
-Dansurile sunt incluse direct în `index.html`. Conținutul a fost scris din memorie și nu a fost verificat de un instructor de dans.
+## Privacy
 
-## Licență
+No account, no tracking, no external requests (CSP `connect-src 'none'`). The only local data: dances marked “learned” (`danceatlas.invatate`) and the language. `.fff.json` backup from the “Transparency” dialog.
 
-Apache License 2.0. Vezi `LICENSE` și `NOTICE`. Copyright (c) 2026 Alexandru-Ionuț Chiuță (Alexio).
+## Limits
+
+The content was written from memory by language models and **has not been checked by a dance instructor**; treat the steps as indicative. Uneven rhythms (e.g. 2+2+3) are described in text; the metronome ticks evenly. Interface translations (fr, it, es, pt, de, hu) are machine-made and not checked by native speakers.
+
+## Development
+
+Sources are in `src/` (`template.html`, `data/*.json`, `i18n/ui.json`). `node src/validate.js src/data/*.json`, `node src/build.js`, then the fff kit (see `CONTRIBUTING.md`). Do not edit `index.html` directly.
+
+## License
+
+Apache License 2.0 (see `LICENSE` and `NOTICE`). Copyright (c) 2026 Alexandru-Ionuț Chiuță (Alexio). Part of the [chiuta.ro](https://chiuta.ro) collection.

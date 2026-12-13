@@ -1,0 +1,2729 @@
+{
+  "family": {
+    "id": "street2",
+    "name": "Street dance, partea a doua",
+    "description": "Stiluri de stradă americane: tutting, boogaloo, jookin, litefeet și dansuri virale."
+  },
+  "dances": [
+    {
+      "id": "tutting",
+      "name": "Tutting",
+      "origin": "SUA",
+      "era": "anii 1970-1980; răspândit mai ales după anii 2000",
+      "meter": "4/4",
+      "beatsPerBar": 4,
+      "bpm": {
+        "min": 90,
+        "max": 110,
+        "default": 100
+      },
+      "difficulty": 3,
+      "formation": "solo",
+      "summary": "Dans de mișcare izolată: brațele, mâinile și degetele alcătuiesc unghiuri drepte și forme geometrice, adesea comparate cu pozele din arta egipteană veche. Picioarele sunt doar suportul; tot dansul se petrece în brațe.",
+      "character": "Precis, geometric, arhitectural, ca o construcție din cuburi.",
+      "posture": "Picioarele sunt doar suportul: stai drept, cu tălpile pe loc și genunchii moi, transferând greutatea abia perceptibil. Umerii rămân jos și nemișcați; brațele fac totul, cu coate și încheieturi la 90 de grade, degetele întinse și lipite.",
+      "music": "Hip-hop și funk cu tempo moderat; fiecare poziție a brațelor cade pe o bătaie, numărat 1-2-3-4, cu oprire fermă între poziții.",
+      "tips": [
+        "Ține fiecare poziție clar, apoi oprește-te complet înainte de următoarea.",
+        "Verifică în oglindă că unghiurile sunt de 90 de grade.",
+        "Păstrează degetele întinse și lipite, ca niște muchii de cutie.",
+        "Începe cu un singur braț, apoi adaugă-l pe celălalt."
+      ],
+      "mistakes": [
+        "Unghiuri rotunjite, cu coatele căzute",
+        "Umerii care urcă odată cu brațele",
+        "Tranziții lente, care strică aspectul de poziții fixe"
+      ],
+      "figures": [
+        {
+          "name": "Cutia din brațe",
+          "description": "Brațele desenează un dreptunghi în fața pieptului: pumnii se suprapun, apoi coatele deschid cutia. Picioarele rămân pe loc.",
+          "beats": 4,
+          "start": {
+            "L": {
+              "x": -0.5,
+              "y": 0,
+              "rot": 0
+            },
+            "R": {
+              "x": 0.5,
+              "y": 0,
+              "rot": 0
+            }
+          },
+          "steps": [
+            {
+              "t": 0,
+              "count": "1",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Greutate pe stâng; pumnii lipiți în fața pieptului"
+            },
+            {
+              "t": 1,
+              "count": "2",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Greutate pe drept; coatele sus, antebrațele orizontale"
+            },
+            {
+              "t": 2,
+              "count": "3",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Mâna dreaptă urcă pe verticală, 90 de grade la cot"
+            },
+            {
+              "t": 3,
+              "count": "4",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Mâinile deschid cutia, degetele întinse; oprire fermă"
+            }
+          ]
+        },
+        {
+          "name": "Scara de unghiuri",
+          "description": "Un braț urcă prin patru poziții fixe (pumn, cot, încheietură, degete), apoi celălalt îi ia locul. Picioarele nu se mută.",
+          "beats": 8,
+          "start": {
+            "L": {
+              "x": -0.5,
+              "y": 0,
+              "rot": 0
+            },
+            "R": {
+              "x": 0.5,
+              "y": 0,
+              "rot": 0
+            }
+          },
+          "steps": [
+            {
+              "t": 0,
+              "count": "1",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Brațul drept: pumn lângă piept, cot în lateral"
+            },
+            {
+              "t": 1,
+              "count": "2",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Antebrațul urcă vertical, palma spre interior"
+            },
+            {
+              "t": 2,
+              "count": "3",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Încheietura se îndoaie la 90 de grade, degetele orizontal"
+            },
+            {
+              "t": 3,
+              "count": "4",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Degetele se desfac pe un plan; oprește"
+            },
+            {
+              "t": 4,
+              "count": "5",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Brațul stâng preia: pumn lângă piept"
+            },
+            {
+              "t": 5,
+              "count": "6",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Antebrațul stâng urcă, oglindit față de cel drept"
+            },
+            {
+              "t": 6,
+              "count": "7",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Ambele brațe în unghi drept, față în față"
+            },
+            {
+              "t": 7,
+              "count": "8",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Coboară brațele pe verticală, înapoi în start"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "boogaloo",
+      "name": "Boogaloo",
+      "origin": "SUA (California)",
+      "era": "anii 1960-1970",
+      "meter": "4/4",
+      "beatsPerBar": 4,
+      "bpm": {
+        "min": 90,
+        "max": 110,
+        "default": 100
+      },
+      "difficulty": 3,
+      "formation": "solo",
+      "summary": "Stil funk de mișcare izolată din California, bazat pe rotiri fluide ale șoldurilor, genunchilor și pieptului, cu aspect „dezosat”. Picioarele servesc ca suport și deplasare; mișcarea vine din trunchi și articulații.",
+      "character": "Relaxat, ondulat, ca fără oase, cu șolduri și genunchi care se rotesc lin.",
+      "posture": "Picioarele sunt suportul: genunchi îndoiți, greutatea joasă, tălpile aproape pe loc. Rolurile se fac cu pieptul, șoldurile și genunchii (ca un cerc mic), iar brațele urmează libere, fără încordare.",
+      "music": "Funk lent și soul cu bas apăsat; o rotire sau un „roll” completă pe 2-4 bătăi.",
+      "tips": [
+        "Îndoaie genunchii și lasă tot corpul moale înainte să începi.",
+        "Desenează cercuri mici cu șoldul, nu mișcări mari.",
+        "Pornește rolul din piept și lasă-l să coboare spre genunchi.",
+        "Alternează genunchii spre interior și spre exterior fără să ridici tălpile."
+      ],
+      "mistakes": [
+        "Genunchi țepeni, care opresc ondularea",
+        "Mișcări prea mari și rapide, fără curgere",
+        "Ținerea respirației, care încordează pieptul"
+      ],
+      "figures": [
+        {
+          "name": "Rotația genunchilor",
+          "description": "Genunchii se rotesc alternativ spre interior și spre exterior, în timp ce pieptul și șoldurile ondulează. Tălpile rămân pe loc.",
+          "beats": 4,
+          "start": {
+            "L": {
+              "x": -0.5,
+              "y": 0,
+              "rot": 0
+            },
+            "R": {
+              "x": 0.5,
+              "y": 0,
+              "rot": 0
+            }
+          },
+          "steps": [
+            {
+              "t": 0,
+              "count": "1",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.6,
+              "y": 0,
+              "rot": -20,
+              "text": "Genunchiul stâng spre interior, vârful în afară; șoldul urmează"
+            },
+            {
+              "t": 1,
+              "count": "2",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.6,
+              "y": 0,
+              "rot": 20,
+              "text": "Genunchiul drept spre interior; pieptul se rotește"
+            },
+            {
+              "t": 2,
+              "count": "3",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Genunchii se deschid spre exterior, relaxat"
+            },
+            {
+              "t": 3,
+              "count": "4",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Revii centrat, șoldurile încheie cercul"
+            }
+          ]
+        },
+        {
+          "name": "Walkout (pasul de mers)",
+          "description": "Pași laterali cu genunchii îndoiți și călcâiele răsucite, pe care picioarele se târăsc într-o parte și revin. Corpul rămâne moale.",
+          "beats": 8,
+          "start": {
+            "L": {
+              "x": -0.5,
+              "y": 0,
+              "rot": 0
+            },
+            "R": {
+              "x": 0.5,
+              "y": 0,
+              "rot": 0
+            }
+          },
+          "steps": [
+            {
+              "t": 0,
+              "count": "1",
+              "foot": "L",
+              "type": "pas",
+              "x": -1.2,
+              "y": 0,
+              "rot": -30,
+              "text": "Stângul în lateral, genunchiul spre interior"
+            },
+            {
+              "t": 1,
+              "count": "2",
+              "foot": "R",
+              "type": "alunecare",
+              "x": -0.7,
+              "y": 0,
+              "rot": 30,
+              "text": "Dreptul alunecă spre stâng, pe pingea"
+            },
+            {
+              "t": 2,
+              "count": "3",
+              "foot": "L",
+              "type": "pas",
+              "x": -1.5,
+              "y": 0,
+              "rot": -30,
+              "text": "Încă un pas stânga, pieptul rotește"
+            },
+            {
+              "t": 3,
+              "count": "4",
+              "foot": "R",
+              "type": "alunecare",
+              "x": -1,
+              "y": 0,
+              "rot": 30,
+              "text": "Dreptul alunecă din nou"
+            },
+            {
+              "t": 4,
+              "count": "5",
+              "foot": "R",
+              "type": "pas",
+              "x": 0,
+              "y": 0,
+              "rot": 30,
+              "text": "Dreptul revine, genunchiul spre interior"
+            },
+            {
+              "t": 5,
+              "count": "6",
+              "foot": "L",
+              "type": "alunecare",
+              "x": -0.5,
+              "y": 0,
+              "rot": -30,
+              "text": "Stângul alunecă spre drept"
+            },
+            {
+              "t": 6,
+              "count": "7",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Dreptul în start, șoldul ondulează"
+            },
+            {
+              "t": 7,
+              "count": "8",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Stângul lângă drept, relaxat"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "robot-dance",
+      "name": "Robot",
+      "origin": "SUA",
+      "era": "anii 1970",
+      "meter": "4/4",
+      "beatsPerBar": 4,
+      "bpm": {
+        "min": 100,
+        "max": 120,
+        "default": 110
+      },
+      "difficulty": 2,
+      "formation": "solo",
+      "summary": "Dans de mișcare izolată în care corpul imită un robot: brațele, capul și trunchiul se mișcă pe segmente scurte, cu opriri ferme. Picioarele sunt doar suportul, cu pași mici și rigizi.",
+      "character": "Mecanic, rece și precis, cu opriri ferme la fiecare articulație, ca un automat.",
+      "posture": "Picioarele sunt doar suportul: stai drept, cu pași scurți și greutatea pe pingele. Brațele merg în unghiuri drepte, câte un segment odată (umăr, cot, încheietură); capul se mișcă separat, în trepte, privirea fixă.",
+      "music": "Electro, funk și synth-pop cu ritm clar; fiecare segment de mișcare cade pe o bătaie, numărat 1-2-3-4.",
+      "tips": [
+        "Oprește complet la finalul fiecărei mișcări, ca la o comandă.",
+        "Mișcă un singur segment odată: mai întâi umărul, apoi cotul, apoi mâna.",
+        "Rotește capul în trepte, nu într-o singură mișcare lină.",
+        "Tensionează brațele ca să pară metalice și revino brusc la rigiditate."
+      ],
+      "mistakes": [
+        "Mișcări fluide în loc de tăiate",
+        "Capul care nu se oprește odată cu trunchiul",
+        "Pași prea lungi, care strică impresia de mecanism"
+      ],
+      "figures": [
+        {
+          "name": "Mersul robotic",
+          "description": "Pași scurți și rigizi înainte, cu brațe în unghi: la fiecare pas un segment al brațului se mișcă și se oprește.",
+          "beats": 4,
+          "start": {
+            "L": {
+              "x": -0.5,
+              "y": 0,
+              "rot": 0
+            },
+            "R": {
+              "x": 0.5,
+              "y": 0,
+              "rot": 0
+            }
+          },
+          "steps": [
+            {
+              "t": 0,
+              "count": "1",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0.6,
+              "rot": 0,
+              "text": "Stângul înainte, drept; antebrațul drept urcă tăiat"
+            },
+            {
+              "t": 1,
+              "count": "2",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0.6,
+              "rot": 0,
+              "text": "Dreptul lângă stâng; capul se întoarce în trepte"
+            },
+            {
+              "t": 2,
+              "count": "3",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Înapoi cu stângul; brațul stâng urcă în unghi"
+            },
+            {
+              "t": 3,
+              "count": "4",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Dreptul revine; brațele coboară pe segmente"
+            }
+          ]
+        },
+        {
+          "name": "Rotirea robotului în patru opriri",
+          "description": "Corpul se rotește pe loc în patru opriri de câte 90 de grade, cu pauză de o bătaie. Brațele rămân în unghi drept.",
+          "beats": 8,
+          "start": {
+            "L": {
+              "x": -0.5,
+              "y": 0,
+              "rot": 0
+            },
+            "R": {
+              "x": 0.5,
+              "y": 0,
+              "rot": 0
+            }
+          },
+          "steps": [
+            {
+              "t": 0,
+              "count": "1",
+              "foot": "L",
+              "type": "pivot",
+              "x": -0.5,
+              "y": 0,
+              "rot": 90,
+              "text": "Pivot pe pingea la 90 de grade, oprire"
+            },
+            {
+              "t": 1,
+              "count": "2",
+              "foot": "R",
+              "type": "pivot",
+              "x": 0.5,
+              "y": 0,
+              "rot": 90,
+              "text": "Dreptul urmează; brațul drept în unghi"
+            },
+            {
+              "t": 2,
+              "count": "3",
+              "foot": "L",
+              "type": "pivot",
+              "x": -0.5,
+              "y": 0,
+              "rot": 180,
+              "text": "Încă 90 de grade, oprire clară"
+            },
+            {
+              "t": 3,
+              "count": "4",
+              "foot": "R",
+              "type": "pivot",
+              "x": 0.5,
+              "y": 0,
+              "rot": 180,
+              "text": "Dreptul urmează; capul se rotește în trepte"
+            },
+            {
+              "t": 4,
+              "count": "5",
+              "foot": "L",
+              "type": "pivot",
+              "x": -0.5,
+              "y": 0,
+              "rot": 270,
+              "text": "Încă 90 de grade, brațe în unghi"
+            },
+            {
+              "t": 5,
+              "count": "6",
+              "foot": "R",
+              "type": "pivot",
+              "x": 0.5,
+              "y": 0,
+              "rot": 270,
+              "text": "Dreptul urmează, oprire"
+            },
+            {
+              "t": 6,
+              "count": "7",
+              "foot": "L",
+              "type": "pivot",
+              "x": -0.5,
+              "y": 0,
+              "rot": 360,
+              "text": "Ultimul sfert, revii cu fața în față"
+            },
+            {
+              "t": 7,
+              "count": "8",
+              "foot": "R",
+              "type": "pivot",
+              "x": 0.5,
+              "y": 0,
+              "rot": 360,
+              "text": "Dreptul urmează; oprire completă"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wave-dance",
+      "name": "Wave (unda)",
+      "origin": "SUA",
+      "era": "anii 1970",
+      "meter": "4/4",
+      "beatsPerBar": 4,
+      "bpm": {
+        "min": 90,
+        "max": 110,
+        "default": 100
+      },
+      "difficulty": 3,
+      "formation": "solo",
+      "summary": "Dans de mișcare izolată în care o undă trece prin corp: de la un braț la celălalt peste piept, sau de la cap la picioare. Picioarele sunt doar suportul; unda circulă prin brațe și trunchi.",
+      "character": "Lichid și hipnotic, ca o undă pe apă care trece de la un umăr la celălalt.",
+      "posture": "Picioarele sunt doar suportul: greutatea egal pe ambele, genunchi ușor îndoiți. Unda trece prin umăr, cot, încheietură și degete (sau prin cap, piept și bazin), fără ca tălpile să se miște.",
+      "music": "Funk sau electro lent; o undă completă se întinde pe 4 bătăi, uneori pe 8.",
+      "tips": [
+        "Lasă unda să curgă prin fiecare încheietură, fără blocaje.",
+        "Pornește mișcarea din umăr, nu din mână.",
+        "Exersează întâi lent, apoi accelerează.",
+        "Ține tălpile ancorate, ca unda să rămână în trunchi și brațe."
+      ],
+      "mistakes": [
+        "Mișcări în salturi, fără curgere continuă",
+        "Genunchi blocați, care taie unda",
+        "Omiterea umerilor și a pieptului în traseu"
+      ],
+      "figures": [
+        {
+          "name": "Unda de braț",
+          "description": "Unda pornește din degetele mâinii stângi, urcă prin cot și umăr, trece peste piept și iese prin mâna dreaptă. Picioarele nu se mută.",
+          "beats": 8,
+          "start": {
+            "L": {
+              "x": -0.5,
+              "y": 0,
+              "rot": 0
+            },
+            "R": {
+              "x": 0.5,
+              "y": 0,
+              "rot": 0
+            }
+          },
+          "steps": [
+            {
+              "t": 0,
+              "count": "1",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Greutate pe stâng; vârfurile degetelor stângi urcă"
+            },
+            {
+              "t": 1,
+              "count": "2",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Unda trece prin încheietură și cot"
+            },
+            {
+              "t": 2,
+              "count": "3",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Ajunge la umărul stâng, care urcă"
+            },
+            {
+              "t": 3,
+              "count": "4",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Trece peste piept spre umărul drept"
+            },
+            {
+              "t": 4,
+              "count": "5",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Umărul drept urcă, cotul urmează"
+            },
+            {
+              "t": 5,
+              "count": "6",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Unda coboară prin antebrațul drept"
+            },
+            {
+              "t": 6,
+              "count": "7",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Încheietura dreaptă se rotește"
+            },
+            {
+              "t": 7,
+              "count": "8",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Unda iese prin degetele mâinii drepte"
+            }
+          ]
+        },
+        {
+          "name": "Unda de corp",
+          "description": "Unda coboară de la cap prin piept și bazin până la genunchi, apoi se întoarce. Picioarele rămân pe loc, doar genunchii cedează.",
+          "beats": 4,
+          "start": {
+            "L": {
+              "x": -0.5,
+              "y": 0,
+              "rot": 0
+            },
+            "R": {
+              "x": 0.5,
+              "y": 0,
+              "rot": 0
+            }
+          },
+          "steps": [
+            {
+              "t": 0,
+              "count": "1",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Capul se înclină înainte, pornește unda"
+            },
+            {
+              "t": 1,
+              "count": "2",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Pieptul se rotunjește, umerii înainte"
+            },
+            {
+              "t": 2,
+              "count": "3",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Bazinul împinge, genunchii se îndoaie"
+            },
+            {
+              "t": 3,
+              "count": "4",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Genunchii se întind, capul revine; unda se închide"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jookin",
+      "name": "Jookin (Memphis)",
+      "origin": "SUA (Memphis)",
+      "era": "anii 1990-2000",
+      "meter": "4/4",
+      "beatsPerBar": 4,
+      "bpm": {
+        "min": 70,
+        "max": 85,
+        "default": 78
+      },
+      "difficulty": 4,
+      "formation": "solo",
+      "summary": "Stil din Memphis, cu alunecări pe vârfuri, ridicări pe vârful piciorului și ondulații de picior, pe tempo lent. Spre deosebire de dansurile de mișcare izolată, aici picioarele sunt protagoniste.",
+      "character": "Fluid, alunecos și expresiv, cu glisări pe vârfuri pe un tempo lent.",
+      "posture": "Genunchi relaxați, greutate pe vârfuri; picioarele alunecă aproape de podea, trunchiul stă ușor aplecat și brațele cad libere.",
+      "music": "Rap de Memphis cu tempo lent și bas apăsat; mișcarea se simte pe jumătăți de bătaie.",
+      "tips": [
+        "Alunecă pe vârfuri, nu pe tălpile plate.",
+        "Coboară centrul de greutate prin genunchii moi.",
+        "Pornește din pingea, cu călcâiul abia ridicat.",
+        "Exersează pe podea netedă, cu șosete sau pantofi ușori."
+      ],
+      "mistakes": [
+        "Ridicarea tălpilor de pe podea, care strică alunecarea",
+        "Tensiune în umeri, care oprește fluiditatea",
+        "Tempo prea rapid, fără greutatea relaxată a stilului"
+      ],
+      "figures": [
+        {
+          "name": "Alunecarea jook",
+          "description": "Alunecare laterală pe vârfuri, cu schimbarea piciorului de sprijin.",
+          "beats": 4,
+          "start": {
+            "L": {
+              "x": -0.5,
+              "y": 0,
+              "rot": 0
+            },
+            "R": {
+              "x": 0.5,
+              "y": 0,
+              "rot": 0
+            }
+          },
+          "steps": [
+            {
+              "t": 0,
+              "count": "1",
+              "foot": "L",
+              "type": "alunecare",
+              "x": -1,
+              "y": 0,
+              "rot": 0,
+              "text": "Stângul alunecă în lateral, pe vârf"
+            },
+            {
+              "t": 1,
+              "count": "2",
+              "foot": "R",
+              "type": "alunecare",
+              "x": 0,
+              "y": 0,
+              "rot": 0,
+              "text": "Dreptul îl ajunge, genunchii moi"
+            },
+            {
+              "t": 2,
+              "count": "3",
+              "foot": "R",
+              "type": "alunecare",
+              "x": 1,
+              "y": 0,
+              "rot": 0,
+              "text": "Dreptul alunecă în lateral dreapta"
+            },
+            {
+              "t": 3,
+              "count": "4",
+              "foot": "L",
+              "type": "alunecare",
+              "x": 0,
+              "y": 0,
+              "rot": 0,
+              "text": "Stângul revine, centrat"
+            }
+          ]
+        },
+        {
+          "name": "Mersul pe vârfuri (gangsta walk)",
+          "description": "Mers lent înainte și înapoi pe vârfuri, cu genunchii în afară și ridicare ușoară a călcâiului.",
+          "beats": 8,
+          "start": {
+            "L": {
+              "x": -0.5,
+              "y": 0,
+              "rot": 0
+            },
+            "R": {
+              "x": 0.5,
+              "y": 0,
+              "rot": 0
+            }
+          },
+          "steps": [
+            {
+              "t": 0,
+              "count": "1",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 1,
+              "rot": 0,
+              "text": "Stângul înainte, pe vârf, călcâiul sus"
+            },
+            {
+              "t": 1,
+              "count": "2",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 2,
+              "rot": 0,
+              "text": "Dreptul înainte, tot pe vârf, șoldul cade"
+            },
+            {
+              "t": 2,
+              "count": "3",
+              "foot": "L",
+              "type": "atingere",
+              "x": -0.5,
+              "y": 2,
+              "rot": 0,
+              "text": "Stângul atinge ușor, genunchi în afară"
+            },
+            {
+              "t": 3,
+              "count": "4",
+              "foot": "R",
+              "type": "atingere",
+              "x": 0.5,
+              "y": 2,
+              "rot": 0,
+              "text": "Dreptul atinge, trunchiul coboară"
+            },
+            {
+              "t": 4,
+              "count": "5",
+              "foot": "L",
+              "type": "alunecare",
+              "x": -0.5,
+              "y": 1,
+              "rot": 0,
+              "text": "Stângul alunecă înapoi, pe vârf"
+            },
+            {
+              "t": 5,
+              "count": "6",
+              "foot": "R",
+              "type": "alunecare",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Dreptul alunecă înapoi"
+            },
+            {
+              "t": 6,
+              "count": "7",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Stângul în start, genunchi moi"
+            },
+            {
+              "t": 7,
+              "count": "8",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Dreptul lângă stângul; ondulație de picior"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "turfing",
+      "name": "Turfing",
+      "origin": "SUA (Oakland)",
+      "era": "anii 2000",
+      "meter": "4/4",
+      "beatsPerBar": 4,
+      "bpm": {
+        "min": 85,
+        "max": 100,
+        "default": 92
+      },
+      "difficulty": 4,
+      "formation": "solo",
+      "summary": "Stil din zona golfului San Francisco (Oakland), cu mișcări rapide, joase și teatrale, care mimează povești prin brațe, expresii și picioare. Caracteristice sunt căderile pe genunchi, pașii încrucișați și mimarea.",
+      "character": "Agresiv, expresiv și teatral, cu mimică și mișcări joase care spun o poveste.",
+      "posture": "Postură joasă, genunchi îndoiți, greutatea pe pingele; brațele și fața spun povestea, iar picioarele fac mișcările mici și rapide.",
+      "music": "Rap hyphy din Bay Area, cu bas puternic, în 4/4 relativ rapid.",
+      "tips": [
+        "Coboară din genunchi, nu din spate.",
+        "Folosește fața și brațele ca să „povestești” mișcarea.",
+        "Exersează căderea pe genunchi la jumătate de viteză, înainte de a o lega de mimica brațelor.",
+        "Alternează mișcările mari cu opriri bruște."
+      ],
+      "mistakes": [
+        "Mișcări prea mici, fără exagerarea specifică stilului",
+        "Spatele rotunjit în loc de genunchi îndoiți",
+        "Lipsa expresiei, care face dansul să arate sec"
+      ],
+      "figures": [
+        {
+          "name": "Topirea",
+          "description": "Genunchii se îndoaie adânc și revin, cu picioarele răsucite pe pingea.",
+          "beats": 4,
+          "start": {
+            "L": {
+              "x": -0.5,
+              "y": 0,
+              "rot": 0
+            },
+            "R": {
+              "x": 0.5,
+              "y": 0,
+              "rot": 0
+            }
+          },
+          "steps": [
+            {
+              "t": 0,
+              "count": "1",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.6,
+              "y": 0,
+              "rot": -20,
+              "text": "Genunchi în afară, coboară jos"
+            },
+            {
+              "t": 1,
+              "count": "2",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.6,
+              "y": 0,
+              "rot": 20,
+              "text": "Dreptul în lateral, rămâi jos"
+            },
+            {
+              "t": 2,
+              "count": "3",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.4,
+              "y": 0,
+              "rot": 0,
+              "text": "Revino parțial în sus, genunchi moi"
+            },
+            {
+              "t": 3,
+              "count": "4",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.4,
+              "y": 0,
+              "rot": 0,
+              "text": "Dreptul revine, ondulează"
+            }
+          ]
+        },
+        {
+          "name": "Pasul încrucișat și întoarcerea",
+          "description": "Un picior încrucișează peste celălalt, urmat de o răsucire pe pingea și o cădere ușoară pe genunchi.",
+          "beats": 8,
+          "start": {
+            "L": {
+              "x": -0.5,
+              "y": 0,
+              "rot": 0
+            },
+            "R": {
+              "x": 0.5,
+              "y": 0,
+              "rot": 0
+            }
+          },
+          "steps": [
+            {
+              "t": 0,
+              "count": "1",
+              "foot": "L",
+              "type": "pas",
+              "x": 0.2,
+              "y": 0.3,
+              "rot": 30,
+              "text": "Stângul încrucișează peste dreptul"
+            },
+            {
+              "t": 1,
+              "count": "2",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.8,
+              "y": 0,
+              "rot": 0,
+              "text": "Dreptul în lateral, genunchii moi"
+            },
+            {
+              "t": 2,
+              "count": "3",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.3,
+              "y": 0,
+              "rot": -30,
+              "text": "Stângul în lateral, greutate jos"
+            },
+            {
+              "t": 3,
+              "count": "4",
+              "foot": "R",
+              "type": "pivot",
+              "x": 0.5,
+              "y": 0,
+              "rot": 90,
+              "text": "Pivot pe dreptul, sfert de rotire"
+            },
+            {
+              "t": 4,
+              "count": "5",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0.3,
+              "rot": 90,
+              "text": "Stângul înainte, trunchiul aplecat"
+            },
+            {
+              "t": 5,
+              "count": "6",
+              "foot": "R",
+              "type": "atingere",
+              "x": 0.5,
+              "y": 0,
+              "rot": 90,
+              "text": "Dreptul atinge, genunchiul coboară"
+            },
+            {
+              "t": 6,
+              "count": "7",
+              "foot": "R",
+              "type": "pivot",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Revino cu fața în față, pe pingea"
+            },
+            {
+              "t": 7,
+              "count": "8",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Stângul lângă dreptul; oprire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "flexing",
+      "name": "Flexing (Flex)",
+      "origin": "SUA (Brooklyn)",
+      "era": "anii 2000",
+      "meter": "4/4",
+      "beatsPerBar": 4,
+      "bpm": {
+        "min": 60,
+        "max": 90,
+        "default": 75
+      },
+      "difficulty": 5,
+      "formation": "solo",
+      "summary": "Stil din Brooklyn, cunoscut pentru contorsiuni, îndoiri și izolări ale articulațiilor care imită cauciucul. Se combină cu mers de stradă și poze rapide.",
+      "character": "Teatral, flexibil și spectaculos, cu încheieturi răsucite ca de cauciuc.",
+      "posture": "Corpul foarte relaxat, articulații mobile; genunchii și coatele se îndoaie în direcții neașteptate, iar mâinile și umerii fac mișcări izolate.",
+      "music": "Reggae sau dancehall și hip-hop lent, cu tempo de jumătate; mișcările se așază pe bătaie și pe contratimp.",
+      "tips": [
+        "Încălzește umerii, coatele și gleznele înainte de orice figură.",
+        "Nu forța articulațiile peste limita corpului.",
+        "Lucrează întâi izolări mici, apoi leagă-le.",
+        "Menține controlul în pozițiile de „îndoire”."
+      ],
+      "mistakes": [
+        "Sărirea peste încălzire, ceea ce duce la accidentări",
+        "Forțarea articulațiilor în loc de a le mișca controlat",
+        "Mișcări neclare, fără opriri vizibile"
+      ],
+      "figures": [
+        {
+          "name": "Răsucirea brațelor",
+          "description": "Brațele se răsucesc în sens opus peste cap și în spatele corpului, ca de cauciuc.",
+          "beats": 4,
+          "start": {
+            "L": {
+              "x": -0.5,
+              "y": 0,
+              "rot": 0
+            },
+            "R": {
+              "x": 0.5,
+              "y": 0,
+              "rot": 0
+            }
+          },
+          "steps": [
+            {
+              "t": 0,
+              "count": "1",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Greutate pe stâng; brațul drept urcă peste cap"
+            },
+            {
+              "t": 1,
+              "count": "2",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Brațul drept trece înapoi, umăr rotit"
+            },
+            {
+              "t": 2,
+              "count": "3",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Brațul stâng urmează, răsucire completă"
+            },
+            {
+              "t": 3,
+              "count": "4",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Brațele revin libere, relaxate"
+            }
+          ]
+        },
+        {
+          "name": "Mers cu genunchi în interior",
+          "description": "Mers lent în care genunchii se îndoaie spre interior pe rând, iar picioarele se încrucișează ușor.",
+          "beats": 8,
+          "start": {
+            "L": {
+              "x": -0.5,
+              "y": 0,
+              "rot": 0
+            },
+            "R": {
+              "x": 0.5,
+              "y": 0,
+              "rot": 0
+            }
+          },
+          "steps": [
+            {
+              "t": 0,
+              "count": "1",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.3,
+              "y": 0.5,
+              "rot": 25,
+              "text": "Stângul înainte, genunchiul spre interior"
+            },
+            {
+              "t": 1,
+              "count": "2",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.3,
+              "y": 1,
+              "rot": -25,
+              "text": "Dreptul înainte, genunchiul spre interior"
+            },
+            {
+              "t": 2,
+              "count": "3",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.3,
+              "y": 1.5,
+              "rot": 25,
+              "text": "Stângul înainte, pieptul se răsucește"
+            },
+            {
+              "t": 3,
+              "count": "4",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.3,
+              "y": 2,
+              "rot": -25,
+              "text": "Dreptul înainte, umerii izolați"
+            },
+            {
+              "t": 4,
+              "count": "5",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 1,
+              "rot": 0,
+              "text": "Stângul înapoi, genunchii se îndreaptă"
+            },
+            {
+              "t": 5,
+              "count": "6",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0.5,
+              "rot": 0,
+              "text": "Dreptul înapoi, oprire"
+            },
+            {
+              "t": 6,
+              "count": "7",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Stângul în start"
+            },
+            {
+              "t": 7,
+              "count": "8",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Dreptul în start, genunchii relaxați"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "litefeet",
+      "name": "Litefeet",
+      "origin": "SUA (New York)",
+      "era": "anii 2000",
+      "meter": "4/4",
+      "beatsPerBar": 4,
+      "bpm": {
+        "min": 100,
+        "max": 120,
+        "default": 110
+      },
+      "difficulty": 4,
+      "formation": "solo",
+      "summary": "Stil de stradă din New York, cu mișcări ușoare și rapide de picioare pe vârfuri, lovituri, răsuciri și gesturi de teatru. Multe mișcări se fac în scenete scurte și în „battle”-uri.",
+      "character": "Jucăuș, agil și spectaculos, cu picioare rapide pe vârfuri și gesturi de scenetă.",
+      "posture": "Greutatea pe vârfuri, genunchi moi, brațe libere care urmează picioarele; mișcările sunt mici și precise, apropiate de podea.",
+      "music": "Muzică de club din New York, cu bas și ritm rapid, în 4/4.",
+      "tips": [
+        "Rămâi ușor pe vârfuri și nu lăsa călcâiele să cadă.",
+        "Mișcă picioarele rapid, dar cu umerii relaxați.",
+        "Folosește brațele pentru accent și poveste.",
+        "Exersează fiecare mișcare lent înainte de a o accelera."
+      ],
+      "mistakes": [
+        "Pași grei, cu tălpile lipite de podea",
+        "Lipsa preciziei: mișcările devin neclare",
+        "Ținuta rigidă, care strică agilitatea"
+      ],
+      "figures": [
+        {
+          "name": "Pasul ușor",
+          "description": "Pași scurți și rapizi pe vârfuri, înainte și înapoi, cu brațele libere.",
+          "beats": 4,
+          "start": {
+            "L": {
+              "x": -0.5,
+              "y": 0,
+              "rot": 0
+            },
+            "R": {
+              "x": 0.5,
+              "y": 0,
+              "rot": 0
+            }
+          },
+          "steps": [
+            {
+              "t": 0,
+              "count": "1",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0.5,
+              "rot": 0,
+              "text": "Vârful stâng înainte, ușor"
+            },
+            {
+              "t": 1,
+              "count": "2",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0.5,
+              "rot": 0,
+              "text": "Dreptul lângă stâng, tot pe vârf"
+            },
+            {
+              "t": 2,
+              "count": "3",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Înapoi pe stâng, ușor"
+            },
+            {
+              "t": 3,
+              "count": "4",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Dreptul revine, brațele ritmează"
+            }
+          ]
+        },
+        {
+          "name": "Răsucirea pe vârfuri",
+          "description": "Rotire rapidă pe vârf cu o lovitură mică înainte de revenire, în stilul scenic.",
+          "beats": 8,
+          "start": {
+            "L": {
+              "x": -0.5,
+              "y": 0,
+              "rot": 0
+            },
+            "R": {
+              "x": 0.5,
+              "y": 0,
+              "rot": 0
+            }
+          },
+          "steps": [
+            {
+              "t": 0,
+              "count": "1",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0.3,
+              "rot": 0,
+              "text": "Stângul înainte, pe vârf"
+            },
+            {
+              "t": 1,
+              "count": "2",
+              "foot": "R",
+              "type": "pivot",
+              "x": 0.5,
+              "y": 0,
+              "rot": 90,
+              "text": "Pivot pe dreptul, sfert de rotire"
+            },
+            {
+              "t": 2,
+              "count": "3",
+              "foot": "L",
+              "type": "lovitura",
+              "x": -0.8,
+              "y": 0.4,
+              "rot": 90,
+              "text": "Stângul lovește mic înainte"
+            },
+            {
+              "t": 3,
+              "count": "4",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0,
+              "rot": 90,
+              "text": "Stângul coboară"
+            },
+            {
+              "t": 4,
+              "count": "5",
+              "foot": "R",
+              "type": "pivot",
+              "x": 0.5,
+              "y": 0,
+              "rot": 180,
+              "text": "Încă un sfert, pe vârf"
+            },
+            {
+              "t": 5,
+              "count": "6",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0,
+              "rot": 180,
+              "text": "Stângul alături, ușor"
+            },
+            {
+              "t": 6,
+              "count": "7",
+              "foot": "R",
+              "type": "pivot",
+              "x": 0.5,
+              "y": 0,
+              "rot": 360,
+              "text": "Pivot de revenire, cu brațe deschise"
+            },
+            {
+              "t": 7,
+              "count": "8",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0,
+              "rot": 360,
+              "text": "Stângul alături; poză scurtă"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crip-walk",
+      "name": "Crip Walk",
+      "origin": "SUA (Los Angeles)",
+      "era": "anii 1970",
+      "meter": "4/4",
+      "beatsPerBar": 4,
+      "bpm": {
+        "min": 85,
+        "max": 100,
+        "default": 92
+      },
+      "difficulty": 4,
+      "formation": "solo",
+      "summary": "Stil din Los Angeles (Compton), cu pași rapizi pe vârfuri și călcâie, încrucișări și lovituri, dansat inițial în anumite medii de cartier. Se bazează pe tehnica picioarelor.",
+      "character": "Energic, ritmic și încrezător, cu pași rapizi de vârf și călcâi în ritm susținut.",
+      "posture": "Corp relaxat, brațe în balans liber; picioarele execută rapid pași cu călcâiul și vârful, aproape de podea.",
+      "music": "G-funk, hip-hop de pe coasta de vest, în 4/4 mediu.",
+      "tips": [
+        "Ține picioarele aproape de podea.",
+        "Menține un ritm constant, nu grăbi.",
+        "Brațele urmează picioarele relaxat.",
+        "Începe lent, apoi crește viteza."
+      ],
+      "mistakes": [
+        "Sărituri prea mari, care strică alunecările",
+        "Tensiune în corp, care face pașii grei",
+        "Ritm neregulat între călcâi și vârf"
+      ],
+      "figures": [
+        {
+          "name": "Heel-toe încrucișat",
+          "description": "Alternarea rapidă a călcâiului și vârfului, cu încrucișări mici, picioarele aproape de podea.",
+          "beats": 4,
+          "start": {
+            "L": {
+              "x": -0.5,
+              "y": 0,
+              "rot": 0
+            },
+            "R": {
+              "x": 0.5,
+              "y": 0,
+              "rot": 0
+            }
+          },
+          "steps": [
+            {
+              "t": 0,
+              "count": "1",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.3,
+              "y": 0.3,
+              "rot": 0,
+              "text": "Stângul în față, călcâi"
+            },
+            {
+              "t": 1,
+              "count": "2",
+              "foot": "R",
+              "type": "atingere",
+              "x": 0.6,
+              "y": 0.1,
+              "rot": 0,
+              "text": "Dreptul atinge cu vârful, înapoi"
+            },
+            {
+              "t": 2,
+              "count": "3",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.3,
+              "y": 0.3,
+              "rot": 0,
+              "text": "Dreptul încrucișează în față"
+            },
+            {
+              "t": 3,
+              "count": "4",
+              "foot": "L",
+              "type": "atingere",
+              "x": -0.6,
+              "y": 0.1,
+              "rot": 0,
+              "text": "Stângul atinge cu vârful, înapoi"
+            }
+          ]
+        },
+        {
+          "name": "Shuffle cu lovitură",
+          "description": "Shuffle rapid de picioare pe loc, cu o lovitură mică înapoi la final.",
+          "beats": 8,
+          "start": {
+            "L": {
+              "x": -0.5,
+              "y": 0,
+              "rot": 0
+            },
+            "R": {
+              "x": 0.5,
+              "y": 0,
+              "rot": 0
+            }
+          },
+          "steps": [
+            {
+              "t": 0,
+              "count": "1",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.4,
+              "y": 0.2,
+              "rot": 0,
+              "text": "Stângul înainte, rapid"
+            },
+            {
+              "t": 0.5,
+              "count": "și",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.4,
+              "y": 0.2,
+              "rot": 0,
+              "text": "Dreptul lângă stâng"
+            },
+            {
+              "t": 1,
+              "count": "2",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.4,
+              "y": 0,
+              "rot": 0,
+              "text": "Stângul înapoi, pe pingea"
+            },
+            {
+              "t": 1.5,
+              "count": "și",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.4,
+              "y": 0,
+              "rot": 0,
+              "text": "Dreptul înapoi"
+            },
+            {
+              "t": 2,
+              "count": "3",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.4,
+              "y": 0.2,
+              "rot": 0,
+              "text": "Stângul înainte, călcâi"
+            },
+            {
+              "t": 3,
+              "count": "4",
+              "foot": "R",
+              "type": "lovitura",
+              "x": 0.5,
+              "y": -0.4,
+              "rot": 0,
+              "text": "Dreptul lovește mic înapoi"
+            },
+            {
+              "t": 4,
+              "count": "5",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Dreptul revine"
+            },
+            {
+              "t": 5,
+              "count": "6",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Stângul lângă drept"
+            },
+            {
+              "t": 6,
+              "count": "7",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Greutate centrată"
+            },
+            {
+              "t": 7,
+              "count": "8",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Oprire, brațele în balans"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "harlem-shake-original",
+      "name": "Harlem Shake (original)",
+      "origin": "SUA (Harlem, New York)",
+      "era": "anii 1980",
+      "meter": "4/4",
+      "beatsPerBar": 4,
+      "bpm": {
+        "min": 100,
+        "max": 110,
+        "default": 105
+      },
+      "difficulty": 2,
+      "formation": "solo",
+      "summary": "Dans din Harlem în care umerii și pieptul se scutură pe rând, în stil liber. Este diferit de dansul din clipurile virale din 2013.",
+      "character": "Jucăuș, relaxat și ritmic, cu umeri și piept care se scutură pe rând.",
+      "posture": "Genunchi ușor îndoiți; umerii și pieptul se scutură independent, brațele sunt libere, ușor îndoite.",
+      "music": "Hip-hop și rap din New York, în 4/4; scuturare pe bătaie.",
+      "tips": [
+        "Scutură umerii pe rând, nu împreună.",
+        "Ține partea de jos relaxată, cu genunchi moi.",
+        "Păstrează ritmul pe bătaie.",
+        "Adaugă brațele liber, fără să încordezi."
+      ],
+      "mistakes": [
+        "Mișcare rigidă, fără scuturare reală",
+        "Pierderea ritmului la schimbarea umerilor",
+        "Scuturare doar a capului, nu a pieptului"
+      ],
+      "figures": [
+        {
+          "name": "Scuturarea umerilor",
+          "description": "Umerii se mișcă alternativ cu legănare scurtă, pe loc.",
+          "beats": 4,
+          "start": {
+            "L": {
+              "x": -0.5,
+              "y": 0,
+              "rot": 0
+            },
+            "R": {
+              "x": 0.5,
+              "y": 0,
+              "rot": 0
+            }
+          },
+          "steps": [
+            {
+              "t": 0,
+              "count": "1",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.6,
+              "y": 0,
+              "rot": 0,
+              "text": "Greutate pe stâng; umărul stâng sus"
+            },
+            {
+              "t": 1,
+              "count": "2",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Greutate pe drept; umărul drept sus"
+            },
+            {
+              "t": 2,
+              "count": "3",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Greutate pe stâng; umerii scuturați repede"
+            },
+            {
+              "t": 3,
+              "count": "4",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.6,
+              "y": 0,
+              "rot": 0,
+              "text": "Greutate pe drept; pieptul scuturat"
+            }
+          ]
+        },
+        {
+          "name": "Coborâre cu scuturare",
+          "description": "Coboară ușor din genunchi și revino în sus, cu pieptul scuturat și brațele libere.",
+          "beats": 8,
+          "start": {
+            "L": {
+              "x": -0.5,
+              "y": 0,
+              "rot": 0
+            },
+            "R": {
+              "x": 0.5,
+              "y": 0,
+              "rot": 0
+            }
+          },
+          "steps": [
+            {
+              "t": 0,
+              "count": "1",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.6,
+              "y": 0.2,
+              "rot": 0,
+              "text": "Stângul înainte, începe coborârea"
+            },
+            {
+              "t": 1,
+              "count": "2",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.6,
+              "y": 0.2,
+              "rot": 0,
+              "text": "Dreptul lângă, genunchii îndoiți"
+            },
+            {
+              "t": 2,
+              "count": "3",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.6,
+              "y": 0.2,
+              "rot": 0,
+              "text": "Rămâi jos, scutură pieptul"
+            },
+            {
+              "t": 3,
+              "count": "4",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.6,
+              "y": 0.2,
+              "rot": 0,
+              "text": "Rămâi jos, umerii alternează"
+            },
+            {
+              "t": 4,
+              "count": "5",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Revino în sus, stângul în start"
+            },
+            {
+              "t": 5,
+              "count": "6",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Dreptul în start"
+            },
+            {
+              "t": 6,
+              "count": "7",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Umerii scuturați repede"
+            },
+            {
+              "t": 7,
+              "count": "8",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Oprire cu brațele libere"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "milly-rock",
+      "name": "Milly Rock",
+      "origin": "SUA (Brooklyn)",
+      "era": "anii 2010",
+      "meter": "4/4",
+      "beatsPerBar": 4,
+      "bpm": {
+        "min": 65,
+        "max": 85,
+        "default": 75
+      },
+      "difficulty": 1,
+      "formation": "solo",
+      "summary": "Dans simplu din anii 2010 în care brațele se leagănă alternativ peste corp, cu mici sărituri laterale. Se dansează relaxat, cu aer de nepăsare.",
+      "character": "Relaxat și încrezător, cu brațe care se leagănă peste piept și aer de nepăsare.",
+      "posture": "Genunchi moi, trunchiul ușor aplecat; brațele trec peste piept în diagonală, în ritm cu săriturile laterale.",
+      "music": "Trap și hip-hop lent; balans pe fiecare bătaie.",
+      "tips": [
+        "Balansează ușor din șolduri, cu genunchii moi.",
+        "Începe cu un pas lateral mic, apoi adaugă brațele.",
+        "Lasă brațele să treacă peste piept în contratimp cu mica săritură laterală a picioarelor.",
+        "Nu forța mișcarea: lasă încheieturile moi și rămâi cu aerul relaxat al dansului."
+      ],
+      "mistakes": [
+        "Prea multă tensiune în brațe",
+        "Mișcări mari, care strică relaxarea",
+        "Săritura în loc de balans"
+      ],
+      "figures": [
+        {
+          "name": "Balansul de bază",
+          "description": "Mici sărituri laterale cu brațele balansate peste corp, în ritm cu bătaia.",
+          "beats": 4,
+          "start": {
+            "L": {
+              "x": -0.5,
+              "y": 0,
+              "rot": 0
+            },
+            "R": {
+              "x": 0.5,
+              "y": 0,
+              "rot": 0
+            }
+          },
+          "steps": [
+            {
+              "t": 0,
+              "count": "1",
+              "foot": "L",
+              "type": "saritura",
+              "x": -0.7,
+              "y": 0,
+              "rot": 0,
+              "text": "Săritură mică stânga, brațul stâng peste piept"
+            },
+            {
+              "t": 1,
+              "count": "2",
+              "foot": "R",
+              "type": "saritura",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Săritură mică dreapta, brațul drept peste piept"
+            },
+            {
+              "t": 2,
+              "count": "3",
+              "foot": "L",
+              "type": "saritura",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Încă o săritură stânga, brațe peste corp"
+            },
+            {
+              "t": 3,
+              "count": "4",
+              "foot": "R",
+              "type": "saritura",
+              "x": 0.7,
+              "y": 0,
+              "rot": 0,
+              "text": "Săritură dreapta, brațe relaxate"
+            }
+          ]
+        },
+        {
+          "name": "Milly cu sfert de întoarcere",
+          "description": "Aceeași mișcare a brațelor, cu o răsucire pe călcâie spre dreapta și revenire.",
+          "beats": 8,
+          "start": {
+            "L": {
+              "x": -0.5,
+              "y": 0,
+              "rot": 0
+            },
+            "R": {
+              "x": 0.5,
+              "y": 0,
+              "rot": 0
+            }
+          },
+          "steps": [
+            {
+              "t": 0,
+              "count": "1",
+              "foot": "L",
+              "type": "saritura",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Săritură mică, brațul stâng peste piept"
+            },
+            {
+              "t": 1,
+              "count": "2",
+              "foot": "R",
+              "type": "pivot",
+              "x": 0.5,
+              "y": 0,
+              "rot": 45,
+              "text": "Pivot ușor spre dreapta"
+            },
+            {
+              "t": 2,
+              "count": "3",
+              "foot": "L",
+              "type": "saritura",
+              "x": -0.5,
+              "y": 0,
+              "rot": 45,
+              "text": "Săritură, brațul peste piept"
+            },
+            {
+              "t": 3,
+              "count": "4",
+              "foot": "R",
+              "type": "pivot",
+              "x": 0.5,
+              "y": 0,
+              "rot": 90,
+              "text": "Încă 45 de grade, brațe libere"
+            },
+            {
+              "t": 4,
+              "count": "5",
+              "foot": "L",
+              "type": "saritura",
+              "x": -0.5,
+              "y": 0,
+              "rot": 90,
+              "text": "Săritură, brațul stâng peste piept"
+            },
+            {
+              "t": 5,
+              "count": "6",
+              "foot": "R",
+              "type": "pivot",
+              "x": 0.5,
+              "y": 0,
+              "rot": 45,
+              "text": "Revine spre față"
+            },
+            {
+              "t": 6,
+              "count": "7",
+              "foot": "L",
+              "type": "saritura",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Săritură, brațe peste piept"
+            },
+            {
+              "t": 7,
+              "count": "8",
+              "foot": "R",
+              "type": "pivot",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Oprire, față în față"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "whip-dance",
+      "name": "Whip",
+      "origin": "SUA (Atlanta)",
+      "era": "anii 2010",
+      "meter": "4/4",
+      "beatsPerBar": 4,
+      "bpm": {
+        "min": 70,
+        "max": 85,
+        "default": 76
+      },
+      "difficulty": 1,
+      "formation": "solo",
+      "summary": "Dans viral din anii 2010, în care o mână face o mișcare de amestecare (ca la gătit), în timp ce corpul se leagănă lateral. Se combină des cu un pas „nae nae”.",
+      "character": "Distractiv, ușor și relaxat, cu mâna care amestecă și corpul care se leagănă.",
+      "posture": "Genunchi ușor îndoiți; un braț face cercuri mici în față (ca la amestecat), celălalt stă relaxat; corpul se leagănă din șolduri.",
+      "music": "Hip-hop lent și trap, în 4/4; mișcarea cade pe fiecare bătaie.",
+      "tips": [
+        "Fă cercuri mici și relaxate cu mâna.",
+        "Leagănă ușor din șolduri, nu din umeri.",
+        "Sincronizează un cerc al mâinii cu fiecare legănare laterală a șoldurilor, pe bătaie.",
+        "Poți combina cu mișcarea nae nae pentru varietate."
+      ],
+      "mistakes": [
+        "Cercuri prea mari, care strică ritmul",
+        "Rigiditate în încheietură",
+        "Pierderea ritmului la schimbarea mâinii"
+      ],
+      "figures": [
+        {
+          "name": "Whip pe loc",
+          "description": "Mâna dreaptă face cercuri mici în față, în timp ce greutatea trece lent dintr-o parte în alta.",
+          "beats": 4,
+          "start": {
+            "L": {
+              "x": -0.5,
+              "y": 0,
+              "rot": 0
+            },
+            "R": {
+              "x": 0.5,
+              "y": 0,
+              "rot": 0
+            }
+          },
+          "steps": [
+            {
+              "t": 0,
+              "count": "1",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.7,
+              "y": 0,
+              "rot": 0,
+              "text": "Stângul lateral, cerc mic cu mâna dreaptă"
+            },
+            {
+              "t": 1,
+              "count": "2",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Dreptul lateral, cercul continuă"
+            },
+            {
+              "t": 2,
+              "count": "3",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Stângul lateral, cercul continuă"
+            },
+            {
+              "t": 3,
+              "count": "4",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.7,
+              "y": 0,
+              "rot": 0,
+              "text": "Dreptul lateral, mâna se oprește"
+            }
+          ]
+        },
+        {
+          "name": "Whip cu întoarcere",
+          "description": "Mâna face cercul în timp ce corpul se întoarce cu o jumătate de rotire, apoi revine.",
+          "beats": 8,
+          "start": {
+            "L": {
+              "x": -0.5,
+              "y": 0,
+              "rot": 0
+            },
+            "R": {
+              "x": 0.5,
+              "y": 0,
+              "rot": 0
+            }
+          },
+          "steps": [
+            {
+              "t": 0,
+              "count": "1",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Stângul pe loc, cerc cu mâna"
+            },
+            {
+              "t": 1,
+              "count": "2",
+              "foot": "R",
+              "type": "pivot",
+              "x": 0.5,
+              "y": 0,
+              "rot": 45,
+              "text": "Pivot pe drept, sfert de rotire"
+            },
+            {
+              "t": 2,
+              "count": "3",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0.2,
+              "rot": 90,
+              "text": "Stângul urmează, cerc cu mâna"
+            },
+            {
+              "t": 3,
+              "count": "4",
+              "foot": "R",
+              "type": "pivot",
+              "x": 0.5,
+              "y": 0,
+              "rot": 180,
+              "text": "Jumătate de rotire"
+            },
+            {
+              "t": 4,
+              "count": "5",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0,
+              "rot": 180,
+              "text": "Stângul lângă dreptul, cerc"
+            },
+            {
+              "t": 5,
+              "count": "6",
+              "foot": "R",
+              "type": "pivot",
+              "x": 0.5,
+              "y": 0,
+              "rot": 90,
+              "text": "Revine spre dreapta"
+            },
+            {
+              "t": 6,
+              "count": "7",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Stângul în start"
+            },
+            {
+              "t": 7,
+              "count": "8",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Dreptul în start; mâna odihnește"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "running-man",
+      "name": "Running Man",
+      "origin": "SUA",
+      "era": "anii 1980",
+      "meter": "4/4",
+      "beatsPerBar": 4,
+      "bpm": {
+        "min": 90,
+        "max": 110,
+        "default": 100
+      },
+      "difficulty": 3,
+      "formation": "solo",
+      "summary": "Dans în care un picior alunecă înapoi în timp ce celălalt genunchi urcă, ca la alergat pe loc. Se poate dansa și în variantă inversă, alunecând înainte.",
+      "character": "Dinamic și jucăuș, ca o alergare pe loc cu alunecări.",
+      "posture": "Trunchiul ușor aplecat, brațele alternează ca la alergat, genunchii moi; piciorul de sprijin alunecă pe pingea.",
+      "music": "Hip-hop, funk și new jack swing, în 4/4.",
+      "tips": [
+        "Alunecă piciorul de sprijin înapoi, nu sări.",
+        "Ridică genunchiul opus în același moment.",
+        "Alternează brațele ca la alergat.",
+        "Fă mai întâi alunecarea piciorului de sprijin pe 4 timpi lenți, apoi pe unul singur."
+      ],
+      "mistakes": [
+        "Alunecare prea mare, care pierde echilibrul",
+        "Pași fără ritm, nealiniați cu bătaia",
+        "Brațele care nu se potrivesc cu picioarele"
+      ],
+      "figures": [
+        {
+          "name": "Running man",
+          "description": "Piciorul de sprijin alunecă înapoi pe pingea, în timp ce genunchiul opus urcă, apoi coboară și se schimbă piciorul.",
+          "beats": 4,
+          "start": {
+            "L": {
+              "x": -0.5,
+              "y": 0,
+              "rot": 0
+            },
+            "R": {
+              "x": 0.5,
+              "y": 0,
+              "rot": 0
+            }
+          },
+          "steps": [
+            {
+              "t": 0,
+              "count": "1",
+              "foot": "L",
+              "type": "alunecare",
+              "x": -0.5,
+              "y": -0.4,
+              "rot": 0,
+              "text": "Stângul alunecă înapoi pe pingea"
+            },
+            {
+              "t": 0.5,
+              "count": "și",
+              "foot": "R",
+              "type": "atingere",
+              "x": 0.5,
+              "y": 0.3,
+              "rot": 0,
+              "text": "Genunchiul drept urcă în față"
+            },
+            {
+              "t": 1,
+              "count": "2",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Dreptul coboară, preia greutatea"
+            },
+            {
+              "t": 1.5,
+              "count": "și",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Stângul revine lângă dreptul"
+            },
+            {
+              "t": 2,
+              "count": "3",
+              "foot": "R",
+              "type": "alunecare",
+              "x": 0.5,
+              "y": -0.4,
+              "rot": 0,
+              "text": "Dreptul alunecă înapoi"
+            },
+            {
+              "t": 2.5,
+              "count": "și",
+              "foot": "L",
+              "type": "atingere",
+              "x": -0.5,
+              "y": 0.3,
+              "rot": 0,
+              "text": "Genunchiul stâng urcă în față"
+            },
+            {
+              "t": 3,
+              "count": "4",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Stângul coboară, preia greutatea"
+            },
+            {
+              "t": 3.5,
+              "count": "și",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Dreptul revine, gata de repetat"
+            }
+          ]
+        },
+        {
+          "name": "Running man invers",
+          "description": "Piciorul de sprijin alunecă înainte în loc de înapoi, cu genunchiul opus ridicat în spate.",
+          "beats": 4,
+          "start": {
+            "L": {
+              "x": -0.5,
+              "y": 0,
+              "rot": 0
+            },
+            "R": {
+              "x": 0.5,
+              "y": 0,
+              "rot": 0
+            }
+          },
+          "steps": [
+            {
+              "t": 0,
+              "count": "1",
+              "foot": "L",
+              "type": "alunecare",
+              "x": -0.5,
+              "y": 0.4,
+              "rot": 0,
+              "text": "Stângul alunecă înainte pe pingea"
+            },
+            {
+              "t": 0.5,
+              "count": "și",
+              "foot": "R",
+              "type": "atingere",
+              "x": 0.5,
+              "y": -0.3,
+              "rot": 180,
+              "text": "Dreptul se ridică în spate, vârful jos"
+            },
+            {
+              "t": 1,
+              "count": "2",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Dreptul coboară, preia greutatea"
+            },
+            {
+              "t": 1.5,
+              "count": "și",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Stângul revine lângă dreptul"
+            },
+            {
+              "t": 2,
+              "count": "3",
+              "foot": "R",
+              "type": "alunecare",
+              "x": 0.5,
+              "y": 0.4,
+              "rot": 0,
+              "text": "Dreptul alunecă înainte"
+            },
+            {
+              "t": 2.5,
+              "count": "și",
+              "foot": "L",
+              "type": "atingere",
+              "x": -0.5,
+              "y": -0.3,
+              "rot": 180,
+              "text": "Stângul se ridică în spate"
+            },
+            {
+              "t": 3,
+              "count": "4",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Stângul coboară, preia greutatea"
+            },
+            {
+              "t": 3.5,
+              "count": "și",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Dreptul revine, gata de repetat"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cabbage-patch",
+      "name": "Cabbage Patch",
+      "origin": "SUA",
+      "era": "anii 1980",
+      "meter": "4/4",
+      "beatsPerBar": 4,
+      "bpm": {
+        "min": 100,
+        "max": 120,
+        "default": 110
+      },
+      "difficulty": 1,
+      "formation": "solo",
+      "summary": "Dans simplu din anii 1980, în care brațele fac cercuri largi în față, ca și cum ai amesteca, iar șoldurile se leagănă. Numele vine de la păpușile Cabbage Patch Kids, populare atunci.",
+      "character": "Jucăuș, naiv și vesel, cu cercuri largi ale brațelor.",
+      "posture": "Genunchi moi, brațele îndoite în față fac cercuri mari de amestecare, cu pumnii strânși; șoldurile se rotesc în contra-ritm.",
+      "music": "Pop și hip-hop din anii 1980, în 4/4 rapid.",
+      "tips": [
+        "Fă cercuri mari și continue cu brațele.",
+        "Rotește șoldurile în sens opus brațelor.",
+        "Lasă genunchii îndoiți cât timp brațele desenează cercurile, ca șoldurile să se poată legăna.",
+        "Zâmbește și lasă-te în mișcare."
+      ],
+      "mistakes": [
+        "Cercuri prea mici, ca la o mișcare timidă",
+        "Brațe rigide, cu coate încordate",
+        "Lipsa mișcării de șold"
+      ],
+      "figures": [
+        {
+          "name": "Pasul de bază",
+          "description": "Pași laterali cu cercuri de brațe și rotire de șold.",
+          "beats": 4,
+          "start": {
+            "L": {
+              "x": -0.5,
+              "y": 0,
+              "rot": 0
+            },
+            "R": {
+              "x": 0.5,
+              "y": 0,
+              "rot": 0
+            }
+          },
+          "steps": [
+            {
+              "t": 0,
+              "count": "1",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.7,
+              "y": 0,
+              "rot": 0,
+              "text": "Stângul lateral, brațe în cerc"
+            },
+            {
+              "t": 1,
+              "count": "2",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Dreptul lateral, cercul continuă"
+            },
+            {
+              "t": 2,
+              "count": "3",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Stângul lateral, cerc în sens opus"
+            },
+            {
+              "t": 3,
+              "count": "4",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.7,
+              "y": 0,
+              "rot": 0,
+              "text": "Dreptul lateral, șoldul rotește"
+            }
+          ]
+        },
+        {
+          "name": "Cabbage Patch în diagonală",
+          "description": "Cercurile de brațe continuă, dar picioarele merg în diagonală înainte spre dreapta, apoi spre stânga, în „zig-zag”.",
+          "beats": 8,
+          "start": {
+            "L": {
+              "x": -0.5,
+              "y": 0,
+              "rot": 0
+            },
+            "R": {
+              "x": 0.5,
+              "y": 0,
+              "rot": 0
+            }
+          },
+          "steps": [
+            {
+              "t": 0,
+              "count": "1",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.2,
+              "y": 0.5,
+              "rot": 20,
+              "text": "Stângul în față-dreapta, brațe în cerc"
+            },
+            {
+              "t": 1,
+              "count": "2",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.8,
+              "y": 1,
+              "rot": 20,
+              "text": "Dreptul în față-dreapta, cercul continuă"
+            },
+            {
+              "t": 2,
+              "count": "3",
+              "foot": "L",
+              "type": "pas",
+              "x": 0.3,
+              "y": 1.5,
+              "rot": 0,
+              "text": "Stângul în față, șoldul rotește"
+            },
+            {
+              "t": 3,
+              "count": "4",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.8,
+              "y": 1.8,
+              "rot": 0,
+              "text": "Dreptul lângă, brațe în cerc"
+            },
+            {
+              "t": 4,
+              "count": "5",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.2,
+              "y": 1.2,
+              "rot": -20,
+              "text": "Stângul înapoi-stânga, cerc în sens opus"
+            },
+            {
+              "t": 5,
+              "count": "6",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0.6,
+              "rot": -20,
+              "text": "Dreptul înapoi-stânga"
+            },
+            {
+              "t": 6,
+              "count": "7",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Stângul în start"
+            },
+            {
+              "t": 7,
+              "count": "8",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Dreptul în start; oprire"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+# Verificările comune ale colecției chiuta.ro (CSP, stocare, i18n, axe). Nu necesită secrete.
+name: fff-check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  fff:
+    uses: chiuta/chiuta.github.io/.github/workflows/fff-check.yml@main
+    with:
+      lax: false

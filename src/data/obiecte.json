@@ -1,0 +1,1979 @@
+{
+  "family": {
+    "id": "obiecte",
+    "name": "Dansuri cu obiecte și rituale",
+    "description": "Dansuri în care un obiect (sabie, băț, panglică, evantai, tobă) conduce mișcarea sau poartă un sens ritual."
+  },
+  "dances": [
+    {
+      "id": "gillie-callum",
+      "name": "Dansul săbiilor scoțian (Gillie Callum)",
+      "origin": "Scoția",
+      "era": "tradițional, secolul XIX (rădăcini mai vechi)",
+      "meter": "6/8",
+      "beatsPerBar": 2,
+      "bpm": {
+        "min": 108,
+        "max": 120,
+        "default": 114
+      },
+      "difficulty": 3,
+      "formation": "solo",
+      "summary": "Dans solo scoțian executat peste două săbii așezate în cruce pe podea, fără a le atinge lamele. Se spune că ar avea legătură cu o legendă despre regele Malcolm al III-lea.",
+      "character": "Mândru, precis și atletic, cu aer marțial.",
+      "posture": "Spate drept, o mână pe șold, cealaltă ridicată deasupra capului cu degetele curbate; privirea înainte.",
+      "music": "Cimpoi sau acordeon în ritm de 6/8 sau 2/4 viu; se numără 1-2 cu subdiviziune ternară.",
+      "tips": [
+        "Exersează mai întâi pe podea, fără săbii, cu o cruce desenată cu cretă.",
+        "Rămâi pe pingea tot timpul.",
+        "Ține brațul ridicat curbat, relaxat.",
+        "Numără 1-2 în gând pe fiecare săritură peste săbii și accelerează abia când ești sigur pe pingea."
+      ],
+      "mistakes": [
+        "Atingerea săbiilor cu călcâiul.",
+        "Căderea pe călcâie după sărituri.",
+        "Brațul ridicat prea rigid."
+      ],
+      "figures": [
+        {
+          "name": "Pasul de bază (pas de basque)",
+          "description": "Trei pași scurți pe măsură, executați în patrulaterele formate de săbii, alternând dreptul și stângul, fără a atinge lamele.",
+          "beats": 4,
+          "start": {
+            "L": {
+              "x": -0.5,
+              "y": 0,
+              "rot": 0
+            },
+            "R": {
+              "x": 0.5,
+              "y": 0,
+              "rot": 0
+            }
+          },
+          "steps": [
+            {
+              "t": 0,
+              "count": "1",
+              "foot": "L",
+              "type": "saritura",
+              "x": -0.5,
+              "y": 0.4,
+              "rot": 0,
+              "text": "Sari ușor pe stângul, pe pingea, într-un pătrat al crucii"
+            },
+            {
+              "t": 0.5,
+              "count": "și",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0.3,
+              "rot": 0,
+              "text": "Dreptul calcă scurt, pe pingea"
+            },
+            {
+              "t": 1,
+              "count": "2",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0.4,
+              "rot": 0,
+              "text": "Stângul calcă pe loc, genunchi moi"
+            },
+            {
+              "t": 2,
+              "count": "1",
+              "foot": "R",
+              "type": "saritura",
+              "x": 0.5,
+              "y": 0.4,
+              "rot": 0,
+              "text": "Sari ușor pe dreptul, în pătratul vecin"
+            },
+            {
+              "t": 2.5,
+              "count": "și",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0.3,
+              "rot": 0,
+              "text": "Stângul calcă scurt, pe pingea"
+            },
+            {
+              "t": 3,
+              "count": "2",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0.4,
+              "rot": 0,
+              "text": "Dreptul calcă pe loc, brațul sus rămâne curbat"
+            }
+          ]
+        },
+        {
+          "name": "Săritura înaltă (high cut)",
+          "description": "Săritură pe un picior, celălalt tăiat în spatele genunchiului, apoi schimbare.",
+          "beats": 4,
+          "start": {
+            "L": {
+              "x": -0.5,
+              "y": 0,
+              "rot": 0
+            },
+            "R": {
+              "x": 0.5,
+              "y": 0,
+              "rot": 0
+            }
+          },
+          "steps": [
+            {
+              "t": 0,
+              "count": "1",
+              "foot": "L",
+              "type": "saritura",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Sari pe stângul, genunchii îndreptați"
+            },
+            {
+              "t": 0.5,
+              "count": "și",
+              "foot": "R",
+              "type": "lovitura",
+              "x": 0.3,
+              "y": -0.3,
+              "rot": 0,
+              "text": "Dreptul în spatele genunchiului stâng"
+            },
+            {
+              "t": 2,
+              "count": "2",
+              "foot": "R",
+              "type": "saritura",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Sari pe dreptul"
+            },
+            {
+              "t": 2.5,
+              "count": "și",
+              "foot": "L",
+              "type": "lovitura",
+              "x": -0.3,
+              "y": -0.3,
+              "rot": 0,
+              "text": "Stângul în spatele genunchiului drept"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sword-dance-longsword",
+      "name": "Dansul cu săbii lungi englezesc (Longsword)",
+      "origin": "Anglia (Yorkshire, Northumberland)",
+      "era": "tradițional, secolele XVII-XIX",
+      "meter": "4/4",
+      "beatsPerBar": 4,
+      "bpm": {
+        "min": 100,
+        "max": 120,
+        "default": 108
+      },
+      "difficulty": 3,
+      "formation": "cerc",
+      "summary": "Dans de grup în care 5–8 dansatori formează un cerc legați prin vârfurile săbiilor rigide. Figurile culminează cu o „stea” sau „nod” de săbii (lock).",
+      "character": "Colectiv, solemn și energic, cu pas alergat în cadență și efort comun al întregului cerc.",
+      "posture": "Fiecare ține mânerul propriei săbii și vârful celui de alături; coate ușor îndoite.",
+      "music": "Acordeon sau vioară, ritm marcat de 4/4; pas alergat în cadență.",
+      "tips": [
+        "Mergeți în același ritm, cu pași alergați mici.",
+        "Priviți spre centrul cercului.",
+        "Țineți săbiile întinse, fără să le trageți.",
+        "Învățați figurile lent, pe numărătoare."
+      ],
+      "mistakes": [
+        "Tragerea săbiei din mâna vecinului.",
+        "Pași inegali care rup cercul.",
+        "Privirea la săbii în loc de centrul cercului, când se formează nodul (lock)."
+      ],
+      "figures": [
+        {
+          "name": "Alergarea în cerc (running step)",
+          "description": "Pași alergați mici, în cadență, care duc cercul de dansatori într-o rotire în sens orar. Figura se deplasează în cerc.",
+          "beats": 4,
+          "start": {
+            "L": {
+              "x": -0.5,
+              "y": 0,
+              "rot": 0
+            },
+            "R": {
+              "x": 0.5,
+              "y": 0,
+              "rot": 0
+            }
+          },
+          "steps": [
+            {
+              "t": 0,
+              "count": "1",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.8,
+              "y": 0.7,
+              "rot": 15,
+              "text": "Dreptul înainte, pe pingea, pe arcul cercului"
+            },
+            {
+              "t": 1,
+              "count": "2",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.1,
+              "y": 1.3,
+              "rot": 30,
+              "text": "Stângul înainte, genunchi ridicat ușor"
+            },
+            {
+              "t": 2,
+              "count": "3",
+              "foot": "R",
+              "type": "pas",
+              "x": 1,
+              "y": 1.9,
+              "rot": 45,
+              "text": "Dreptul înainte, pași egali cu ceilalți"
+            },
+            {
+              "t": 3,
+              "count": "4",
+              "foot": "L",
+              "type": "pas",
+              "x": 0.2,
+              "y": 2.4,
+              "rot": 60,
+              "text": "Stângul înainte, privirea spre centru"
+            }
+          ]
+        },
+        {
+          "name": "Săritura peste sabie (jump the swords)",
+          "description": "Fiecare dansator sare peste lama ridicată sau coborâtă. Figura înaintează spre lamă.",
+          "beats": 4,
+          "start": {
+            "L": {
+              "x": -0.5,
+              "y": 0,
+              "rot": 0
+            },
+            "R": {
+              "x": 0.5,
+              "y": 0,
+              "rot": 0
+            }
+          },
+          "steps": [
+            {
+              "t": 0,
+              "count": "1",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0.5,
+              "rot": 0,
+              "text": "Pas lung spre sabie"
+            },
+            {
+              "t": 1,
+              "count": "2",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 1,
+              "rot": 0,
+              "text": "Pas înainte, sabia ridicată sub tine"
+            },
+            {
+              "t": 2,
+              "count": "3",
+              "foot": "L",
+              "type": "saritura",
+              "x": -0.5,
+              "y": 1.5,
+              "rot": 0,
+              "text": "Sari peste lamă"
+            },
+            {
+              "t": 3,
+              "count": "4",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 1.8,
+              "rot": 0,
+              "text": "Aterizezi după lamă și te așezi din nou în cerc"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "maypole",
+      "name": "Dansul în jurul prăjinii (Maypole)",
+      "origin": "Anglia",
+      "era": "tradițional, cu rădăcini medievale",
+      "meter": "6/8",
+      "beatsPerBar": 2,
+      "bpm": {
+        "min": 96,
+        "max": 116,
+        "default": 104
+      },
+      "difficulty": 2,
+      "formation": "cerc",
+      "summary": "Dans de primăvară în jurul unui stâlp împodobit, cu panglici colorate care se împletesc pe măsură ce dansatorii merg în sensuri opuse.",
+      "character": "Vesel, festiv și simplu, cu mers liniștit și panglici colorate care se împletesc treptat.",
+      "posture": "Fiecare ține în mână o panglică; trupul drept, brațele ușor ridicate.",
+      "music": "Acordeon sau vioară; se numără 1-2 în ritm de jig.",
+      "tips": [
+        "Merg alternativ spre stânga și spre dreapta.",
+        "Ridică panglica la trecerea peste cel din față.",
+        "Păstrează panglica întinsă ușor.",
+        "Mergi la pas liniștit, nu fugi."
+      ],
+      "mistakes": [
+        "Panglici prea slăbite care se încurcă.",
+        "Mersul în goană în jurul stâlpului, care încurcă împletitura panglicilor.",
+        "Trecerea pe aceeași parte."
+      ],
+      "figures": [
+        {
+          "name": "Împletitura (plaiting)",
+          "description": "Dansatorii alternativi merg pe arc în sensuri opuse în jurul prăjinii, trecând pe sub și peste panglicile celorlalți; panglica se ridică sau se coboară la fiecare trecere. Figura înaintează în arc în jurul prăjinii.",
+          "beats": 4,
+          "start": {
+            "L": {
+              "x": -0.5,
+              "y": 0,
+              "rot": 0
+            },
+            "R": {
+              "x": 0.5,
+              "y": 0,
+              "rot": 0
+            }
+          },
+          "steps": [
+            {
+              "t": 0,
+              "count": "1",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.6,
+              "y": 0.8,
+              "rot": 20,
+              "text": "Dreptul înainte pe arc, panglica ridicată peste vecin"
+            },
+            {
+              "t": 1,
+              "count": "2",
+              "foot": "L",
+              "type": "pas",
+              "x": 0.1,
+              "y": 1.5,
+              "rot": 45,
+              "text": "Stângul, treci pe sub panglica următoare"
+            },
+            {
+              "t": 2,
+              "count": "1",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.8,
+              "y": 2.2,
+              "rot": 70,
+              "text": "Dreptul, panglica joasă, arcul continuă"
+            },
+            {
+              "t": 3,
+              "count": "2",
+              "foot": "L",
+              "type": "pas",
+              "x": 0.2,
+              "y": 2.7,
+              "rot": 90,
+              "text": "Stângul, panglica întinsă ușor"
+            }
+          ]
+        },
+        {
+          "name": "Întoarcerea la capătul arcului",
+          "description": "La capătul traseului dansatorul face un pivot spre stâlp și se reîntoarce, cu panglica ținută întinsă.",
+          "beats": 4,
+          "start": {
+            "L": {
+              "x": -0.5,
+              "y": 0,
+              "rot": 0
+            },
+            "R": {
+              "x": 0.5,
+              "y": 0,
+              "rot": 0
+            }
+          },
+          "steps": [
+            {
+              "t": 0,
+              "count": "1",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.6,
+              "y": 0.5,
+              "rot": 0,
+              "text": "Dreptul înainte, panglica ridicată deasupra capului"
+            },
+            {
+              "t": 1,
+              "count": "2",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.4,
+              "y": 0.5,
+              "rot": 0,
+              "text": "Stângul alături, pe pingea, panglica întinsă"
+            },
+            {
+              "t": 2,
+              "count": "1",
+              "foot": "R",
+              "type": "pivot",
+              "x": 0.5,
+              "y": 0.5,
+              "rot": 180,
+              "text": "Pivot pe dreptul, întoarcere spre stâlp"
+            },
+            {
+              "t": 3,
+              "count": "2",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0,
+              "rot": 180,
+              "text": "Stângul înapoi pe traseu, panglica coborâtă"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tahtib",
+      "name": "Tahtib (dansul cu toiege)",
+      "origin": "Egipt",
+      "era": "tradițional, cu rădăcini în Egiptul antic; practicat și azi în Valea Nilului",
+      "meter": "4/4",
+      "beatsPerBar": 4,
+      "bpm": {
+        "min": 96,
+        "max": 120,
+        "default": 108
+      },
+      "difficulty": 3,
+      "formation": "pereche",
+      "summary": "Dans-duel stilizat cu toiege lungi, derivat dintr-o artă marțială egipteană; doi dansatori se atacă și se apără pe ritm de tobe.",
+      "character": "Demn, atletic și teatral; un duel stilizat în care loviturile toiagului urmează ritmul tobei.",
+      "posture": "Toiagul ținut cu ambele mâini sau cu una; genunchii îndoiți, privirea la adversar.",
+      "music": "Mizmar (instrument de suflat cu limbă dublă) și tobe tabl; ritm de 4/4, cu loviturile toiagului sincronizate pe bătăile tobei.",
+      "tips": [
+        "Păstrează distanța față de partener.",
+        "Lovește doar toiagul, niciodată trupul.",
+        "Fii pe pingea, gata de mișcare.",
+        "Sincronizează loviturile cu bătăile tobei."
+      ],
+      "mistakes": [
+        "Loviri prea puternice.",
+        "Lovirea toiagului în afara bătăii tablului, ceea ce rupe dialogul dintre cei doi dansatori.",
+        "Încheieturile blocate pe toiag, fără joc la parare."
+      ],
+      "figures": [
+        {
+          "name": "Atacul și parada",
+          "description": "Pas înainte cu lovitură, apoi pas înapoi cu apărare.",
+          "beats": 4,
+          "start": {
+            "L": {
+              "x": -0.5,
+              "y": 0,
+              "rot": 0
+            },
+            "R": {
+              "x": 0.5,
+              "y": 0,
+              "rot": 0
+            }
+          },
+          "steps": [
+            {
+              "t": 0,
+              "count": "1",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 1,
+              "rot": 0,
+              "text": "Dreptul înainte, toiagul lovește de sus"
+            },
+            {
+              "t": 1,
+              "count": "2",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 1,
+              "rot": 0,
+              "text": "Stângul alături, sprijin"
+            },
+            {
+              "t": 2,
+              "count": "3",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Dreptul înapoi, parează"
+            },
+            {
+              "t": 3,
+              "count": "4",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Stângul, revenire"
+            }
+          ]
+        },
+        {
+          "name": "Rotirea toiagului",
+          "description": "Pas lateral spre stânga și spre dreapta, cu o rotire largă a toiagului deasupra capului.",
+          "beats": 4,
+          "start": {
+            "L": {
+              "x": -0.5,
+              "y": 0,
+              "rot": 0
+            },
+            "R": {
+              "x": 0.5,
+              "y": 0,
+              "rot": 0
+            }
+          },
+          "steps": [
+            {
+              "t": 0,
+              "count": "1",
+              "foot": "L",
+              "type": "pas",
+              "x": -1,
+              "y": 0,
+              "rot": 0,
+              "text": "Pas lateral spre stânga, toiagul se rotește în sus"
+            },
+            {
+              "t": 1,
+              "count": "2",
+              "foot": "R",
+              "type": "atingere",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Dreptul se apropie, fără greutate"
+            },
+            {
+              "t": 2,
+              "count": "3",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Pas lateral spre dreapta, toiagul trece peste cap"
+            },
+            {
+              "t": 3,
+              "count": "4",
+              "foot": "L",
+              "type": "atingere",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Stângul se apropie, toiagul revine în gardă"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hoop-dance",
+      "name": "Dansul cu cercul (Hoop Dance)",
+      "origin": "Nativi americani (America de Nord)",
+      "era": "tradițional, modern ca spectacol",
+      "meter": "4/4",
+      "beatsPerBar": 4,
+      "bpm": {
+        "min": 100,
+        "max": 130,
+        "default": 112
+      },
+      "difficulty": 4,
+      "formation": "solo",
+      "summary": "Dans solo cu mai multe cercuri (de la unul la peste treizeci), din lemn sau plastic, mânuite pentru a forma figuri simbolice, precum vulturul, fluturele sau globul.",
+      "character": "Ritual, povestitor și precis; cercurile formează figuri simbolice, iar pașii mărunți le susțin.",
+      "posture": "Cercurile rulate la talie, brațe și picioare; trunchi drept, privirea spre cercuri.",
+      "music": "Tobe și cântec cu bătaie constantă în 4/4; se numără 1-2-3-4, cu accent pe 1.",
+      "tips": [
+        "Începe cu un singur cerc.",
+        "Fă pași mici, ritmici, pe pingea.",
+        "Nu te uita doar la cercuri, ține corpul în echilibru.",
+        "Adaugă cercurile treptat."
+      ],
+      "mistakes": [
+        "Pași prea mari care strică echilibrul.",
+        "Cercuri scăpate din mână.",
+        "Rotirea cercului în contratimp cu bătaia cântecului, la schimbarea figurii."
+      ],
+      "figures": [
+        {
+          "name": "Pasul ritmic de bază",
+          "description": "Pași mici, săltați, pe bătaia tobei, în timp ce cercul se rotește pe braț sau în jurul taliei.",
+          "beats": 4,
+          "start": {
+            "L": {
+              "x": -0.5,
+              "y": 0,
+              "rot": 0
+            },
+            "R": {
+              "x": 0.5,
+              "y": 0,
+              "rot": 0
+            }
+          },
+          "steps": [
+            {
+              "t": 0,
+              "count": "1",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0.4,
+              "rot": 0,
+              "text": "Dreptul, pe pingea"
+            },
+            {
+              "t": 1,
+              "count": "2",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0.4,
+              "rot": 0,
+              "text": "Stângul urmează pe pingea, cercul continuă rotirea"
+            },
+            {
+              "t": 2,
+              "count": "3",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Dreptul înapoi"
+            },
+            {
+              "t": 3,
+              "count": "4",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Stângul revine lângă dreptul, genunchi moi"
+            }
+          ]
+        },
+        {
+          "name": "Rotirea pe loc",
+          "description": "O rotire completă pe loc, în șase pași mici, cu cercul ridicat deasupra capului, apoi doi pași de oprire.",
+          "beats": 8,
+          "start": {
+            "L": {
+              "x": -0.5,
+              "y": 0,
+              "rot": 0
+            },
+            "R": {
+              "x": 0.5,
+              "y": 0,
+              "rot": 0
+            }
+          },
+          "steps": [
+            {
+              "t": 0,
+              "count": "1",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.15,
+              "y": -0.26,
+              "rot": 60,
+              "text": "Dreptul pornește rotirea, cercul urcă deasupra capului"
+            },
+            {
+              "t": 1,
+              "count": "2",
+              "foot": "L",
+              "type": "pas",
+              "x": 0.15,
+              "y": 0.26,
+              "rot": 120,
+              "text": "Stângul continuă, privirea rămâne la cerc"
+            },
+            {
+              "t": 2,
+              "count": "3",
+              "foot": "R",
+              "type": "pas",
+              "x": -0.3,
+              "y": 0,
+              "rot": 180,
+              "text": "Dreptul, a treia parte din rotire, genunchi moi"
+            },
+            {
+              "t": 3,
+              "count": "4",
+              "foot": "L",
+              "type": "pas",
+              "x": 0.15,
+              "y": -0.26,
+              "rot": 240,
+              "text": "Stângul, cercul coboară ușor în fața pieptului"
+            },
+            {
+              "t": 4,
+              "count": "5",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.15,
+              "y": 0.26,
+              "rot": 300,
+              "text": "Dreptul, aproape de fața inițială"
+            },
+            {
+              "t": 5,
+              "count": "6",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.3,
+              "y": 0,
+              "rot": 360,
+              "text": "Stângul revine cu fața spre public, cercul la talie"
+            },
+            {
+              "t": 6,
+              "count": "7",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0,
+              "rot": 360,
+              "text": "Dreptul în lateral, oprire pe pingea, cercul la talie"
+            },
+            {
+              "t": 7,
+              "count": "8",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0,
+              "rot": 360,
+              "text": "Stângul se așază lângă dreptul, genunchi moi"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pandanggo-sa-ilaw",
+      "name": "Pandanggo sa Ilaw (dansul cu lămpi)",
+      "origin": "Filipine (insula Lubang, Mindoro)",
+      "era": "tradițional, cu influență spaniolă; versiunea de scenă din secolul XX",
+      "meter": "3/4",
+      "beatsPerBar": 3,
+      "bpm": {
+        "min": 108,
+        "max": 132,
+        "default": 120
+      },
+      "difficulty": 4,
+      "formation": "solo",
+      "summary": "Dans filipinez în care dansatoarea ține câte o lampă cu ulei pe cap și pe dosul fiecărei mâini, mișcându-se cu echilibru.",
+      "character": "Grațios, luminos și liniștit; atenția se ține pe echilibrul lămpilor, nu pe pași mari.",
+      "posture": "Capul drept, lampa echilibrată; brațe curbate lateral, pași mici.",
+      "music": "Muzică de ghitară și rondalla în 3/4 viu.",
+      "tips": [
+        "Începe cu pahare sau căni goale în loc de lămpi.",
+        "Păstrează gâtul lung și umerii relaxați.",
+        "Fă pași mici, alunecați.",
+        "Nu privi lampa, privește înainte."
+      ],
+      "mistakes": [
+        "Mișcări bruște ale capului.",
+        "Pasul lung la schimbarea de direcție, care clatină lampa de pe cap.",
+        "Brațe ținute prea sus."
+      ],
+      "figures": [
+        {
+          "name": "Pasul de vals filipinez",
+          "description": "Trei pași pe măsură: unul jos și doi sus, întâi înainte, apoi înapoi, cu lămpile menținute stabil.",
+          "beats": 6,
+          "start": {
+            "L": {
+              "x": -0.5,
+              "y": 0,
+              "rot": 0
+            },
+            "R": {
+              "x": 0.5,
+              "y": 0,
+              "rot": 0
+            }
+          },
+          "steps": [
+            {
+              "t": 0,
+              "count": "1",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0.8,
+              "rot": 0,
+              "text": "Dreptul înainte, în plié ușor (jos)"
+            },
+            {
+              "t": 1,
+              "count": "2",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 1.3,
+              "rot": 0,
+              "text": "Stângul înainte, pe pingea (sus)"
+            },
+            {
+              "t": 2,
+              "count": "3",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 1.3,
+              "rot": 0,
+              "text": "Dreptul se aliniază, pe pingea (sus)"
+            },
+            {
+              "t": 3,
+              "count": "1",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0.6,
+              "rot": 0,
+              "text": "Stângul înapoi, în plié ușor (jos)"
+            },
+            {
+              "t": 4,
+              "count": "2",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Dreptul înapoi, pe pingea (sus)"
+            },
+            {
+              "t": 5,
+              "count": "3",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Stângul se aliniază, pe pingea (sus)"
+            }
+          ]
+        },
+        {
+          "name": "Rotirea lentă",
+          "description": "O rotire completă pe loc, în șase pași mici pe două măsuri, cu fața spre public cât mai mult timp posibil și lămpile în echilibru.",
+          "beats": 6,
+          "start": {
+            "L": {
+              "x": -0.5,
+              "y": 0,
+              "rot": 0
+            },
+            "R": {
+              "x": 0.5,
+              "y": 0,
+              "rot": 0
+            }
+          },
+          "steps": [
+            {
+              "t": 0,
+              "count": "1",
+              "foot": "R",
+              "type": "pivot",
+              "x": 0.15,
+              "y": -0.26,
+              "rot": 60,
+              "text": "Dreptul pornește rotirea, lămpile rămân orizontale"
+            },
+            {
+              "t": 1,
+              "count": "2",
+              "foot": "L",
+              "type": "pas",
+              "x": 0.15,
+              "y": 0.26,
+              "rot": 120,
+              "text": "Stângul continuă, capul drept"
+            },
+            {
+              "t": 2,
+              "count": "3",
+              "foot": "R",
+              "type": "pas",
+              "x": -0.3,
+              "y": 0,
+              "rot": 180,
+              "text": "Dreptul, o treime din rotire, pași mici"
+            },
+            {
+              "t": 3,
+              "count": "1",
+              "foot": "L",
+              "type": "pas",
+              "x": 0.15,
+              "y": -0.26,
+              "rot": 240,
+              "text": "Stângul, privirea rămâne înainte cât se poate"
+            },
+            {
+              "t": 4,
+              "count": "2",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.15,
+              "y": 0.26,
+              "rot": 300,
+              "text": "Dreptul, aproape de fața inițială"
+            },
+            {
+              "t": 5,
+              "count": "3",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.3,
+              "y": 0,
+              "rot": 360,
+              "text": "Stângul revine cu fața spre public, oprire lină"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bottle-dance",
+      "name": "Dansul cu sticle pe cap (Bottle Dance)",
+      "origin": "Europa de Est (tradiție evreiască ashkenază)",
+      "era": "tradițional, nunți",
+      "meter": "4/4",
+      "beatsPerBar": 4,
+      "bpm": {
+        "min": 96,
+        "max": 120,
+        "default": 108
+      },
+      "difficulty": 4,
+      "formation": "solo",
+      "summary": "Dans de nuntă în care dansatorul echilibrează o sticlă pe cap, în timp ce merge, se apleacă și se ridică. Se spune că provine din tradiția evreiască est-europeană și este cunoscut și din teatrul muzical.",
+      "character": "Plin de umor și îndemânare; publicul urmărește echilibrul sticlei în timpul aplecărilor.",
+      "posture": "Capul ținut drept, privirea înainte; brațele libere pentru echilibru.",
+      "music": "Muzică klezmer de nuntă în 4/4 sau 2/4 vioi.",
+      "tips": [
+        "Exersează mai întâi cu o carte pe cap.",
+        "Mișcă doar de la genunchi în jos.",
+        "Ține bărbia ușor spre piept.",
+        "Pași mici, fără sărituri."
+      ],
+      "mistakes": [
+        "Înclinarea capului.",
+        "Aplecarea rapidă până la podea, care aruncă sticla de pe cap.",
+        "Coborârea bărbiei spre piept ca să urmărești sticla, ceea ce o înclină."
+      ],
+      "figures": [
+        {
+          "name": "Mersul cu echilibru",
+          "description": "Mers lent cu sticla stabilă pe creștet.",
+          "beats": 4,
+          "start": {
+            "L": {
+              "x": -0.5,
+              "y": 0,
+              "rot": 0
+            },
+            "R": {
+              "x": 0.5,
+              "y": 0,
+              "rot": 0
+            }
+          },
+          "steps": [
+            {
+              "t": 0,
+              "count": "1",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0.8,
+              "rot": 0,
+              "text": "Dreptul, cu genunchii moi"
+            },
+            {
+              "t": 1,
+              "count": "2",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 1.6,
+              "rot": 0,
+              "text": "Stângul, fără balans"
+            },
+            {
+              "t": 2,
+              "count": "3",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0.8,
+              "rot": 0,
+              "text": "Dreptul înapoi"
+            },
+            {
+              "t": 3,
+              "count": "4",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Stângul, revenire"
+            }
+          ]
+        },
+        {
+          "name": "Așezarea și ridicarea",
+          "description": "Coborâre lentă într-un genunchi, cu spatele drept, apoi ridicare fără a clinti sticla de pe cap.",
+          "beats": 4,
+          "start": {
+            "L": {
+              "x": -0.5,
+              "y": 0,
+              "rot": 0
+            },
+            "R": {
+              "x": 0.5,
+              "y": 0,
+              "rot": 0
+            }
+          },
+          "steps": [
+            {
+              "t": 0,
+              "count": "1",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0.6,
+              "rot": 0,
+              "text": "Dreptul în față, începi să cobori din genunchi, bărbia spre piept"
+            },
+            {
+              "t": 1,
+              "count": "2",
+              "foot": "L",
+              "type": "alunecare",
+              "x": -0.5,
+              "y": -0.4,
+              "rot": 0,
+              "text": "Stângul alunecă în spate, genunchiul coboară spre podea"
+            },
+            {
+              "t": 2,
+              "count": "3",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Împinge din dreptul și ridică-te lent, spatele drept"
+            },
+            {
+              "t": 3,
+              "count": "4",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Dreptul revine lângă stângul, în picioare, sticla stabilă"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sensu-nihon-buyo",
+      "name": "Dansul cu evantaie (Sensu)",
+      "origin": "Japonia",
+      "era": "tradițional, din perioada Edo",
+      "meter": "2/4",
+      "beatsPerBar": 2,
+      "bpm": {
+        "min": 60,
+        "max": 90,
+        "default": 72
+      },
+      "difficulty": 4,
+      "formation": "solo",
+      "summary": "Dans tradițional japonez în care evantaiul pliant este prelungirea brațului și simbolizează vânt, apă, sabie sau floare.",
+      "character": "Elegant, controlat, cu mișcări lente și pauze.",
+      "posture": "Genunchii ușor îndoiți, spatele drept, centrul de greutate jos; evantaiul în mâna dreaptă.",
+      "music": "Shamisen, flaut shakuhachi și tobe; numărare liberă, adesea 1-2.",
+      "tips": [
+        "Pășește cu tălpile lipite de podea.",
+        "Mută greutatea fără ridicare.",
+        "Mișcă evantaiul în arce largi.",
+        "Încetinește și oprește în poziție."
+      ],
+      "mistakes": [
+        "Pași sărituri.",
+        "Ridicarea bruscă din poziția joasă, cu genunchii întinși, la deschiderea evantaiului.",
+        "Evantai ținut prea strâns."
+      ],
+      "figures": [
+        {
+          "name": "Mersul suri-ashi",
+          "description": "Mers alunecat cu tălpile aproape de sol.",
+          "beats": 4,
+          "start": {
+            "L": {
+              "x": -0.5,
+              "y": 0,
+              "rot": 0
+            },
+            "R": {
+              "x": 0.5,
+              "y": 0,
+              "rot": 0
+            }
+          },
+          "steps": [
+            {
+              "t": 0,
+              "count": "1",
+              "foot": "R",
+              "type": "alunecare",
+              "x": 0.5,
+              "y": 0.8,
+              "rot": 0,
+              "text": "Dreptul alunecă înainte"
+            },
+            {
+              "t": 1,
+              "count": "2",
+              "foot": "L",
+              "type": "alunecare",
+              "x": -0.5,
+              "y": 0.8,
+              "rot": 0,
+              "text": "Stângul alăturat"
+            },
+            {
+              "t": 2,
+              "count": "3",
+              "foot": "R",
+              "type": "alunecare",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Dreptul înapoi"
+            },
+            {
+              "t": 3,
+              "count": "4",
+              "foot": "L",
+              "type": "alunecare",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Stângul, oprire"
+            }
+          ]
+        },
+        {
+          "name": "Deschiderea evantaiului",
+          "description": "Pas lateral spre dreapta, cu evantaiul care se deschide din încheietură, apoi spre stânga, cu evantaiul care se închide; mișcarea e lentă, cu pauze.",
+          "beats": 8,
+          "start": {
+            "L": {
+              "x": -0.5,
+              "y": 0,
+              "rot": 0
+            },
+            "R": {
+              "x": 0.5,
+              "y": 0,
+              "rot": 0
+            }
+          },
+          "steps": [
+            {
+              "t": 0,
+              "count": "1",
+              "foot": "R",
+              "type": "alunecare",
+              "x": 0.9,
+              "y": 0,
+              "rot": 0,
+              "text": "Pas lateral spre dreapta, evantaiul se deschide din încheietură"
+            },
+            {
+              "t": 1,
+              "count": "2",
+              "foot": "L",
+              "type": "alunecare",
+              "x": 0.1,
+              "y": 0,
+              "rot": 0,
+              "text": "Stângul se alătură, evantaiul rămâne deschis"
+            },
+            {
+              "t": 2,
+              "count": "3",
+              "foot": "R",
+              "type": "alunecare",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Dreptul revine spre centru, privirea urmează evantaiul"
+            },
+            {
+              "t": 4,
+              "count": "1",
+              "foot": "L",
+              "type": "alunecare",
+              "x": -0.9,
+              "y": 0,
+              "rot": 0,
+              "text": "Pas lateral spre stânga, evantaiul se închide lent"
+            },
+            {
+              "t": 5,
+              "count": "2",
+              "foot": "R",
+              "type": "alunecare",
+              "x": -0.1,
+              "y": 0,
+              "rot": 0,
+              "text": "Dreptul se alătură"
+            },
+            {
+              "t": 6,
+              "count": "3",
+              "foot": "L",
+              "type": "alunecare",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Stângul revine în poziția de plecare"
+            },
+            {
+              "t": 7,
+              "count": "4",
+              "foot": "R",
+              "type": "alunecare",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Dreptul revine, pauză cu privirea înainte"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rapper-sword",
+      "name": "Rapper (dans cu săbii flexibile)",
+      "origin": "Anglia (Northumberland)",
+      "era": "tradițional, documentat mai ales în secolul al XIX-lea",
+      "meter": "2/4",
+      "beatsPerBar": 2,
+      "bpm": {
+        "min": 104,
+        "max": 124,
+        "default": 112
+      },
+      "difficulty": 4,
+      "formation": "cerc",
+      "summary": "Dans de cinci dansatori care formează un cerc legat prin săbii flexibile din oțel, cu mânere la capete; figurile se încheie cu un „nod” de săbii (lock) ținut în aer.",
+      "character": "Rapid, sincron și acrobatic; cinci dansatori trec prin săbii în ritm de 2/4 alert.",
+      "posture": "Fiecare ține un mâner și celălalt capăt al lamei de la vecin; coate îndoite.",
+      "music": "Acordeon sau vioară în 2/4 rapid; pas „rapper” alergat.",
+      "tips": [
+        "Învață cercul mai întâi cu bețe de lemn.",
+        "Pași rapizi, aproape de sol.",
+        "Mută-te simultan cu ceilalți.",
+        "Pune mâna în aceeași poziție mereu."
+      ],
+      "mistakes": [
+        "Tragerea lamelor.",
+        "Pași de lungimi diferite.",
+        "Ținerea mânerului prea sus."
+      ],
+      "figures": [
+        {
+          "name": "Pasul rapid (rapper step)",
+          "description": "Patru pași scurți, rapizi, pe pingea: doi înainte și doi înapoi, în cadență.",
+          "beats": 4,
+          "start": {
+            "L": {
+              "x": -0.5,
+              "y": 0,
+              "rot": 0
+            },
+            "R": {
+              "x": 0.5,
+              "y": 0,
+              "rot": 0
+            }
+          },
+          "steps": [
+            {
+              "t": 0,
+              "count": "1",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0.6,
+              "rot": 0,
+              "text": "Dreptul, pe pingea"
+            },
+            {
+              "t": 1,
+              "count": "și",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0.8,
+              "rot": 0,
+              "text": "Stângul repede"
+            },
+            {
+              "t": 2,
+              "count": "2",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0.4,
+              "rot": 0,
+              "text": "Dreptul înapoi, pe pingea, lama rămâne întinsă"
+            },
+            {
+              "t": 3,
+              "count": "și",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Stângul revine"
+            }
+          ]
+        },
+        {
+          "name": "Săritura prin cerc",
+          "description": "Fiecare dansator trece pe sub sabia vecinului.",
+          "beats": 4,
+          "start": {
+            "L": {
+              "x": -0.5,
+              "y": 0,
+              "rot": 0
+            },
+            "R": {
+              "x": 0.5,
+              "y": 0,
+              "rot": 0
+            }
+          },
+          "steps": [
+            {
+              "t": 0,
+              "count": "1",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0.5,
+              "rot": 0,
+              "text": "Dreptul spre vecin"
+            },
+            {
+              "t": 1,
+              "count": "2",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 1,
+              "rot": 0,
+              "text": "Stângul, te apleci"
+            },
+            {
+              "t": 2,
+              "count": "3",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 1.5,
+              "rot": 0,
+              "text": "Dreptul, treci pe sub sabie"
+            },
+            {
+              "t": 3,
+              "count": "4",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 1.5,
+              "rot": 0,
+              "text": "Stângul se aliniază, te ridici și închizi cercul"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "poi-maori",
+      "name": "Poi (dansul māori cu mingi pe sfoară)",
+      "origin": "Noua Zeelandă (Māori)",
+      "era": "tradițional; parte din arta scenică kapa haka",
+      "meter": "4/4",
+      "beatsPerBar": 4,
+      "bpm": {
+        "min": 90,
+        "max": 130,
+        "default": 108
+      },
+      "difficulty": 3,
+      "formation": "grup",
+      "summary": "Dans māori în care dansatorii leagănă în ritm mingi ușoare legate de o sfoară (poi), care lovesc palma, brațul sau pieptul și produc un sunet ritmic, de obicei însoțit de cântec.",
+      "character": "Grațios, sincron și muzical; poiurile desenează cercuri și opturi în aer, iar loviturile fac parte din ritm.",
+      "posture": "Genunchii ușor îndoiți, spatele drept, privirea înainte. Câte un poi în fiecare mână, ținut de capătul sforii, cu încheieturile moi; brațele desenează arcuri largi, iar în grup toți se mișcă în același sens.",
+      "music": "Cântec māori (waiata) cu sau fără ghitară, în 4/4. Se numără 1-2-3-4, cu pasul și lovitura poiului pe fiecare timp.",
+      "tips": [
+        "Începe cu un singur poi și cu cercuri mici din încheietură.",
+        "Ține sfoara scurtă la început, ca mingea să nu te lovească.",
+        "Calcă pe bătaie și lasă brațele să urmeze pasul, fără să le forțezi.",
+        "Învață întâi mișcarea fără cântec, apoi adaugă-o peste cântec."
+      ],
+      "mistakes": [
+        "Brațe înțepenite, care strică rotirea regulată.",
+        "Poiurile care lovesc în afara timpului, din cauza unui ritm neregulat.",
+        "Privirea în jos, spre mingi, în loc de înainte."
+      ],
+      "figures": [
+        {
+          "name": "Pasul lateral cu poi (step-touch)",
+          "description": "Pas lateral și atingere lângă, în dreapta și în stânga, în timp ce poiurile se leagănă pe lateral.",
+          "beats": 4,
+          "start": {
+            "L": {
+              "x": -0.5,
+              "y": 0,
+              "rot": 0
+            },
+            "R": {
+              "x": 0.5,
+              "y": 0,
+              "rot": 0
+            }
+          },
+          "steps": [
+            {
+              "t": 0,
+              "count": "1",
+              "foot": "R",
+              "type": "pas",
+              "x": 1,
+              "y": 0,
+              "rot": 0,
+              "text": "Dreptul în lateral, poiul drept se leagănă spre exterior"
+            },
+            {
+              "t": 1,
+              "count": "2",
+              "foot": "L",
+              "type": "atingere",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Stângul atinge lângă dreptul, poiurile se întâlnesc în față"
+            },
+            {
+              "t": 2,
+              "count": "3",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Stângul în lateral, poiul stâng se leagănă spre exterior"
+            },
+            {
+              "t": 3,
+              "count": "4",
+              "foot": "R",
+              "type": "atingere",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Dreptul atinge lângă, brațele revin la centru"
+            }
+          ]
+        },
+        {
+          "name": "Înainte și înapoi cu poi",
+          "description": "Doi pași înainte și doi înapoi, cu poiurile care desenează cercuri paralele pe lateral.",
+          "beats": 8,
+          "start": {
+            "L": {
+              "x": -0.5,
+              "y": 0,
+              "rot": 0
+            },
+            "R": {
+              "x": 0.5,
+              "y": 0,
+              "rot": 0
+            }
+          },
+          "steps": [
+            {
+              "t": 0,
+              "count": "1",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0.8,
+              "rot": 0,
+              "text": "Dreptul înainte, ambele poiuri rotesc spre exterior"
+            },
+            {
+              "t": 1,
+              "count": "2",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 1.6,
+              "rot": 0,
+              "text": "Stângul înainte, încheieturile moi"
+            },
+            {
+              "t": 2,
+              "count": "3",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 1.6,
+              "rot": 0,
+              "text": "Dreptul se aliniază, poiurile lovesc palmele"
+            },
+            {
+              "t": 3,
+              "count": "4",
+              "foot": "L",
+              "type": "atingere",
+              "x": -0.5,
+              "y": 1.6,
+              "rot": 0,
+              "text": "Stângul atinge lângă, pauză scurtă"
+            },
+            {
+              "t": 4,
+              "count": "5",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0.8,
+              "rot": 0,
+              "text": "Stângul înapoi, cercurile se inversează"
+            },
+            {
+              "t": 5,
+              "count": "6",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0.8,
+              "rot": 0,
+              "text": "Dreptul înapoi, pași egali cu grupul"
+            },
+            {
+              "t": 6,
+              "count": "7",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Stângul înapoi, genunchi moi"
+            },
+            {
+              "t": 7,
+              "count": "8",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Dreptul se aliniază, poiurile coboară la talie"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dans-cu-valul",
+      "name": "Dansul cu vălul (veil dance)",
+      "origin": "Orientul Mijlociu",
+      "era": "tradițional; popularizat în secolul XX",
+      "meter": "4/4",
+      "beatsPerBar": 4,
+      "bpm": {
+        "min": 84,
+        "max": 112,
+        "default": 96
+      },
+      "difficulty": 3,
+      "formation": "solo",
+      "summary": "Dans oriental solo în care dansatoarea mânuiește un văl lung de mătase, învârtindu-l în jurul corpului și deasupra capului.",
+      "character": "Fluid, senzual și grațios; vălul subliniază mișcările brațelor și ale șoldurilor.",
+      "posture": "Brațele ridicate, vălul întins; șoldurile mobile și umerii relaxați.",
+      "music": "Muzică arabă cu tobe darbuka și oud, în 4/4 (maqsum).",
+      "tips": [
+        "Țineți vălul din colțuri cu degetele.",
+        "Mișcă brațele larg și fluid.",
+        "Rămâi relaxat pe genunchi.",
+        "Alege un văl ușor la început."
+      ],
+      "mistakes": [
+        "Văl strâns în pumn.",
+        "Coate blocate în timp ce vălul se rotește deasupra capului.",
+        "Pași lungi care calcă marginea vălului când acesta cade în jurul corpului."
+      ],
+      "figures": [
+        {
+          "name": "Pasul de bază cu văl",
+          "description": "Pas lateral și atingere lângă, spre dreapta și spre stânga, cu vălul în arc deasupra capului.",
+          "beats": 4,
+          "start": {
+            "L": {
+              "x": -0.5,
+              "y": 0,
+              "rot": 0
+            },
+            "R": {
+              "x": 0.5,
+              "y": 0,
+              "rot": 0
+            }
+          },
+          "steps": [
+            {
+              "t": 0,
+              "count": "1",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.9,
+              "y": 0,
+              "rot": 0,
+              "text": "Dreptul în lateral, vălul urcă într-un arc deasupra capului"
+            },
+            {
+              "t": 1,
+              "count": "2",
+              "foot": "L",
+              "type": "atingere",
+              "x": 0.4,
+              "y": 0,
+              "rot": 0,
+              "text": "Stângul atinge lângă, șoldul se leagănă"
+            },
+            {
+              "t": 2,
+              "count": "3",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Stângul în lateral, vălul trece peste cap în partea cealaltă"
+            },
+            {
+              "t": 3,
+              "count": "4",
+              "foot": "R",
+              "type": "atingere",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Dreptul atinge lângă, vălul coboară lent"
+            }
+          ]
+        },
+        {
+          "name": "Rotirea cu văl",
+          "description": "Rotire completă cu vălul în jurul corpului.",
+          "beats": 4,
+          "start": {
+            "L": {
+              "x": -0.5,
+              "y": 0,
+              "rot": 0
+            },
+            "R": {
+              "x": 0.5,
+              "y": 0,
+              "rot": 0
+            }
+          },
+          "steps": [
+            {
+              "t": 0,
+              "count": "1",
+              "foot": "R",
+              "type": "pivot",
+              "x": 0,
+              "y": -0.4,
+              "rot": 90,
+              "text": "Dreptul pornește rotirea, vălul urcă pe lângă corp"
+            },
+            {
+              "t": 1,
+              "count": "2",
+              "foot": "L",
+              "type": "pas",
+              "x": 0.4,
+              "y": 0,
+              "rot": 180,
+              "text": "Stângul continuă, vălul se întinde în spate"
+            },
+            {
+              "t": 2,
+              "count": "3",
+              "foot": "R",
+              "type": "pas",
+              "x": 0,
+              "y": 0.4,
+              "rot": 270,
+              "text": "Dreptul, a treia pătrime, vălul trece peste cap"
+            },
+            {
+              "t": 3,
+              "count": "4",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.4,
+              "y": 0,
+              "rot": 360,
+              "text": "Stângul revine cu fața înainte, vălul în față"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dans-cu-panglici-gimnastica",
+      "name": "Dansul cu panglici lungi",
+      "origin": "China și gimnastica ritmică (Europa de Est)",
+      "era": "tradițional (China); ca sport, din secolul al XX-lea",
+      "meter": "4/4",
+      "beatsPerBar": 4,
+      "bpm": {
+        "min": 100,
+        "max": 128,
+        "default": 112
+      },
+      "difficulty": 2,
+      "formation": "solo",
+      "summary": "Dans solo sau de grup cu o panglică lungă legată de un bețișor; panglica desenează spirale și valuri în aer. În gimnastica ritmică de concurs are aproximativ șase metri.",
+      "character": "Vesel, vizual și grațios; panglica desenează în aer spirale, valuri și șerpuiri.",
+      "posture": "Brațele ridicate, încheietura mobilă; pași ușori pe pingea.",
+      "music": "Muzică vioaie în 4/4, cu puls clar; se numără 1-2-3-4, pe fraze de opt timpi.",
+      "tips": [
+        "Începe cu cercuri mici ale încheieturii.",
+        "Mișcă panglica în arce largi.",
+        "Alternează stânga și dreapta.",
+        "Privește panglica."
+      ],
+      "mistakes": [
+        "Bețișorul ținut prea strâns.",
+        "Panglici încâlcite.",
+        "Mișcări prea scurte."
+      ],
+      "figures": [
+        {
+          "name": "Spirala",
+          "description": "Pas în față cu panglica care descrie o spirală.",
+          "beats": 4,
+          "start": {
+            "L": {
+              "x": -0.5,
+              "y": 0,
+              "rot": 0
+            },
+            "R": {
+              "x": 0.5,
+              "y": 0,
+              "rot": 0
+            }
+          },
+          "steps": [
+            {
+              "t": 0,
+              "count": "1",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0.6,
+              "rot": 0,
+              "text": "Dreptul, încheietura rotește"
+            },
+            {
+              "t": 1,
+              "count": "2",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0.6,
+              "rot": 0,
+              "text": "Stângul, spirala continuă"
+            },
+            {
+              "t": 2,
+              "count": "3",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Dreptul revine"
+            },
+            {
+              "t": 3,
+              "count": "4",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Stângul revine"
+            }
+          ]
+        },
+        {
+          "name": "Valul",
+          "description": "Pas lateral cu panglica pe linie ondulată.",
+          "beats": 4,
+          "start": {
+            "L": {
+              "x": -0.5,
+              "y": 0,
+              "rot": 0
+            },
+            "R": {
+              "x": 0.5,
+              "y": 0,
+              "rot": 0
+            }
+          },
+          "steps": [
+            {
+              "t": 0,
+              "count": "1",
+              "foot": "R",
+              "type": "pas",
+              "x": 0.8,
+              "y": 0,
+              "rot": 0,
+              "text": "Pas lateral dreapta, panglica urcă în val"
+            },
+            {
+              "t": 1,
+              "count": "2",
+              "foot": "L",
+              "type": "atingere",
+              "x": 0.3,
+              "y": 0,
+              "rot": 0,
+              "text": "Stângul atinge lângă, panglica coboară"
+            },
+            {
+              "t": 2,
+              "count": "3",
+              "foot": "L",
+              "type": "pas",
+              "x": -0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Pas lateral stânga, val în sens invers"
+            },
+            {
+              "t": 3,
+              "count": "4",
+              "foot": "R",
+              "type": "atingere",
+              "x": 0.5,
+              "y": 0,
+              "rot": 0,
+              "text": "Dreptul atinge lângă, panglica se așază"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
