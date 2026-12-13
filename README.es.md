@@ -1,12 +1,12 @@
 # DanceAtlas
 
-[Română](README.ro.md) · [English](README.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
+[English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md) · [Українська](README.uk.md) · [Romani čhib](README.rmy.md) · [Türkçe](README.tr.md) · [Qırımtatarca](README.crh.md) · [Русский](README.ru.md) · [Српски](README.sr.md) · [Slovenčina](README.sk.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Ελληνικά](README.el.md) · [ייִדיש](README.yi.md) · [Čeština](README.cs.md) · [Polski](README.pl.md) · [Հայերեն](README.hy.md) · [Русиньскый язык](README.rue.md) · [Shqip](README.sq.md) · [Македонски](README.mk.md) · [Esperanto](README.eo.md) · [Latina](README.la.md)
 
 Atlas de bailes con huellas animadas, metrónomo y tempo ajustable, en un solo archivo HTML.
 
 **Versión** · 1.0.0 · **Última actualización** · 2026-12-13
 
-**Idiomas de la interfaz** · Română, English, Français, Italiano, Español, Português, Deutsch, Magyar (las descripciones de los bailes están en rumano)
+**Idiomas de la interfaz** · English, Română, Français, Italiano, Español, Português, Deutsch, Magyar, Українська, Romani čhib, Türkçe, Qırımtatarca, Русский, Српски, Slovenčina, Български, Hrvatski, Ελληνικά, ייִדיש, Čeština, Polski, Հայերեն, Русиньскый язык, Shqip, Македонски, Esperanto, Latina (las descripciones de los bailes están en rumano)
 
 564 bailes en 44 familias: salón, latinos, swing, street, folclore rumano por regiones, Balcanes, África, Asia, América Latina, bailes históricos, ballet y bailes con objetos. Para cada baile: huellas animadas en el suelo, metrónomo, tempo ajustable, conteo de pulsos, pasos, postura, consejos y errores frecuentes.
 

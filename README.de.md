@@ -1,12 +1,12 @@
 # DanceAtlas
 
-[Română](README.ro.md) · [English](README.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
+[English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md) · [Українська](README.uk.md) · [Romani čhib](README.rmy.md) · [Türkçe](README.tr.md) · [Qırımtatarca](README.crh.md) · [Русский](README.ru.md) · [Српски](README.sr.md) · [Slovenčina](README.sk.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Ελληνικά](README.el.md) · [ייִדיש](README.yi.md) · [Čeština](README.cs.md) · [Polski](README.pl.md) · [Հայերեն](README.hy.md) · [Русиньскый язык](README.rue.md) · [Shqip](README.sq.md) · [Македонски](README.mk.md) · [Esperanto](README.eo.md) · [Latina](README.la.md)
 
 Tanzatlas mit animierten Fußspuren, Metronom und einstellbarem Tempo in einer einzigen HTML-Datei.
 
 **Version** · 1.0.0 · **Letzte Aktualisierung** · 2026-12-13
 
-**Sprachen der Oberfläche** · Română, English, Français, Italiano, Español, Português, Deutsch, Magyar (die Tanzbeschreibungen sind auf Rumänisch)
+**Sprachen der Oberfläche** · English, Română, Français, Italiano, Español, Português, Deutsch, Magyar, Українська, Romani čhib, Türkçe, Qırımtatarca, Русский, Српски, Slovenčina, Български, Hrvatski, Ελληνικά, ייִדיש, Čeština, Polski, Հայերեն, Русиньскый язык, Shqip, Македонски, Esperanto, Latina (die Tanzbeschreibungen sind auf Rumänisch)
 
 564 Tänze in 44 Familien: Gesellschaftstänze, Latein, Swing, Street, rumänische Folklore nach Region, Balkan, Afrika, Asien, Lateinamerika, historische Tänze, Ballett und Tänze mit Gegenständen. Zu jedem Tanz: animierte Fußspuren auf dem Boden, Metronom, einstellbares Tempo, Zählzeiten, Schritte, Haltung, Tipps und häufige Fehler.
 

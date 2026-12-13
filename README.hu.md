@@ -1,12 +1,12 @@
 # DanceAtlas
 
-[Română](README.ro.md) · [English](README.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
+[English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md) · [Українська](README.uk.md) · [Romani čhib](README.rmy.md) · [Türkçe](README.tr.md) · [Qırımtatarca](README.crh.md) · [Русский](README.ru.md) · [Српски](README.sr.md) · [Slovenčina](README.sk.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Ελληνικά](README.el.md) · [ייִדיש](README.yi.md) · [Čeština](README.cs.md) · [Polski](README.pl.md) · [Հայերեն](README.hy.md) · [Русиньскый язык](README.rue.md) · [Shqip](README.sq.md) · [Македонски](README.mk.md) · [Esperanto](README.eo.md) · [Latina](README.la.md)
 
 Táncatlasz animált lábnyomokkal, metronómmal és állítható tempóval, egyetlen HTML-fájlban.
 
 **Verzió** · 1.0.0 · **Utolsó frissítés** · 2026-12-13
 
-**A felület nyelvei** · Română, English, Français, Italiano, Español, Português, Deutsch, Magyar (a táncleírások románul vannak)
+**A felület nyelvei** · English, Română, Français, Italiano, Español, Português, Deutsch, Magyar, Українська, Romani čhib, Türkçe, Qırımtatarca, Русский, Српски, Slovenčina, Български, Hrvatski, Ελληνικά, ייִדיש, Čeština, Polski, Հայերեն, Русиньскый язык, Shqip, Македонски, Esperanto, Latina (a táncleírások románul vannak)
 
 564 tánc 44 családban: társastánc, latin, swing, street, román néptánc régiók szerint, Balkán, Afrika, Ázsia, Latin-Amerika, történeti táncok, balett és tárgyas táncok. Minden tánchoz: animált lábnyomok a padlón, metronóm, állítható tempó, ütemszámolás, lépések, testtartás, tippek és gyakori hibák.
 

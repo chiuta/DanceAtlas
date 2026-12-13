@@ -173,7 +173,7 @@ h1{font:500 clamp(38px,6vw,68px)/0.98 var(--titlu);letter-spacing:-.02em;margin:
     <div class="filtru" style="display:flex;flex-direction:column;gap:8px">
       <input id="cauta" type="search">
       <select id="familie"><option value=""></option></select>
-      <label class="lg">🌐 <span id="lgt"></span> <select id="limba"><option value="ro">Română</option><option value="en">English</option><option value="fr">Français</option><option value="it">Italiano</option><option value="es">Español</option><option value="pt">Português</option><option value="de">Deutsch</option><option value="hu">Magyar</option></select></label>
+      <label class="lg">🌐 <span id="lgt"></span> <select id="limba"></select></label>
       <p class="rn" id="rn"></p>
     </div>
     <nav class="dansuri" id="dansuri"></nav>
@@ -183,6 +183,7 @@ h1{font:500 clamp(38px,6vw,68px)/0.98 var(--titlu);letter-spacing:-.02em;margin:
 <script>
 const DATE=/*DATE*/[];
 const TALPA='M0,-.42C.15,-.42 .19,-.22 .17,-.03C.16,.08 .12,.13 .12,.23C.12,.36 .08,.42 0,.42C-.08,.42 -.12,.36 -.12,.23C-.12,.13 -.16,.08 -.17,-.03C-.19,-.22 -.15,-.42 0,-.42Z';
+const LNG=/*LNG*/[];
 const I=/*I18N*/{};
 let LG='ro';
 const tr=(k,...a)=>String(I[LG][k]!==undefined?I[LG][k]:I.ro[k]).replace(/\{(\d)\}/g,(m,i)=>a[i]);
@@ -195,8 +196,11 @@ try{invatate=new Set(JSON.parse(localStorage.getItem('danceatlas.invatate')||'[]
 const salveaza=()=>{try{localStorage.setItem('danceatlas.invatate',JSON.stringify([...invatate]))}catch(e){}};
 
 function limba(l,salv){
+  if(!$('#limba').options.length)$('#limba').innerHTML=LNG.map(x=>`<option value="${x[0]}" lang="${x[0]}">${x[1]}</option>`).join('');
   if(!I[l])l='ro';LG=l;document.documentElement.lang=l;
   if(salv){try{localStorage.setItem('lang',l)}catch(e){}}
+  document.documentElement.dir=(l==='yi')?'rtl':'ltr';
+  const dm=document.querySelector('meta[name=description]');if(dm)dm.setAttribute('content',tr('desc'));
   $('#limba').value=l;
   $('#comuta').textContent=tr('sw');$('#cauta').placeholder=tr('sph');$('#cauta').setAttribute('aria-label',tr('sar'));
   $('#familie').setAttribute('aria-label',tr('fam'));$('#familie').options[0].textContent=tr('all');
@@ -207,7 +211,7 @@ function limba(l,salv){
   if(d){const fi=Math.max(0,d.figures.indexOf(fig)),i=idx,c=canta;opreste();deseneazaDans();alegeFigura(fi);idx=i;arata()}
   marcaRo();
 }
-function marcaRo(){document.querySelectorAll('#dansuri .n,#familie option:not([value=""]),#dansuri h3,#main h1,#main .fam,#main .rezumat,#main .fisa dd,#main .figuri button,#main .descr,#main .ce,#main #ce,#main .note p,#main .note li,#pasi span:last-child,#banda button').forEach(e=>e.setAttribute('lang','ro'))}
+function marcaRo(){document.querySelectorAll('#dansuri .n,#familie option:not([value=""]),#dansuri h3,#main h1,#main .fam,#main .rezumat,#main .fisa dd,#main .figuri button,#main .descr,#main .ce,#main #ce,#main .note p,#main .note li,#pasi span:last-child,#banda button').forEach(e=>{e.setAttribute('lang','ro');e.setAttribute('dir','ltr')})}
 
 async function incarca(){
   let sv='';try{sv=localStorage.getItem('lang')||''}catch(e){}

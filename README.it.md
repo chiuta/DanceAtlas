@@ -1,12 +1,12 @@
 # DanceAtlas
 
-[Română](README.ro.md) · [English](README.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
+[English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md) · [Українська](README.uk.md) · [Romani čhib](README.rmy.md) · [Türkçe](README.tr.md) · [Qırımtatarca](README.crh.md) · [Русский](README.ru.md) · [Српски](README.sr.md) · [Slovenčina](README.sk.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Ελληνικά](README.el.md) · [ייִדיש](README.yi.md) · [Čeština](README.cs.md) · [Polski](README.pl.md) · [Հայերեն](README.hy.md) · [Русиньскый язык](README.rue.md) · [Shqip](README.sq.md) · [Македонски](README.mk.md) · [Esperanto](README.eo.md) · [Latina](README.la.md)
 
 Atlante di balli con orme animate, metronomo e tempo regolabile, in un unico file HTML.
 
 **Versione** · 1.0.0 · **Ultimo aggiornamento** · 2026-12-13
 
-**Lingue dell'interfaccia** · Română, English, Français, Italiano, Español, Português, Deutsch, Magyar (le descrizioni dei balli sono in rumeno)
+**Lingue dell'interfaccia** · English, Română, Français, Italiano, Español, Português, Deutsch, Magyar, Українська, Romani čhib, Türkçe, Qırımtatarca, Русский, Српски, Slovenčina, Български, Hrvatski, Ελληνικά, ייִדיש, Čeština, Polski, Հայերեն, Русиньскый язык, Shqip, Македонски, Esperanto, Latina (le descrizioni dei balli sono in rumeno)
 
 564 balli in 44 famiglie: liscio, latino, swing, street, folclore rumeno per regione, Balcani, Africa, Asia, America Latina, balli storici, balletto e balli con oggetti. Per ogni ballo: orme animate sul pavimento, metronomo, tempo regolabile, conteggio dei tempi, passi, postura, consigli ed errori frequenti.
 
