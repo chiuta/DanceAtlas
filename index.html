@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Școala de dans</title>
+<meta name="claude:search" content="Aplicație în limba română pentru învățat pași de dans. Alegi un dans din listă (salon, latino, swing, street, populare românești, dansuri ale lumii, balet și scenă), apoi urmărești tălpile animate pe podea, cu metronom, tempo reglabil și instrucțiuni pas cu pas. Arată ca o planșă de pași dintr-un manual de dans. Dance lessons, dance step diagrams, lecții de dans.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,700;1,6..96,500&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* Planșă de pași dintr-un manual de dans: listă în stânga, podeaua în centru, numărătoarea dedesubt. */
+  --fond:#ECEFE8; --foaie:#F8F9F4; --cerneala:#1D1B2A; --stins:#5E6070; --linie:#D2D6CA;
+  --podea:#E4E0CF; --podea-linie:#CFC9B2;
+  --stang:#B81D5B; --drept:#0B6F7A; --pe-culoare:#FFFFFF;
+  --titlu:"Bodoni Moda","Didot","Bodoni MT",Georgia,serif;
+  --text:"Figtree","Segoe UI",system-ui,sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --fond:#14131B; --foaie:#1D1C27; --cerneala:#ECEAF2; --stins:#A3A2B3; --linie:#35333F;
+    --podea:#272530; --podea-linie:#383544;
+    --stang:#F2699B; --drept:#4CC6D0; --pe-culoare:#14131B; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --fond:#14131B; --foaie:#1D1C27; --cerneala:#ECEAF2; --stins:#A3A2B3; --linie:#35333F;
+  --podea:#272530; --podea-linie:#383544;
+  --stang:#F2699B; --drept:#4CC6D0; --pe-culoare:#14131B; color-scheme:dark;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--fond);color:var(--cerneala);font:16px/1.5 var(--text)}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--drept);outline-offset:2px}
+.app{display:grid;grid-template-columns:300px minmax(0,1fr);max-width:1280px;margin:0 auto;min-height:100vh}
+
+/* lista */
+.lista{border-right:1px solid var(--linie);padding:20px 16px;display:flex;flex-direction:column;gap:12px;position:sticky;top:0;height:100vh;min-width:0}
+.marca{font:italic 500 26px/1 var(--titlu);letter-spacing:-.01em}
+.marca small{display:block;font:500 12px/1.4 var(--text);color:var(--stins);letter-spacing:.02em;margin-top:6px;font-style:normal}
+.lista input,.lista select{width:100%;padding:8px 10px;border:1px solid var(--linie);border-radius:6px;background:var(--foaie)}
+.dansuri{overflow:auto;flex:1;min-height:0;display:flex;flex-direction:column;gap:2px;margin:0 -6px;padding:0 6px}
+.dansuri h3{font:600 11px/1 var(--text);text-transform:uppercase;letter-spacing:.09em;color:var(--stins);margin:14px 0 6px;padding:0 8px}
+.dansuri button{all:unset;cursor:pointer;display:flex;gap:8px;align-items:baseline;padding:6px 8px;border-radius:6px}
+.dansuri button:hover{background:var(--foaie)}
+.dansuri button[aria-current="true"]{background:var(--cerneala);color:var(--fond)}
+.dansuri button:focus-visible{outline:2px solid var(--drept)}
+.dansuri .n{flex:1;min-width:0}
+.dansuri .m{font-size:12px;color:var(--stins);font-variant-numeric:tabular-nums}
+.dansuri button[aria-current="true"] .m{color:inherit;opacity:.7}
+.dansuri .ok{color:var(--drept);font-weight:700}
+.dansuri button[aria-current="true"] .ok{color:inherit}
+.comuta{display:none}
+
+/* continut */
+main{padding:28px clamp(16px,3vw,40px) 60px;display:flex;flex-direction:column;gap:22px;min-width:0}
+.cap{display:flex;flex-direction:column;gap:10px}
+.fam{font:600 12px/1 var(--text);text-transform:uppercase;letter-spacing:.1em;color:var(--stins)}
+h1{font:500 clamp(38px,6vw,68px)/0.98 var(--titlu);letter-spacing:-.02em;margin:0;text-wrap:balance}
+.rezumat{max-width:65ch;margin:0;color:var(--stins)}
+.fisa{display:flex;flex-wrap:wrap;gap:6px 22px;margin:4px 0 0;padding:10px 0;border-block:1px solid var(--linie);font-size:14px}
+.fisa div{display:flex;gap:6px;align-items:baseline}
+.fisa dt{color:var(--stins)}
+.fisa dd{margin:0;font-weight:600;font-variant-numeric:tabular-nums}
+.pct{display:inline-flex;gap:3px}
+.pct i{width:8px;height:8px;border-radius:50%;border:1.5px solid var(--cerneala)}
+.pct i.p{background:var(--cerneala)}
+
+.figuri{display:flex;flex-wrap:wrap;gap:6px}
+.figuri button{border:1px solid var(--linie);background:transparent;padding:6px 12px;border-radius:999px;cursor:pointer}
+.figuri button[aria-selected="true"]{background:var(--cerneala);color:var(--fond);border-color:var(--cerneala)}
+.lectie{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:22px;align-items:start}
+.scena{display:flex;flex-direction:column;gap:12px;min-width:0}
+.podea{background:var(--podea);border-radius:10px;overflow:hidden;aspect-ratio:1;position:relative}
+.podea svg{display:block;width:100%;height:100%}
+.podea .sens{position:absolute;top:10px;left:50%;transform:translateX(-50%);font:600 11px/1 var(--text);letter-spacing:.1em;text-transform:uppercase;color:var(--stins)}
+.talpa{transition:transform var(--dur,.22s) cubic-bezier(.3,.7,.3,1)}
+.talpa path{stroke-width:.035;transition:fill-opacity .15s}
+.talpa.L path{fill:var(--stang);stroke:var(--stang)} .talpa.R path{fill:var(--drept);stroke:var(--drept)}
+.talpa.usor path{fill-opacity:.18}
+.talpa text{font:700 .26px var(--text);fill:var(--pe-culoare);text-anchor:middle}
+.talpa.usor text{fill:var(--cerneala)}
+.talpa .inel{fill:none;stroke:var(--cerneala);stroke-width:.03;opacity:0}
+.talpa.acum .inel{opacity:.55}
+.urm path{fill:none;stroke-width:.03;stroke-dasharray:.07 .06}
+.urm.L path,.urm.L line{stroke:var(--stang)} .urm.R path,.urm.R line{stroke:var(--drept)}
+.urm line{stroke-width:.025;stroke-dasharray:.05 .07;opacity:.8}
+@media (prefers-reduced-motion: reduce){.talpa{transition:none}}
+
+.acum-text{min-height:92px;display:grid;grid-template-columns:auto 1fr;gap:4px 14px;align-items:center;padding:12px 16px;background:var(--foaie);border:1px solid var(--linie);border-radius:10px}
+.acum-text .nr{font:500 44px/1 var(--titlu);grid-row:span 2;min-width:54px;text-align:center}
+.acum-text .care{font:600 12px/1 var(--text);text-transform:uppercase;letter-spacing:.09em}
+.acum-text .care.L{color:var(--stang)} .acum-text .care.R{color:var(--drept)}
+.acum-text .ce{font-weight:500}
+.comenzi{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.comenzi button{border:1px solid var(--cerneala);background:transparent;padding:8px 14px;border-radius:6px;cursor:pointer;font-weight:600}
+.comenzi button.princ{background:var(--cerneala);color:var(--fond);min-width:108px}
+.comenzi label{display:flex;gap:6px;align-items:center;font-size:14px}
+.tempo{display:grid;grid-template-columns:auto 1fr auto;gap:10px;align-items:center;font-size:14px}
+.tempo input{width:100%;accent-color:var(--cerneala)}
+.tempo output{font-weight:700;font-variant-numeric:tabular-nums;min-width:72px;text-align:right}
+.real{font-size:13px;color:var(--stins);margin:-6px 0 0}
+
+.numarare{overflow-x:auto;border:1px solid var(--linie);border-radius:10px;background:var(--foaie)}
+.banda{position:relative;height:84px;min-width:100%}
+.banda .bat{position:absolute;top:0;bottom:0;border-left:1px solid var(--linie);font:600 10px/1 var(--text);color:var(--stins);padding:4px 0 0 4px;font-variant-numeric:tabular-nums}
+.banda .bat.tare{border-left-color:var(--stins)}
+.banda button{position:absolute;transform:translateX(-50%);min-width:24px;height:24px;padding:0 5px;border-radius:12px;border:1.5px solid;background:var(--foaie);font:700 11px/1 var(--text);cursor:pointer;white-space:nowrap}
+.banda button.L{top:22px;border-color:var(--stang);color:var(--stang)}
+.banda button.R{top:52px;border-color:var(--drept);color:var(--drept)}
+.banda button.L.on{background:var(--stang);color:var(--pe-culoare)}
+.banda button.R.on{background:var(--drept);color:var(--pe-culoare)}
+.banda .ac{position:absolute;top:0;bottom:0;width:2px;background:var(--cerneala);left:0;pointer-events:none}
+
+.pasi{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;border:1px solid var(--linie);border-radius:10px;overflow:hidden;background:var(--foaie)}
+.pasi li{border-top:1px solid var(--linie)} .pasi li:first-child{border-top:0}
+.pasi button{all:unset;cursor:pointer;display:grid;grid-template-columns:46px 22px 1fr;gap:10px;align-items:baseline;padding:8px 12px;width:100%;box-sizing:border-box;font-size:15px}
+.pasi button:focus-visible{outline:2px solid var(--drept);outline-offset:-2px}
+.pasi .c{font:500 18px/1 var(--titlu)}
+.pasi .f{font-weight:700;font-size:12px} .pasi .f.L{color:var(--stang)} .pasi .f.R{color:var(--drept)}
+.pasi li.on{background:var(--fond);box-shadow:inset 3px 0 0 var(--cerneala)}
+.pasi .tip{color:var(--stins);font-size:12px;margin-left:6px}
+.descr{margin:0;color:var(--stins);max-width:65ch}
+.legenda{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--stins)}
+.legenda b{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px}
+
+.note{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px 32px;border-top:1px solid var(--linie);padding-top:22px}
+.note h2{font:500 22px/1.1 var(--titlu);margin:0 0 8px}
+.note p{margin:0;max-width:60ch} .note ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:5px}
+.invatat{display:inline-flex;gap:8px;align-items:center;font-weight:600;cursor:pointer;align-self:flex-start}
+.invatat input{width:18px;height:18px;accent-color:var(--drept)}
+.gol{padding:40px 0;color:var(--stins)}
+
+@media (max-width:860px){
+  .app{grid-template-columns:minmax(0,1fr)}
+  .lista{position:static;height:auto;border-right:0;border-bottom:1px solid var(--linie)}
+  .comuta{display:block;border:1px solid var(--cerneala);background:transparent;padding:8px 12px;border-radius:6px;font-weight:600;cursor:pointer;text-align:left}
+  .lista.strans .filtru,.lista.strans .dansuri{display:none}
+  .dansuri{max-height:50vh}
+  .lectie{grid-template-columns:minmax(0,1fr)}
+}
+</style>
+</head>
+<body>
+<div class="app">
+  <aside class="lista strans" id="lista">
+    <div class="marca">Școala de dans<small id="total">Se încarcă dansurile…</small></div>
+    <button class="comuta" id="comuta" type="button">Alege alt dans</button>
+    <div class="filtru" style="display:flex;flex-direction:column;gap:8px">
+      <input id="cauta" type="search" placeholder="Caută un dans" aria-label="Caută un dans">
+      <select id="familie" aria-label="Familia de dansuri"><option value="">Toate familiile</option></select>
+    </div>
+    <nav class="dansuri" id="dansuri" aria-label="Dansuri"></nav>
+  </aside>
+  <main id="main"><p class="gol">Se încarcă…</p></main>
+</div>
+<script>
+const FISIERE=['standard','latino','social','swing','urban','romanesc','lume','scena'];
+const TALPA='M0,-.42C.15,-.42 .19,-.22 .17,-.03C.16,.08 .12,.13 .12,.23C.12,.36 .08,.42 0,.42C-.08,.42 -.12,.36 -.12,.23C-.12,.13 -.16,.08 -.17,-.03C-.19,-.22 -.15,-.42 0,-.42Z';
+const NUME={L:'Stângul',R:'Dreptul'}, LIT={L:'S',R:'D'};
+const TIP={pas:'',atingere:'atingere, fără greutate',lovitura:'lovitură',saritura:'săritură',pivot:'pivot',alunecare:'alunecare'};
+const $=s=>document.querySelector(s), esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let familii=[],dansuri=[],d=null,fig=null,idx=-1,canta=false,pos=0,t0=0,ultimaBat=-1,bpm=100,raf=0,audio=null;
+let invatate=new Set();
+try{invatate=new Set(JSON.parse(localStorage.getItem('dans-invatate')||'[]'))}catch(e){}
+const salveaza=()=>{try{localStorage.setItem('dans-invatate',JSON.stringify([...invatate]))}catch(e){}};
+
+async function incarca(){
+  const r=await Promise.all(FISIERE.map(f=>fetch('data/'+f+'.json').then(x=>x.ok?x.json():null).catch(()=>null)));
+  r.forEach(j=>{if(!j||!j.dances)return;familii.push(j.family);j.dances.forEach(x=>{x.fam=j.family;dansuri.push(x)})});
+  if(!dansuri.length){$('#main').innerHTML='<p class="gol">Dansurile nu s-au putut încărca. Reîncarcă pagina.</p>';return}
+  $('#familie').insertAdjacentHTML('beforeend',familii.map(f=>`<option value="${esc(f.id)}">${esc(f.name)}</option>`).join(''));
+  deseneazaLista();
+  alege(dansuri.find(x=>x.id===location.hash.slice(1))||dansuri[0],false);
+}
+function deseneazaLista(){
+  const q=$('#cauta').value.trim().toLowerCase(),fam=$('#familie').value;
+  const norm=s=>s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
+  let h='';
+  familii.forEach(f=>{
+    if(fam&&fam!==f.id)return;
+    const l=dansuri.filter(x=>x.fam===f&&(!q||norm(x.name+' '+x.origin).includes(norm(q))));
+    if(!l.length)return;
+    h+=`<h3>${esc(f.name)}</h3>`+l.map(x=>`<button type="button" data-id="${x.id}" aria-current="${d===x}"><span class="n">${esc(x.name)}</span>${invatate.has(x.id)?'<span class="ok" title="Învățat">✓</span>':''}<span class="m">${esc(x.meter)}</span></button>`).join('');
+  });
+  $('#dansuri').innerHTML=h||'<p class="gol">Niciun dans nu se potrivește.</p>';
+  $('#total').textContent=`${dansuri.length} dansuri · ${dansuri.filter(x=>invatate.has(x.id)).length} învățate`;
+}
+function alege(x,dinClick){
+  opreste();d=x;
+  if(dinClick){try{history.replaceState(null,'','#'+x.id)}catch(e){location.hash=x.id}}
+  bpm=Math.round(x.bpm.default*0.7);
+  $('#lista').classList.add('strans');
+  deseneazaLista();deseneazaDans();alegeFigura(0);
+  if(dinClick)window.scrollTo({top:0});
+}
+function deseneazaDans(){
+  const f={pereche:'În pereche',solo:'Solo',grup:'În grup',linie:'În linie',cerc:'În cerc'}[d.formation]||d.formation;
+  $('#main').innerHTML=`
+  <header class="cap">
+    <div class="fam">${esc(d.fam.name)}</div>
+    <h1>${esc(d.name)}</h1>
+    <p class="rezumat">${esc(d.summary)}</p>
+    <dl class="fisa">
+      <div><dt>Origine</dt><dd>${esc(d.origin)}, ${esc(d.era)}</dd></div>
+      <div><dt>Măsură</dt><dd>${esc(d.meter)}</dd></div>
+      <div><dt>Tempo</dt><dd>${d.bpm.min}–${d.bpm.max} BPM</dd></div>
+      <div><dt>Se dansează</dt><dd>${f}</dd></div>
+      <div><dt>Dificultate</dt><dd><span class="pct" role="img" aria-label="${d.difficulty} din 5">${[1,2,3,4,5].map(i=>`<i class="${i<=d.difficulty?'p':''}"></i>`).join('')}</span></dd></div>
+    </dl>
+  </header>
+  <div class="figuri" role="tablist" aria-label="Figuri">${d.figures.map((g,i)=>`<button type="button" role="tab" data-fig="${i}">${esc(g.name)}</button>`).join('')}</div>
+  <p class="descr" id="descr"></p>
+  <section class="lectie">
+    <div class="scena">
+      <div class="podea"><span class="sens">înainte ↑</span><svg id="svg" role="img" aria-label="Poziția tălpilor pe podea"></svg></div>
+      <div class="acum-text" aria-live="polite"><div class="nr" id="nr"></div><div class="care" id="care"></div><div class="ce" id="ce"></div></div>
+      <div class="comenzi">
+        <button type="button" class="princ" id="play">Pornește</button>
+        <button type="button" id="inapoi" aria-label="Pasul anterior">← Pas</button>
+        <button type="button" id="inainte" aria-label="Pasul următor">Pas →</button>
+        <button type="button" id="reset">De la început</button>
+        <label><input type="checkbox" id="sunet" checked> Metronom</label>
+      </div>
+      <div class="tempo"><label for="tempo">Tempo</label><input type="range" id="tempo" min="${Math.round(d.bpm.min*0.35)}" max="${d.bpm.max}" value="${bpm}"><output id="tempoV" for="tempo"></output></div>
+      <p class="real">Pornești mai lent, ca să prinzi pașii. Muzica reală are ${d.bpm.min}–${d.bpm.max} bătăi pe minut.</p>
+    </div>
+    <div class="scena">
+      <div class="numarare"><div class="banda" id="banda"></div></div>
+      <div class="legenda"><span><b style="background:var(--stang)"></b>piciorul stâng (S)</span><span><b style="background:var(--drept)"></b>piciorul drept (D)</span><span>talpă palidă = fără greutate</span></div>
+      <ol class="pasi" id="pasi"></ol>
+    </div>
+  </section>
+  <label class="invatat"><input type="checkbox" id="inv" ${invatate.has(d.id)?'checked':''}> Am învățat dansul acesta</label>
+  <section class="note">
+    <div><h2>Caracter</h2><p>${esc(d.character)}</p></div>
+    <div><h2>Ținută</h2><p>${esc(d.posture)}</p></div>
+    <div><h2>Muzică și numărătoare</h2><p>${esc(d.music)}</p></div>
+    <div><h2>Sfaturi</h2><ul>${d.tips.map(t=>`<li>${esc(t)}</li>`).join('')}</ul></div>
+    <div><h2>Greșeli frecvente</h2><ul>${d.mistakes.map(t=>`<li>${esc(t)}</li>`).join('')}</ul></div>
+  </section>`;
+  $('#tempoV').textContent=bpm+' BPM';
+}
+function alegeFigura(i){
+  opreste();fig=d.figures[i];idx=-1;pos=0;
+  document.querySelectorAll('.figuri button').forEach((b,k)=>b.setAttribute('aria-selected',k===i));
+  $('#descr').textContent=fig.description;
+  // podea
+  const P=[fig.start.L,fig.start.R,...fig.steps],xs=P.map(p=>p.x),ys=P.map(p=>p.y);
+  const cx=(Math.min(...xs)+Math.max(...xs))/2,cy=(Math.min(...ys)+Math.max(...ys))/2;
+  const h=Math.max((Math.max(...xs)-Math.min(...xs))/2,(Math.max(...ys)-Math.min(...ys))/2)+0.85,H=Math.max(h,1.7);
+  let grila='';for(let k=Math.floor(cx-H)-1;k<=cx+H+1;k++)grila+=`<line x1="${k}" x2="${k}" y1="${-cy-H-1}" y2="${-cy+H+1}"/>`;
+  for(let k=Math.floor(-cy-H)-1;k<=-cy+H+1;k++)grila+=`<line y1="${k}" y2="${k}" x1="${cx-H-1}" x2="${cx+H+1}"/>`;
+  const t=f=>`<g class="talpa ${f}" id="t${f}"><circle class="inel" r=".56"/><path d="${TALPA}"/><text y=".1">${LIT[f]}</text></g>`;
+  $('#svg').setAttribute('viewBox',`${cx-H} ${-cy-H} ${2*H} ${2*H}`);
+  $('#svg').innerHTML=`<g stroke="var(--podea-linie)" stroke-width=".015">${grila}</g><g class="urm" id="urm"></g>${t('L')}${t('R')}`;
+  // banda
+  const W=Math.max(46,Math.min(72,560/fig.beats)),bb=d.beatsPerBar;
+  let b='';for(let k=0;k<fig.beats;k++)b+=`<div class="bat ${k%bb===0?'tare':''}" style="left:${k*W}px;width:${W}px">${k%bb+1}</div>`;
+  b+=fig.steps.map((s,k)=>`<button type="button" class="${s.foot}" data-pas="${k}" style="left:${s.t*W+14}px" title="${esc(s.text)}">${esc(s.count)}</button>`).join('');
+  $('#banda').style.width=(fig.beats*W+14)+'px';$('#banda').innerHTML=b+'<div class="ac" id="ac"></div>';$('#banda').dataset.w=W;
+  $('#pasi').innerHTML=fig.steps.map((s,k)=>`<li><button type="button" data-pas="${k}"><span class="c">${esc(s.count)}</span><span class="f ${s.foot}">${LIT[s.foot]}</span><span>${esc(s.text)}${TIP[s.type]?`<span class="tip">${TIP[s.type]}</span>`:''}</span></button></li>`).join('');
+  arata();
+}
+function stare(n){ // pozitiile dupa pasul n
+  const s={L:{...fig.start.L,g:true},R:{...fig.start.R,g:true}};
+  for(let k=0;k<=n;k++){const p=fig.steps[k];s[p.foot]={x:p.x,y:p.y,rot:p.rot,g:p.type!=='atingere'&&p.type!=='lovitura'}}
+  return s;
+}
+function arata(){
+  const s=stare(idx),p=fig.steps[idx],u=fig.steps[idx+1];
+  const dur=Math.min(.3,60/bpm*.55);
+  for(const f of['L','R']){const e=$('#t'+f);e.style.setProperty('--dur',dur+'s');
+    e.style.transform=`translate(${s[f].x}px,${-s[f].y}px) rotate(${s[f].rot}deg)`;
+    e.classList.toggle('usor',!s[f].g);e.classList.toggle('acum',!!p&&p.foot===f)}
+  $('#urm').setAttribute('class','urm '+(u?u.foot:''));
+  $('#urm').innerHTML=u?`<line x1="${s[u.foot].x}" y1="${-s[u.foot].y}" x2="${u.x}" y2="${-u.y}"/><path d="${TALPA}" transform="translate(${u.x},${-u.y}) rotate(${u.rot})"/>`:'';
+  if(p){$('#nr').textContent=p.count;$('#care').textContent=NUME[p.foot]+(TIP[p.type]?' · '+TIP[p.type]:'');$('#care').className='care '+p.foot;$('#ce').textContent=p.text}
+  else{$('#nr').textContent='•';$('#care').textContent='Poziția de plecare';$('#care').className='care';$('#ce').textContent=u?'Urmează: '+u.text:''}
+  document.querySelectorAll('#banda button').forEach((b,k)=>b.classList.toggle('on',k===idx));
+  document.querySelectorAll('#pasi li').forEach((l,k)=>l.classList.toggle('on',k===idx));
+  if(!canta)pozAc(p?p.t:0);
+}
+function pozAc(t){const a=$('#ac');if(a)a.style.left=(t*+$('#banda').dataset.w+14)+'px'}
+function clic(tare){
+  if(!$('#sunet').checked||!audio)return;
+  const o=audio.createOscillator(),g=audio.createGain(),n=audio.currentTime;
+  o.frequency.value=tare?1320:880;g.gain.setValueAtTime(tare?.35:.2,n);g.gain.exponentialRampToValueAtTime(.001,n+.06);
+  o.connect(g).connect(audio.destination);o.start(n);o.stop(n+.07);
+}
+function porneste(){
+  try{audio=audio||new (window.AudioContext||window.webkitAudioContext)();audio.resume()}catch(e){audio=null}
+  canta=true;$('#play').textContent='Pauză';
+  if(idx>=fig.steps.length-1){idx=-1;pos=0}else pos=idx>=0?fig.steps[idx].t:0;
+  t0=performance.now()-pos*60000/bpm;ultimaBat=Math.floor(pos)-1;raf=requestAnimationFrame(cadru);
+}
+function opreste(){canta=false;cancelAnimationFrame(raf);const b=$('#play');if(b)b.textContent='Pornește'}
+function cadru(acum){
+  if(!canta)return;
+  const bd=60000/bpm;pos=(acum-t0)/bd;
+  if(pos>=fig.beats){t0+=fig.beats*bd;pos-=fig.beats;idx=-1;ultimaBat=-1;arata()}
+  const bt=Math.floor(pos);if(bt!==ultimaBat){ultimaBat=bt;clic(bt%d.beatsPerBar===0)}
+  let n=idx;while(n+1<fig.steps.length&&fig.steps[n+1].t<=pos)n++;
+  if(n!==idx){idx=n;arata();const l=document.querySelector('#banda button.on');if(l)l.scrollIntoView({block:'nearest',inline:'nearest'})}
+  pozAc(pos);raf=requestAnimationFrame(cadru);
+}
+function mergi(n){opreste();idx=Math.max(-1,Math.min(fig.steps.length-1,n));arata()}
+
+document.addEventListener('click',e=>{
+  const t=e.target.closest('button');if(!t)return;
+  if(t.dataset.id)alege(dansuri.find(x=>x.id===t.dataset.id),true);
+  else if(t.dataset.fig)alegeFigura(+t.dataset.fig);
+  else if(t.dataset.pas)mergi(+t.dataset.pas);
+  else if(t.id==='play')canta?opreste():porneste();
+  else if(t.id==='inapoi')mergi(idx-1);
+  else if(t.id==='inainte')mergi(idx>=fig.steps.length-1?-1:idx+1);
+  else if(t.id==='reset')mergi(-1);
+  else if(t.id==='comuta')$('#lista').classList.toggle('strans');
+});
+document.addEventListener('input',e=>{
+  if(e.target.id==='tempo'){const p=pos;bpm=+e.target.value;$('#tempoV').textContent=bpm+' BPM';t0=performance.now()-p*60000/bpm}
+  else if(e.target.id==='cauta'||e.target.id==='familie')deseneazaLista();
+  else if(e.target.id==='inv'){e.target.checked?invatate.add(d.id):invatate.delete(d.id);salveaza();deseneazaLista()}
+});
+document.addEventListener('keydown',e=>{
+  if(!fig||/INPUT|SELECT|TEXTAREA/.test(e.target.tagName))return;
+  if(e.key==='ArrowRight'){mergi(idx>=fig.steps.length-1?-1:idx+1);e.preventDefault()}
+  else if(e.key==='ArrowLeft'){mergi(idx-1);e.preventDefault()}
+});
+window.addEventListener('hashchange',()=>{const x=dansuri.find(x=>x.id===location.hash.slice(1));if(x&&x!==d)alege(x,false)});
+incarca();
+</script>
+</body>
+</html>
