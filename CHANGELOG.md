@@ -2,6 +2,8 @@
 
 ## 1.0.0 — 2026-12-13
 
+- Mobil: conținutul dansului nu mai rămânea ascuns sub antet (kitul rescria regulile cu `vh` și suprascria stilul pentru ecrane mici); bara de zoom a kitului e oprită (`fff-view`), butoane de comandă pe tot rândul, loc liber pentru butonul ✕ al kitului. / Mobile: the dance content was pushed below the fold (the kit rewrote `vh` rules and overrode the small-screen layout); kit zoom bar off, full-width controls, room for the kit's ✕ button.
+
 - Interfață mai clară pe telefon: butonul „Alege alt dans” arată dansul curent, căutarea și familiile se închid corect, selectorul de limbă e mereu la vedere, ținte tactile de 44 px; texte românești corectate („564 de dansuri”, „Măsura muzicală”). / Clearer mobile UI: the dance switcher shows the current dance, filters collapse properly, the language selector is always visible, 44 px touch targets; Romanian wording fixed.
 
 - 564 de dansuri în 44 de familii; tălpi animate, metronom, tempo reglabil, numărătoare, note, „învățat” salvat local. / 564 dances in 44 families; animated footprints, metronome, adjustable tempo, counting, notes, locally saved “learned” flag.

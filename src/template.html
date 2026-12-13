@@ -6,6 +6,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA='; style-src 'unsafe-inline'; img-src 'self' data:; connect-src 'none'; base-uri 'none'; form-action 'none'; manifest-src 'self'; upgrade-insecure-requests">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>DanceAtlas</title>
+<meta name="fff-view" content="off">
 <meta name="application-version" content="1.0.0">
 <meta name="last-updated" content="2026-12-13">
 <meta name="description" content="Învață pași de dans: 564 de dansuri din 44 de familii, cu tălpi animate pe podea, metronom și tempo reglabil. Într-un singur fișier HTML, offline, fără cont și fără urmărire.">
@@ -54,10 +55,11 @@ html,body{margin:0}
 body{background:var(--fond);color:var(--cerneala);font:16px/1.5 var(--text)}
 button,input,select{font:inherit;color:inherit}
 :focus-visible{outline:2px solid var(--drept);outline-offset:2px}
-.app{display:grid;grid-template-columns:300px minmax(0,1fr);max-width:1280px;margin:0 auto;min-height:100vh}
+.app{display:grid;grid-template-columns:300px minmax(0,1fr);max-width:1280px;margin:0 auto}
 
 /* lista */
-.lista{border-right:1px solid var(--linie);padding:20px 16px;display:flex;flex-direction:column;gap:12px;position:sticky;top:0;height:100vh;min-width:0}
+.lista{border-right:1px solid var(--linie);padding:20px 16px;display:flex;flex-direction:column;gap:12px;position:sticky;top:0;min-width:0}
+@media (min-width:861px){.app{min-height:100vh}.lista{height:100vh}}
 .marca{font:italic 500 26px/1 var(--titlu);letter-spacing:-.01em}
 .marca #app-version{display:inline;margin:0 0 0 6px;font-size:11px}
 .marca small{display:block;font:500 12px/1.4 var(--text);color:var(--stins);letter-spacing:.02em;margin-top:6px;font-style:normal}
@@ -157,7 +159,7 @@ h1{font:500 clamp(38px,6vw,68px)/0.98 var(--titlu);letter-spacing:-.02em;margin:
 .lg{display:flex;gap:6px;align-items:center;font-size:16px;color:var(--stins)}.lg select{min-width:0;max-width:150px;min-height:44px;padding:6px 8px;border:1px solid var(--linie);border-radius:6px;background:var(--foaie)}.rn{margin:0;font-size:12px;color:var(--stins)}.rn-jos{margin:32px 0 8px;font-size:13px;color:var(--stins)}
 .comuta small{display:block;font-size:12px;font-weight:500;color:var(--stins)}.comuta b{display:block;font-size:17px}
 .figuri button,.comenzi button,select,input[type=search]{min-height:44px}
-@media (max-width:860px){.lista{padding:14px 14px 10px;gap:10px}.lista .rn{display:none}.marca{font-size:24px}main#main{padding-top:16px}}
+@media (max-width:860px){.cap-lista{padding-left:48px;min-height:48px}.comenzi .princ{flex:1 1 100%}.comenzi button{flex:1 1 auto}.app{align-content:start;grid-template-rows:auto auto}.lg select{max-width:118px;font-size:15px;min-height:40px}.lista{padding:12px 14px 10px;gap:8px}.lista .rn{display:none}.marca{font-size:24px}main#main{padding-top:16px}}
 .gol{padding:40px 0;color:var(--stins)}
 
 @media (max-width:860px){
@@ -273,8 +275,8 @@ function deseneazaDans(){
       <div class="acum-text" aria-live="polite"><div class="nr" id="nr"></div><div class="care" id="care"></div><div class="ce" id="ce"></div></div>
       <div class="comenzi">
         <button type="button" class="princ" id="play">${tr('go')}</button>
-        <button type="button" id="inapoi">${tr('prv')}</button>
-        <button type="button" id="inainte">${tr('nxt')}</button>
+        <button type="button" id="inapoi">${LG==='yi'?'':'← '}${tr('prv')}</button>
+        <button type="button" id="inainte">${tr('nxt')}${LG==='yi'?'':' →'}</button>
         <button type="button" id="reset">${tr('rs')}</button>
         <label><input type="checkbox" id="sunet" ${sunetOn?'checked':''}> ${tr('mt')}</label>
       </div>
