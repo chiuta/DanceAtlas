@@ -74,6 +74,7 @@ button,input,select{font:inherit;color:inherit}
 .dansuri .ok{color:var(--drept);font-weight:700}
 .dansuri button[aria-current="true"] .ok{color:inherit}
 .comuta{display:none}
+.filtru{display:flex;flex-direction:column;gap:8px}
 
 /* continut */
 main{padding:28px clamp(16px,3vw,40px) 60px;display:flex;flex-direction:column;gap:22px;min-width:0}
@@ -152,7 +153,11 @@ h1{font:500 clamp(38px,6vw,68px)/0.98 var(--titlu);letter-spacing:-.02em;margin:
 .note p{margin:0;max-width:60ch} .note ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:5px}
 .invatat{display:inline-flex;gap:8px;align-items:center;font-weight:600;cursor:pointer;align-self:flex-start}
 .invatat input{width:18px;height:18px;accent-color:var(--drept)}
-.lg{display:flex;gap:6px;align-items:center;font-size:13px;color:var(--stins)}.lg select{flex:1;min-width:0;padding:4px 6px}.rn{margin:0;font-size:12px;color:var(--stins)}
+.total{display:block;font:500 12px/1.4 var(--text);color:var(--stins);letter-spacing:.02em;margin-top:-6px}.cap-lista{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.lg{display:flex;gap:6px;align-items:center;font-size:16px;color:var(--stins)}.lg select{min-width:0;max-width:150px;min-height:44px;padding:6px 8px;border:1px solid var(--linie);border-radius:6px;background:var(--foaie)}.rn{margin:0;font-size:12px;color:var(--stins)}.rn-jos{margin:32px 0 8px;font-size:13px;color:var(--stins)}
+.comuta small{display:block;font-size:12px;font-weight:500;color:var(--stins)}.comuta b{display:block;font-size:17px}
+.figuri button,.comenzi button,select,input[type=search]{min-height:44px}
+@media (max-width:860px){.lista{padding:14px 14px 10px;gap:10px}.lista .rn{display:none}.marca{font-size:24px}main#main{padding-top:16px}}
 .gol{padding:40px 0;color:var(--stins)}
 
 @media (max-width:860px){
@@ -168,12 +173,12 @@ h1{font:500 clamp(38px,6vw,68px)/0.98 var(--titlu);letter-spacing:-.02em;margin:
 <body>
 <div class="app">
   <aside class="lista strans" id="lista">
-    <div class="marca">DanceAtlas <small id="app-version"></small><small id="total"></small></div>
+    <div class="cap-lista"><div class="marca">DanceAtlas <small id="app-version"></small></div><label class="lg">🌐 <span id="lgt" class="sr"></span> <select id="limba"></select></label></div>
+    <small id="total" class="total"></small>
     <button class="comuta" id="comuta" type="button"></button>
-    <div class="filtru" style="display:flex;flex-direction:column;gap:8px">
+    <div class="filtru">
       <input id="cauta" type="search">
       <select id="familie"><option value=""></option></select>
-      <label class="lg">🌐 <span id="lgt"></span> <select id="limba"></select></label>
       <p class="rn" id="rn"></p>
     </div>
     <nav class="dansuri" id="dansuri"></nav>
@@ -202,9 +207,9 @@ function limba(l,salv){
   document.documentElement.dir=(l==='yi')?'rtl':'ltr';
   const dm=document.querySelector('meta[name=description]');if(dm)dm.setAttribute('content',tr('desc'));
   $('#limba').value=l;
-  $('#comuta').textContent=tr('sw');$('#cauta').placeholder=tr('sph');$('#cauta').setAttribute('aria-label',tr('sar'));
+  $('#comuta').innerHTML='<small>'+esc(tr('sw'))+'</small>'+(d?'<b lang="ro" dir="ltr">'+esc(d.name)+'</b> ':'');$('#cauta').placeholder=tr('sph');$('#cauta').setAttribute('aria-label',tr('sar'));
   $('#familie').setAttribute('aria-label',tr('fam'));$('#familie').options[0].textContent=tr('all');
-  $('#dansuri').setAttribute('aria-label',tr('nav'));$('#lgt').textContent=tr('lang');$('#rn').textContent=tr('rn');
+  $('#dansuri').setAttribute('aria-label',tr('nav'));$('#lgt').textContent=tr('lang');$('#rn').textContent=l==='ro'?'':tr('rn');
   $('#limba').setAttribute('aria-label',tr('lang'));
   if(!dansuri.length){$('#main').firstChild.textContent=tr('ld');$('#total').textContent=tr('ld');return}
   deseneazaLista();
@@ -241,7 +246,7 @@ function alege(x,dinClick){
   opreste();d=x;
   if(dinClick){try{history.replaceState(null,'','#'+x.id)}catch(e){location.hash=x.id}}
   bpm=Math.round(x.bpm.default*0.7);
-  $('#lista').classList.add('strans');
+  $('#lista').classList.add('strans');$('#comuta').innerHTML='<small>'+esc(tr('sw'))+'</small><b lang="ro" dir="ltr">'+esc(x.name)+'</b>';
   deseneazaLista();deseneazaDans();alegeFigura(0);
   if(dinClick)window.scrollTo({top:0});
 }
@@ -289,7 +294,8 @@ function deseneazaDans(){
     <div><h2>${tr('mu')}</h2><p>${esc(d.music)}</p></div>
     <div><h2>${tr('ti')}</h2><ul>${d.tips.map(t=>`<li>${esc(t)}</li>`).join('')}</ul></div>
     <div><h2>${tr('mi')}</h2><ul>${d.mistakes.map(t=>`<li>${esc(t)}</li>`).join('')}</ul></div>
-  </section>`;
+  </section>
+  ${LG!=='ro'?`<p class="rn-jos">${esc(tr('rn'))}</p>`:''}`;
   $('#tempoV').textContent=bpm+' '+tr('bpm');
 }
 function alegeFigura(i){

@@ -28,4 +28,4 @@
 
 ## Ліценція
 
-Apache License 2.0 (позриte `LICENSE` і `NOTICE`). Copyright (c) 2026 Alexandru-Ionuț Chiuță (Alexio). Часть збіркы [chiuta.ro](https://chiuta.ro).
+Apache License 2.0 (позрите `LICENSE` і `NOTICE`). Copyright (c) 2026 Alexandru-Ionuț Chiuță (Alexio). Часть збіркы [chiuta.ro](https://chiuta.ro).
