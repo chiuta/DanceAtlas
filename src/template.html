@@ -199,7 +199,7 @@ const TIPT=t=>(t&&t!=='pas')?tr(t):'';
 const $=s=>document.querySelector(s), esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 let familii=[],dansuri=[],d=null,fig=null,idx=-1,canta=false,pos=0,t0=0,ultimaBat=-1,bpm=100,raf=0,audio=null;
 let invatate=new Set(),sunetOn=true;
-try{invatate=new Set(JSON.parse(localStorage.getItem('danceatlas.invatate')||'[]'))}catch(e){}
+try{const L=JSON.parse(localStorage.getItem('danceatlas.invatate')||'[]');if(Array.isArray(L))invatate=new Set(L.filter(x=>typeof x==='string').slice(0,5000))}catch(e){}
 const salveaza=()=>{try{localStorage.setItem('danceatlas.invatate',JSON.stringify([...invatate]))}catch(e){}};
 
 function limba(l,salv){
@@ -302,7 +302,7 @@ function deseneazaDans(){
 }
 function alegeFigura(i){
   opreste();fig=d.figures[i];idx=-1;pos=0;
-  document.querySelectorAll('.figuri button').forEach((b,k)=>b.setAttribute('aria-selected',k===i));
+  document.querySelectorAll('.figuri button').forEach((b,k)=>{b.setAttribute('aria-selected',k===i);b.tabIndex=k===i?0:-1});
   $('#descr').textContent=fig.description;
   // podea
   const P=[fig.start.L,fig.start.R,...fig.steps],xs=P.map(p=>p.x),ys=P.map(p=>p.y);
@@ -385,6 +385,12 @@ document.addEventListener('input',e=>{
   else if(e.target.id==='inv'){e.target.checked?invatate.add(d.id):invatate.delete(d.id);salveaza();deseneazaLista()}
 });
 document.addEventListener('keydown',e=>{
+  const tb=e.target.closest&&e.target.closest('.figuri button');
+  if(tb&&!e.altKey&&!e.ctrlKey&&!e.metaKey){ // bară de file: săgeți/Home/End mută între figuri (model ARIA tablist)
+    const bs=[...document.querySelectorAll('.figuri button')],k=bs.indexOf(tb);let n=-1;
+    if(e.key==='ArrowRight')n=(k+1)%bs.length;else if(e.key==='ArrowLeft')n=(k-1+bs.length)%bs.length;else if(e.key==='Home')n=0;else if(e.key==='End')n=bs.length-1;
+    if(n>=0){e.preventDefault();alegeFigura(n);document.querySelectorAll('.figuri button')[n].focus();return}
+  }
   if(!fig||/INPUT|SELECT|TEXTAREA/.test(e.target.tagName))return;
   if(e.key==='ArrowRight'){mergi(idx>=fig.steps.length-1?-1:idx+1);e.preventDefault()}
   else if(e.key==='ArrowLeft'){mergi(idx-1);e.preventDefault()}

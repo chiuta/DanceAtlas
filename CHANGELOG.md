@@ -1,5 +1,11 @@
 # Istoric versiuni / Changelog
 
+## Neversionat — 2026-12 (îmbunătățiri)
+
+- Tastatură: bara de figuri respectă modelul ARIA «tablist» (săgeți, Home/End, un singur oprire de Tab); înainte, săgețile pe o filă avansau pașii dansului în loc să schimbe figura.
+- Robustețe: lista «învățate» din localStorage este validată (doar șiruri, max. 5000).
+- Teste: `tests/tablist.test.mjs` (`npm test`).
+
 ## 1.0.0 — 2026-12-13
 
 - Mobil: conținutul dansului nu mai rămânea ascuns sub antet (kitul rescria regulile cu `vh` și suprascria stilul pentru ecrane mici); bara de zoom a kitului e oprită (`fff-view`), butoane de comandă pe tot rândul, loc liber pentru butonul ✕ al kitului. / Mobile: the dance content was pushed below the fold (the kit rewrote `vh` rules and overrode the small-screen layout); kit zoom bar off, full-width controls, room for the kit's ✕ button.

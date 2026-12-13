@@ -10,7 +10,8 @@
   "scripts": {
     "build": "node src/build.js",
     "validate": "node src/validate.js src/data/*.json",
-    "audit": "node src/audit.js"
+    "audit": "node src/audit.js",
+    "test": "node tests/tablist.test.mjs"
   },
   "engines": { "node": ">=18" }
 }
