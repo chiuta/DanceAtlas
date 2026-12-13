@@ -6,7 +6,11 @@ Pentru fiecare dans: tălpi animate pe podea, metronom, tempo reglabil, numără
 
 ## Rulare
 
-Deschide `index.html` în browser. Nu are nevoie de server sau de alte fișiere.
+Deschide `index.html` în browser. Nu are nevoie de server sau de alte fișiere. Pe https devine instalabilă și funcționează offline (`manifest.webmanifest`, `sw.js`).
+
+Face parte din colecția [chiuta.ro](https://chiuta.ro) și folosește [fff-kit](https://github.com/chiuta/chiuta.github.io/tree/main/fff-kit): dialogul „Transparență” (click pe versiune), copie de siguranță `.fff.json`, panou de accesibilitate, zoom, distribuire. Fără cereri externe, fără cont, fără urmărire.
+
+**Versiune** · 1.0.0 · **Ultima actualizare** · 2026-12-13
 
 ## Date
 
@@ -14,4 +18,4 @@ Dansurile sunt incluse direct în `index.html`. Conținutul a fost scris din mem
 
 ## Licență
 
-Apache License 2.0. Vezi fișierul `LICENSE`.
+Apache License 2.0. Vezi `LICENSE` și `NOTICE`. Copyright (c) 2026 Alexandru-Ionuț Chiuță (Alexio).

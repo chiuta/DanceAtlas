@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "danceatlas",
+  "name": "DanceAtlas",
+  "version": "1.0.0",
+  "updated": "2026-12-13",
+  "description": "Învață pași de dans: 564 de dansuri din 44 de familii, cu tălpi animate pe podea, metronom și tempo reglabil. Într-un singur fișier HTML, offline, fără cont și fără urmărire.",
+  "egress": [],
+  "permissions": [
+    "serviceWorker",
+    "localStorage"
+  ],
+  "storageKeys": [
+    "danceatlas.invatate"
+  ],
+  "sizeBytes": 2095713,
+  "sha256": "482cdca3f3fed43958aebf68bc8d1e7e9838c68740ed7889805e793196a2c3a0",
+  "csp": {
+    "present": true,
+    "directives": {
+      "default-src": "'none'",
+      "script-src": "sha256×5",
+      "style-src": "'unsafe-inline'",
+      "img-src": "'self' data:",
+      "connect-src": "'none'",
+      "base-uri": "'none'",
+      "form-action": "'none'",
+      "manifest-src": "'self'",
+      "upgrade-insecure-requests": "''",
+      "worker-src": "'self'"
+    },
+    "scriptInline": "hash",
+    "connect": "'none'"
+  },
+  "features": {
+    "export": true,
+    "import": true,
+    "i18n": [],
+    "pwa": {
+      "manifest": true,
+      "serviceWorker": true
+    },
+    "modules": [
+      "core",
+      "store",
+      "dialog",
+      "exit",
+      "view",
+      "a11y",
+      "share",
+      "ux",
+      "label",
+      "bundle"
+    ]
+  },
+  "kit": {
+    "version": "1.8.3",
+    "modules": [
+      "core",
+      "store",
+      "dialog",
+      "exit",
+      "view",
+      "a11y",
+      "share",
+      "ux",
+      "label",
+      "bundle"
+    ]
+  },
+  "selfSerializing": false
+}

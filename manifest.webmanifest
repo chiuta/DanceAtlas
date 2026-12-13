@@ -1,0 +1,37 @@
+{
+  "name": "DanceAtlas",
+  "short_name": "DanceAtlas",
+  "description": "Învață pași de dans: 564 de dansuri din 44 de familii, cu tălpi animate pe podea, metronom și tempo reglabil. Într-un singur fișier HTML, offline, fără cont și fără urmărire.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "lang": "ro",
+  "background_color": "#ecefe8",
+  "theme_color": "#ecefe8",
+  "categories": [
+    "education",
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "x_fff_pwa": 1
+}
