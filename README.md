@@ -11,3 +11,7 @@ Deschide `index.html` în browser. Nu are nevoie de server sau de alte fișiere.
 ## Date
 
 Dansurile sunt incluse direct în `index.html`. Conținutul a fost scris din memorie și nu a fost verificat de un instructor de dans.
+
+## Licență
+
+Apache License 2.0. Vezi fișierul `LICENSE`.
