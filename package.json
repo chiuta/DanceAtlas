@@ -12,5 +12,5 @@
     "validate": "node src/validate.js src/data/*.json",
     "audit": "node src/audit.js"
   },
-  "engines": { "node": ">=18" }
+  "engines": { "node": ">=24" }
 }
