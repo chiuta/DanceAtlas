@@ -7,13 +7,13 @@ permissions:
   contents: read
 jobs:
   date:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
-          node-version: 22
+          node-version: 24
       - name: Validează schema tuturor fișierelor de dansuri
         run: node src/validate.js src/data/*.json
       - name: Sursele produc exact datele din index.html (fără dansuri pierdute)
