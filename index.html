@@ -6331,7 +6331,7 @@ dialog.fff-p2p .fff-p2p-warn{background:#3b2f0e;color:#ffe9b0;border-color:#d9a4
 <!--fff:info:start-->
 <script type="application/json" id="fff-info">{"schema":1,"slug":"danceatlas","name":"DanceAtlas","version":"1.0.1","updated":"2026-12-27","description":"Învață pași de dans: 564 de dansuri din 44 de familii, cu tălpi animate pe podea, metronom și tempo reglabil. Într-un singur fișier HTML, offline, fără cont și fără urmărire.","egress":[],"permissions":["serviceWorker","localStorage"],"storageKeys":["danceatlas.invatate","lang"],"sizeBytes":2332231,"sha256":"d6ed9dc536f3bdaab621932e8e249ff535d51ec2c6f7d81db1a0df9f05e04eae","csp":{"present":true,"directives":{"default-src":"'none'","script-src":"sha256×5","style-src":"'unsafe-inline'","img-src":"'self' data:","connect-src":"'none'","base-uri":"'none'","form-action":"'none'","manifest-src":"'self'","upgrade-insecure-requests":"''","worker-src":"'self'"},"scriptInline":"hash","connect":"'none'"},"features":{"export":true,"import":true,"i18n":["ro","en","fr","it","es","pt","hu","de"],"pwa":{"manifest":true,"serviceWorker":true},"modules":["core","store","dialog","exit","view","a11y","share","ux","label","quality","bundle","qr","p2p","sync","history"]},"kit":{"version":"1.8.4","modules":["core","store","dialog","exit","view","a11y","share","ux","label","quality","bundle","qr","p2p","sync","history"]},"selfSerializing":false,"quality":{"scores":{"perf":41,"a11y":100,"bp":100,"seo":92},"date":"2026-12-18","tool":"Lighthouse 12.8.2","note":"emulare mobil, rețea 4G încetinită, server local fără compresie"}}</script>
 <!--fff:info:end-->
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Xfi2lWpNsue3ofcSa6nKIqNj6Ud5N0Nl6+HJdsYSgNY=' 'sha256-QrjB1MbPYLmnffTbp57xa6SwKTdVSUGUyaLDtOnyJ+k=' 'sha256-YOXtliafEo00eCEz5wBztZGe8AQywGmkcA1G7T2Ab2A=' 'sha256-YO40Pa9U54kBXfBS8s7ySLVhwIuT7JC9cMSApha5DIk=' 'sha256-FmZcuOdfqirowM9IHnsLdL7w9w/8hW8o6HgSLT4d0Qk='; style-src 'unsafe-inline'; img-src 'self' data:; connect-src 'none'; base-uri 'none'; form-action 'none'; manifest-src 'self'; upgrade-insecure-requests; worker-src 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Xfi2lWpNsue3ofcSa6nKIqNj6Ud5N0Nl6+HJdsYSgNY=' 'sha256-QrjB1MbPYLmnffTbp57xa6SwKTdVSUGUyaLDtOnyJ+k=' 'sha256-YOXtliafEo00eCEz5wBztZGe8AQywGmkcA1G7T2Ab2A=' 'sha256-YO40Pa9U54kBXfBS8s7ySLVhwIuT7JC9cMSApha5DIk=' 'sha256-6oFDKBZTqhKEhr/Rb7Z77TNY7sOyuNKZO8CI7WDaDW0='; style-src 'unsafe-inline'; img-src 'self' data:; connect-src 'none'; base-uri 'none'; form-action 'none'; manifest-src 'self'; upgrade-insecure-requests; worker-src 'self'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>DanceAtlas</title>
 <meta name="fff-view" content="off">
@@ -6531,7 +6531,9 @@ const TIPT=t=>(t&&t!=='pas')?tr(t):'';
 const $=s=>document.querySelector(s), esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 let familii=[],dansuri=[],d=null,fig=null,idx=-1,canta=false,pos=0,t0=0,ultimaBat=-1,bpm=100,raf=0,audio=null;
 let invatate=new Set(),sunetOn=true;
-try{invatate=new Set(JSON.parse(localStorage.getItem('danceatlas.invatate')||'[]'))}catch(e){}
+/* recitim starea înainte de orice scriere: altă filă o poate fi schimbat */
+const citeste=()=>{let v;try{v=localStorage.getItem('danceatlas.invatate')}catch(e){return invatate}try{const l=JSON.parse(v||'[]');return new Set(Array.isArray(l)?l:[])}catch(e){return new Set()}};
+invatate=citeste();
 const salveaza=()=>{try{localStorage.setItem('danceatlas.invatate',JSON.stringify([...invatate]))}catch(e){}};
 
 function limba(l,salv){
@@ -6714,7 +6716,7 @@ document.addEventListener('input',e=>{
   else if(e.target.id==='cauta'||e.target.id==='familie')deseneazaLista();
   else if(e.target.id==='limba')limba(e.target.value,true);
   else if(e.target.id==='sunet')sunetOn=e.target.checked;
-  else if(e.target.id==='inv'){e.target.checked?invatate.add(d.id):invatate.delete(d.id);salveaza();deseneazaLista()}
+  else if(e.target.id==='inv'){invatate=citeste();e.target.checked?invatate.add(d.id):invatate.delete(d.id);salveaza();deseneazaLista()}
 });
 document.addEventListener('keydown',e=>{
   if(!fig||/INPUT|SELECT|TEXTAREA/.test(e.target.tagName))return;
@@ -6723,6 +6725,7 @@ document.addEventListener('keydown',e=>{
 });
 window.addEventListener('hashchange',()=>{const x=dansuri.find(x=>x.id===location.hash.slice(1));if(x&&x!==d)alege(x,false)});
 incarca();
+addEventListener('storage',e=>{if(e.key!==null&&e.key!=='danceatlas.invatate')return;invatate=citeste();deseneazaLista();const c=$('#inv');if(c)c.checked=invatate.has(d.id)});
 </script>
 </body>
 </html>

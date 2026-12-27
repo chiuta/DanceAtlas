@@ -199,7 +199,9 @@ const TIPT=t=>(t&&t!=='pas')?tr(t):'';
 const $=s=>document.querySelector(s), esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 let familii=[],dansuri=[],d=null,fig=null,idx=-1,canta=false,pos=0,t0=0,ultimaBat=-1,bpm=100,raf=0,audio=null;
 let invatate=new Set(),sunetOn=true;
-try{invatate=new Set(JSON.parse(localStorage.getItem('danceatlas.invatate')||'[]'))}catch(e){}
+/* recitim starea înainte de orice scriere: altă filă o poate fi schimbat */
+const citeste=()=>{let v;try{v=localStorage.getItem('danceatlas.invatate')}catch(e){return invatate}try{const l=JSON.parse(v||'[]');return new Set(Array.isArray(l)?l:[])}catch(e){return new Set()}};
+invatate=citeste();
 const salveaza=()=>{try{localStorage.setItem('danceatlas.invatate',JSON.stringify([...invatate]))}catch(e){}};
 
 function limba(l,salv){
@@ -382,7 +384,7 @@ document.addEventListener('input',e=>{
   else if(e.target.id==='cauta'||e.target.id==='familie')deseneazaLista();
   else if(e.target.id==='limba')limba(e.target.value,true);
   else if(e.target.id==='sunet')sunetOn=e.target.checked;
-  else if(e.target.id==='inv'){e.target.checked?invatate.add(d.id):invatate.delete(d.id);salveaza();deseneazaLista()}
+  else if(e.target.id==='inv'){invatate=citeste();e.target.checked?invatate.add(d.id):invatate.delete(d.id);salveaza();deseneazaLista()}
 });
 document.addEventListener('keydown',e=>{
   if(!fig||/INPUT|SELECT|TEXTAREA/.test(e.target.tagName))return;
@@ -391,6 +393,7 @@ document.addEventListener('keydown',e=>{
 });
 window.addEventListener('hashchange',()=>{const x=dansuri.find(x=>x.id===location.hash.slice(1));if(x&&x!==d)alege(x,false)});
 incarca();
+addEventListener('storage',e=>{if(e.key!==null&&e.key!=='danceatlas.invatate')return;invatate=citeste();deseneazaLista();const c=$('#inv');if(c)c.checked=invatate.has(d.id)});
 </script>
 </body>
 </html>
