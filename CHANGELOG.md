@@ -1,5 +1,9 @@
 # Istoric versiuni / Changelog
 
+## 1.0.1 — 2026-12-27
+
+- «Șterge datele aplicației» golește acum și istoricul (instantaneele locale): la ștergerea cu reîncărcare, datele șterse rămâneau în „mașina timpului” (fff-kit 1.8.4). Dacă ai șters datele înainte de această versiune, apasă butonul încă o dată.
+
 ## 1.0.0 — 2026-12-13
 
 - Mobil: conținutul dansului nu mai rămânea ascuns sub antet (kitul rescria regulile cu `vh` și suprascria stilul pentru ecrane mici); bara de zoom a kitului e oprită (`fff-view`), butoane de comandă pe tot rândul, loc liber pentru butonul ✕ al kitului. / Mobile: the dance content was pushed below the fold (the kit rewrote `vh` rules and overrode the small-screen layout); kit zoom bar off, full-width controls, room for the kit's ✕ button.
