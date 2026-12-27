@@ -1,5 +1,10 @@
 # Istoric versiuni / Changelog
 
+## 1.0.2 — 2026-12-27
+
+- Bifele «învățat» nu mai sunt șterse de o altă filă deschisă
+- fff-kit 1.8.5: bara de zoom nu mai acoperă controale; anularea importului și sincronizarea nu mai pierd date.
+
 ## 1.0.1 — 2026-12-27
 
 - «Șterge datele aplicației» golește acum și istoricul (instantaneele locale): la ștergerea cu reîncărcare, datele șterse rămâneau în „mașina timpului” (fff-kit 1.8.4). Dacă ai șters datele înainte de această versiune, apasă butonul încă o dată.
